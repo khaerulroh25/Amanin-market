@@ -13,6 +13,11 @@ export const metadata: Metadata = {
   title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan & Perusahaan",
   description:
     "Kelola, pantau, dan amankan perangkat Android dalam satu dashboard. Pantau status perangkat, atur kebijakan penggunaan, dan sederhanakan proses enrollment untuk operasional bisnis dan perangkat cicilan.",
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
   keywords: [
     "Amanin",
     "Mobile Device Management",
