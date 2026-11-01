@@ -40,6 +40,21 @@ export const metadata: Metadata = {
     siteName: "Amanin MDM Indonesia",
     type: "website",
     locale: "id_ID",
+    images: [
+      {
+        url: "https://amanin.cloud/images/amanin-dual-phones.png",
+        width: 800,
+        height: 945,
+        alt: "Amanin — Mobile Device Management Platform",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan",
+    description:
+      "Kelola, pantau, dan amankan perangkat Android cicilan & operasional bisnis dari satu dashboard.",
+    images: ["https://amanin.cloud/images/amanin-dual-phones.png"],
   },
 };
 
