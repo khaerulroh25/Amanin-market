@@ -24,13 +24,30 @@ export const metadata: Metadata = {
   },
   keywords: [
     "Amanin",
+    "Amanin MDM",
+    "Amanin Cloud",
     "Mobile Device Management",
+    "Mobile Device Management Indonesia",
     "MDM Indonesia",
+    "MDM Android Indonesia",
     "MDM Perangkat Cicilan",
+    "Aplikasi Lock HP Cicilan",
+    "Aplikasi Pengunci HP Kredit",
+    "Sistem Keamanan HP Cicilan",
+    "Cara Mengunci HP Kredit Jarak Jauh",
+    "Aplikasi Blokir HP Cicilan Menunggak",
+    "Software Kredit HP Tanpa Kartu Kredit",
+    "Sistem Lock HP Leasing dan Koperasi",
     "Kontrol Perangkat Android",
     "Manajemen Perangkat Perusahaan",
-    "Aplikasi Lock HP Cicilan",
+    "Aplikasi Kontrol HP Operasional Kantor",
+    "Kiosk Mode Android Perusahaan",
+    "Aplikasi Inventaris HP Kantor",
+    "Blokir Factory Reset Android",
+    "Enrollment QR Android Enterprise",
+    "Manajemen Perangkat Multi Cabang",
     "Enterprise MDM Android",
+    "Jasa MDM Android Murah Terbaik",
   ],
   robots: "index, follow",
   alternates: {
@@ -95,6 +112,44 @@ export default function RootLayout({
         priceCurrency: "IDR",
         availability: "https://schema.org/InStock",
       },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "Apa itu Amanin MDM (Mobile Device Management)?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Amanin adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan multi-cabang dalam satu dashboard.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Bagaimana cara kerja aplikasi pengunci HP kredit / cicilan di Amanin?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Saat perangkat Android didaftarkan melalui scan QR Enrollment Amanin, sistem memproteksi perangkat dari factory reset paksa dan memungkinkan admin melakukan lockdown layar jarak jauh secara instan apabila pembayaran cicilan menunggak.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Jenis perangkat Android apa saja yang didukung Amanin?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Amanin mendukung berbagai merek smartphone dan tablet Android seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, Infinix, dan lainnya mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Apakah Amanin bisa digunakan untuk manajemen perangkat multi-cabang?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Ya, Amanin dirancang khusus untuk operasional bisnis multi-cabang di seluruh Indonesia. Admin pusat dapat memantau kuota perangkat tiap cabang, menerapkan Kiosk Mode, mendistribusikan aplikasi kerja, dan mengatur hak akses (RBAC) per cabang.",
+          },
+        },
+      ],
     },
   ];
 
