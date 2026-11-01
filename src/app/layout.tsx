@@ -14,9 +14,13 @@ export const metadata: Metadata = {
   description:
     "Kelola, pantau, dan amankan perangkat Android dalam satu dashboard. Pantau status perangkat, atur kebijakan penggunaan, dan sederhanakan proses enrollment untuk operasional bisnis dan perangkat cicilan.",
   icons: {
-    icon: "/favicon.png",
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/favicon.png", type: "image/png", sizes: "48x48" },
+      { url: "/icon.svg", type: "image/svg+xml", sizes: "any" },
+    ],
+    shortcut: [{ url: "/favicon.png", sizes: "48x48" }],
+    apple: [{ url: "/favicon.png", sizes: "48x48" }],
   },
   keywords: [
     "Amanin",
@@ -63,20 +67,36 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "Amanin — Mobile Management Platform",
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Android, Web",
-    description:
-      "Platform Mobile Device Management (MDM) untuk mengelola perangkat Android, khususnya perangkat cicilan dan operasional multi-cabang, dalam satu dashboard yang aman dan mudah digunakan.",
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "IDR",
-      availability: "https://schema.org/InStock",
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "Amanin",
+      alternateName: "Amanin MDM Indonesia",
+      url: "https://amanin.cloud",
+      logo: "https://amanin.cloud/favicon.png",
     },
-  };
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Amanin",
+      url: "https://amanin.cloud",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: "Amanin — Mobile Management Platform",
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Android, Web",
+      description:
+        "Platform Mobile Device Management (MDM) untuk mengelola perangkat Android, khususnya perangkat cicilan dan operasional multi-cabang, dalam satu dashboard yang aman dan mudah digunakan.",
+      offers: {
+        "@type": "Offer",
+        priceCurrency: "IDR",
+        availability: "https://schema.org/InStock",
+      },
+    },
+  ];
 
   return (
     <html lang="id" className={inter.className}>
