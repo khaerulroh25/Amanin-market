@@ -29,10 +29,15 @@ export const metadata: Metadata = {
     "Enterprise MDM Android",
   ],
   robots: "index, follow",
+  alternates: {
+    canonical: "https://amanin.cloud",
+  },
   openGraph: {
     title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan",
     description:
       "Kelola perangkat Android, terapkan kebijakan keamanan, distribusikan aplikasi, dan pantau perangkat dari satu dashboard dengan Amanin.",
+    url: "https://amanin.cloud",
+    siteName: "Amanin MDM Indonesia",
     type: "website",
     locale: "id_ID",
   },
