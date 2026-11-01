@@ -9,6 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://amanin.cloud"),
   title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan & Perusahaan",
   description:
     "Kelola, pantau, dan amankan perangkat Android dalam satu dashboard. Pantau status perangkat, atur kebijakan penggunaan, dan sederhanakan proses enrollment untuk operasional bisnis dan perangkat cicilan.",
