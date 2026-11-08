@@ -1,10 +1,12 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 import { AmaninLogo } from "@/components/AmaninLogo";
 import { HeroMockup } from "@/components/HeroMockup";
 import { DemoModal } from "@/components/DemoModal";
 import { IndonesiaMap } from "@/components/IndonesiaMap";
+import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
 const WHATSAPP_NUMBER = "6285814064274";
 
@@ -118,6 +120,9 @@ export default function AmaninLandingPage() {
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
             <a href="#fitur" className="hover:text-[#22ebcb] transition">
               Fitur
+            </a>
+            <a href="#solusi" className="hover:text-[#22ebcb] transition">
+              Solusi Industri
             </a>
             <a href="#cara-kerja" className="hover:text-[#22ebcb] transition">
               Cara Kerja
@@ -453,6 +458,83 @@ export default function AmaninLandingPage() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= SECTION 1B: SOLUSI INDUSTRI (SEO & B2B USE CASES) ================= */}
+      <section id="solusi" className="bg-white py-16 sm:py-20 px-5 sm:px-8 border-t border-slate-200/70">
+        <div className="max-w-[1140px] mx-auto">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-[#eaf6f6] border border-[#bce3e0] text-[#0f535c] text-[11px] font-bold uppercase tracking-wider">
+              SOLUSI BISNIS &amp; INDUSTRI
+            </span>
+            <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight">
+              Dirancang untuk keamanan kredit HP &amp; efisiensi perusahaan
+            </h2>
+            <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
+              Dari toko ritel smartphone hingga korporasi multi-cabang, Amanin MDM menyesuaikan proteksi perangkat Android sesuai model bisnis Anda.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              {
+                badge: "Kredit & Cicilan HP",
+                title: "Aplikasi Pengunci HP Kredit & Toko Gadget",
+                desc: "Kunci layar HP otomatis dari jarak jauh saat cicilan menunggak dan blokir factory reset paksa untuk mencegah kredit macet.",
+                href: "/solusi/pengunci-hp-kredit-cicilan",
+                cta: "Pelajari Solusi Kredit HP",
+              },
+              {
+                badge: "Lembaga Pembiayaan",
+                title: "Sistem Lock HP Koperasi, BPR & Leasing",
+                desc: "Amankan pembiayaan elektronik & smartphone anggota tanpa kartu kredit dengan sistem pengingat tagihan dan lockdown instan.",
+                href: "/solusi/pengunci-hp-kredit-cicilan",
+                cta: "Lihat Cara Kerja Lock HP",
+              },
+              {
+                badge: "Operasional Lapangan",
+                title: "Kontrol HP Kurir, Logistik & Tim Sales",
+                desc: "Pantau status online & lokasi perangkat kerja, batasi instalasi game/sosmed, dan pastikan kuota dipakai khusus aplikasi kerja.",
+                href: "/solusi/mdm-android-perusahaan",
+                cta: "Pelajari MDM Operasional",
+              },
+              {
+                badge: "Retail & Multi-Cabang",
+                title: "Kiosk Mode Kasir POS, F&B & Inventaris Kantor",
+                desc: "Kunci tablet atau smartphone hanya pada satu aplikasi (Single/Multi-App Kiosk) dan update APK serentak di ratusan cabang.",
+                href: "/solusi/mdm-android-perusahaan",
+                cta: "Pelajari Solusi Kiosk Mode",
+              },
+            ].map((useCase) => (
+              <div
+                key={useCase.title}
+                className="rounded-2xl p-5 bg-[#f9fbfd] hover:bg-white border border-slate-200/90 hover:border-[#00a896]/60 shadow-2xs hover:shadow-[0_10px_30px_rgba(0,168,150,0.08)] transition flex flex-col justify-between"
+              >
+                <div>
+                  <span className="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#e0f7f4] text-[#007f72] mb-3">
+                    {useCase.badge}
+                  </span>
+                  <h3 className="text-base font-bold text-[#0c1e35] leading-snug">
+                    <Link href={useCase.href} className="hover:text-[#00a896] transition">
+                      {useCase.title}
+                    </Link>
+                  </h3>
+                  <p className="text-xs text-slate-600 mt-2 leading-relaxed">
+                    {useCase.desc}
+                  </p>
+                </div>
+
+                <Link
+                  href={useCase.href}
+                  className="mt-5 pt-3 border-t border-slate-200/80 w-full flex items-center justify-between text-xs font-bold text-[#00a896] hover:text-[#007f72] group"
+                >
+                  <span>{useCase.cta}</span>
+                  <span className="group-hover:translate-x-1 transition-transform">→</span>
+                </Link>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -931,10 +1013,14 @@ export default function AmaninLandingPage() {
             <p>
               © {new Date().getFullYear()} <strong className="text-slate-200 font-semibold">Amanin MDM Indonesia</strong> (amanin.cloud) — Platform Mobile Device Management &amp; Kontrol Perangkat Cicilan Android.
             </p>
-            <div className="flex items-center gap-5">
+            <div className="flex flex-wrap items-center gap-5">
+              <Link href="/solusi/pengunci-hp-kredit-cicilan" className="hover:text-[#22ebcb] transition">
+                Pengunci HP Kredit
+              </Link>
+              <Link href="/solusi/mdm-android-perusahaan" className="hover:text-[#22ebcb] transition">
+                MDM Perusahaan
+              </Link>
               <a href="#fitur" className="hover:text-[#22ebcb] transition">Fitur</a>
-              <a href="#cara-kerja" className="hover:text-[#22ebcb] transition">Cara Kerja</a>
-              <a href="#keamanan" className="hover:text-[#22ebcb] transition">Keamanan</a>
               <a href="#faq" className="hover:text-[#22ebcb] transition">FAQ</a>
             </div>
           </div>
@@ -947,6 +1033,9 @@ export default function AmaninLandingPage() {
         onClose={() => setIsDemoOpen(false)}
         defaultTopic={demoTopic}
       />
+
+      {/* ================= FLOATING WHATSAPP QUICK CTA ================= */}
+      <FloatingWhatsApp />
     </div>
   );
 }
