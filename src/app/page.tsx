@@ -26,28 +26,28 @@ const BRANCH_DATA = [
 
 const FAQ_ITEMS = [
   {
-    q: "Apa itu Amanin?",
-    a: "Amanin adalah platform Mobile Device Management (MDM) untuk mengelola perangkat Android, khususnya perangkat cicilan, dalam satu dashboard yang aman dan mudah digunakan.",
+    q: "Apa itu Amanin MDM?",
+    a: "Amanin adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan dalam satu dashboard.",
   },
   {
-    q: "Jenis perangkat apa saja yang didukung?",
-    a: "Amanin mendukung berbagai merek smartphone dan tablet Android (seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, dan lainnya) mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
+    q: "Bagaimana cara kerja pengunci HP kredit / cicilan di Amanin?",
+    a: "Saat perangkat didaftarkan melalui scan Enrollment QR Amanin, sistem memproteksi HP dari factory reset paksa dan memungkinkan admin melakukan kunci layar (lockdown) jarak jauh secara instan apabila pembayaran cicilan menunggak.",
   },
   {
-    q: "Apakah bisa digunakan untuk banyak cabang?",
-    a: "Sangat bisa. Amanin dirancang khusus untuk operasional multi-cabang di mana Anda dapat mengatur struktur cabang, memantau kuota perangkat tiap lokasi, dan membagi hak akses admin per cabang.",
+    q: "Jenis perangkat Android apa saja yang didukung?",
+    a: "Amanin mendukung berbagai merek smartphone dan tablet Android (seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, Infinix, dan lainnya) mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
   },
   {
-    q: "Bagaimana proses enrollment perangkat?",
-    a: "Proses enrollment sangat cepat hanya dengan memindai (scan) kode Enrollment QR dari dashboard Amanin pada perangkat Android. Seluruh kebijakan keamanan dan aplikasi bisnis akan terpasang secara otomatis.",
+    q: "Apakah bisa digunakan untuk operasional banyak cabang?",
+    a: "Sangat bisa. Amanin dirancang khusus untuk manajemen perangkat multi-cabang di mana Anda dapat mengatur struktur cabang, memantau kuota perangkat tiap lokasi, menerapkan Kiosk Mode, dan membagi hak akses admin per cabang.",
   },
   {
-    q: "Apakah data perangkat aman?",
-    a: "Ya, keamanan adalah prioritas utama Amanin. Seluruh komunikasi dienkripsi, dilengkapi fitur Role-Based Access Control (RBAC), serta pencatatan Audit Log secara real-time dan transparan.",
+    q: "Bagaimana proses enrollment dan distribusi aplikasi?",
+    a: "Proses enrollment sangat cepat hanya dengan memindai (scan) kode Enrollment QR dari dashboard Amanin pada perangkat Android. Seluruh kebijakan keamanan dan aplikasi kerja dari Google Play maupun APK akan terpasang secara otomatis.",
   },
   {
-    q: "Apakah ada biaya implementasi?",
-    a: "Kami menawarkan skema harga yang fleksibel sesuai jumlah perangkat dan kebutuhan operasional perusahaan Anda. Hubungi Tim Sales kami atau jadwalkan demo gratis untuk mendapatkan penawaran terbaik.",
+    q: "Apakah data perangkat aman dan ada biaya implementasi?",
+    a: "Keamanan adalah prioritas utama Amanin dengan enkripsi penuh, Role-Based Access Control (RBAC), dan Audit Log real-time. Kami menawarkan skema harga berlangganan yang fleksibel sesuai jumlah perangkat—hubungi Tim Sales kami untuk demo gratis.",
   },
 ];
 
@@ -795,6 +795,7 @@ export default function AmaninLandingPage() {
                 >
                   <button
                     type="button"
+                    aria-expanded={isOpen}
                     onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
                     className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-slate-50/60 transition"
                   >
@@ -805,11 +806,13 @@ export default function AmaninLandingPage() {
                       {isOpen ? "⌃" : "⌄"}
                     </span>
                   </button>
-                  {isOpen && (
-                    <div className="px-5 pb-4 pt-0 text-xs sm:text-[13px] text-slate-600 leading-relaxed border-t border-slate-100/80">
-                      <p className="pt-2.5">{item.a}</p>
-                    </div>
-                  )}
+                  <div
+                    className={`${
+                      isOpen ? "block" : "hidden"
+                    } px-5 pb-4 pt-0 text-xs sm:text-[13px] text-slate-600 leading-relaxed border-t border-slate-100/80`}
+                  >
+                    <p className="pt-2.5">{item.a}</p>
+                  </div>
                 </div>
               );
             })}
@@ -920,6 +923,19 @@ export default function AmaninLandingPage() {
                   draggable={false}
                 />
               </div>
+            </div>
+          </div>
+
+          {/* Bottom Brand & SEO Disambiguation Bar */}
+          <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+            <p>
+              © {new Date().getFullYear()} <strong className="text-slate-200 font-semibold">Amanin MDM Indonesia</strong> (amanin.cloud) — Platform Mobile Device Management &amp; Kontrol Perangkat Cicilan Android.
+            </p>
+            <div className="flex items-center gap-5">
+              <a href="#fitur" className="hover:text-[#22ebcb] transition">Fitur</a>
+              <a href="#cara-kerja" className="hover:text-[#22ebcb] transition">Cara Kerja</a>
+              <a href="#keamanan" className="hover:text-[#22ebcb] transition">Keamanan</a>
+              <a href="#faq" className="hover:text-[#22ebcb] transition">FAQ</a>
             </div>
           </div>
         </div>
