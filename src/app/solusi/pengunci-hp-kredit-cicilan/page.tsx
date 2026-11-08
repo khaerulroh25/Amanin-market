@@ -442,9 +442,6 @@ export default function PengunciHpKreditPage() {
               Kembali ke Halaman Utama
             </Link>
           </div>
-          <p className="pt-6 text-xs text-slate-400">
-            © {new Date().getFullYear()} Amanin MDM Indonesia (amanin.cloud) — Solusi Mobile Device Management &amp; Pengunci HP Cicilan.
-          </p>
         </div>
       </footer>
 

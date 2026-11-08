@@ -1007,23 +1007,6 @@ export default function AmaninLandingPage() {
               </div>
             </div>
           </div>
-
-          {/* Bottom Brand & SEO Disambiguation Bar */}
-          <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-            <p>
-              © {new Date().getFullYear()} <strong className="text-slate-200 font-semibold">Amanin MDM Indonesia</strong> (amanin.cloud) — Platform Mobile Device Management &amp; Kontrol Perangkat Cicilan Android.
-            </p>
-            <div className="flex flex-wrap items-center gap-5">
-              <Link href="/solusi/pengunci-hp-kredit-cicilan" className="hover:text-[#22ebcb] transition">
-                Pengunci HP Kredit
-              </Link>
-              <Link href="/solusi/mdm-android-perusahaan" className="hover:text-[#22ebcb] transition">
-                MDM Perusahaan
-              </Link>
-              <a href="#fitur" className="hover:text-[#22ebcb] transition">Fitur</a>
-              <a href="#faq" className="hover:text-[#22ebcb] transition">FAQ</a>
-            </div>
-          </div>
         </div>
       </footer>
 

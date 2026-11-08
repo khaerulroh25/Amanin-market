@@ -373,9 +373,6 @@ export default function MdmPerusahaanPage() {
               Kembali ke Halaman Utama
             </Link>
           </div>
-          <p className="pt-6 text-xs text-slate-400">
-            © {new Date().getFullYear()} Amanin MDM Indonesia (amanin.cloud) — Enterprise Mobile Device Management Platform.
-          </p>
         </div>
       </footer>
 
