@@ -15,12 +15,10 @@ export const metadata: Metadata = {
     "Kelola, pantau, dan amankan perangkat Android dalam satu dashboard. Pantau status perangkat, atur kebijakan penggunaan, dan sederhanakan proses enrollment untuk operasional bisnis dan perangkat cicilan.",
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "48x48" },
       { url: "/favicon.png", type: "image/png", sizes: "48x48" },
-      { url: "/icon.svg", type: "image/svg+xml", sizes: "any" },
     ],
-    shortcut: [{ url: "/favicon.png", sizes: "48x48" }],
-    apple: [{ url: "/favicon.png", sizes: "48x48" }],
+    shortcut: [{ url: "/favicon.png", type: "image/png", sizes: "48x48" }],
+    apple: [{ url: "/favicon.png", type: "image/png", sizes: "48x48" }],
   },
   keywords: [
     "Amanin",
