@@ -95,28 +95,19 @@ export function FloatingWhatsApp() {
         </div>
       )}
 
-      {/* Floating Main Button */}
+      {/* Floating Main Button using WhatsApp-Floating.png */}
       <button
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
-        aria-label="Chat WhatsApp Tim Sales Amanin"
-        className="group relative flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#00bfa5] to-[#009688] hover:from-[#1ad1b8] hover:to-[#00a896] text-white font-bold text-xs sm:text-sm px-4 sm:px-5 py-3 shadow-[0_8px_28px_rgba(0,191,165,0.45)] border border-[#22ebcb]/40 transition-all duration-300 hover:scale-[1.03] cursor-pointer"
+        aria-label="Hubungi Kami - Chat via WhatsApp"
+        className="group relative transition-transform duration-300 hover:scale-105 focus:outline-none cursor-pointer"
       >
-        {/* Ping Aura */}
-        <span className="pointer-events-none absolute -top-1 -right-1 flex h-3.5 w-3.5">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-75" />
-          <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-400 border-2 border-[#061527]" />
-        </span>
-
-        {/* WhatsApp SVG Icon */}
-        <svg
-          className="w-5 h-5 fill-current shrink-0"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M12.031 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.993L2 22l5.233-1.237a9.994 9.994 0 0 0 4.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0 0 12.031 2zm5.829 14.129c-.245.688-1.425 1.318-1.976 1.403-.507.078-1.148.111-1.856-.114-.429-.136-.98-.318-1.685-.622-2.967-1.281-4.904-4.267-5.052-4.464-.148-.197-1.206-1.605-1.206-3.061 0-1.456.763-2.172 1.034-2.468.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.665.508.246.592.837 2.047.911 2.195.074.148.123.321.025.518-.098.197-.148.321-.296.494-.148.173-.311.386-.443.518-.148.148-.302.309-.13.605.172.296.766 1.264 1.645 2.047 1.13 1.007 2.083 1.319 2.378 1.467.296.148.468.123.64-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.098 1.724.813 2.019.961.296.148.493.222.567.345.074.124.074.716-.171 1.404z" />
-        </svg>
-        <span>Tanya / Coba Demo</span>
+        <img
+          src="/images/WhatsApp-Floating.png"
+          alt="Hubungi Kami - Chat via WhatsApp"
+          className="w-[185px] sm:w-[220px] h-auto object-contain drop-shadow-[0_8px_20px_rgba(0,0,0,0.35)]"
+          draggable={false}
+        />
       </button>
     </div>
   );
