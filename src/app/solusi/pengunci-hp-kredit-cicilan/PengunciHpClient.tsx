@@ -260,7 +260,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                   "Pasang cepat 2 menit cukup Scan QR",
                 ].map((point) => (
                   <div key={point} className="flex items-center gap-2.5">
-                    <span className="w-5 h-5 rounded-full bg-[#00bfa5]/15 border border-[#00bfa5]/40 text-[#22ebcb] flex items-center justify-center shrink-0">
+                    <span className="w-5 h-5 rounded-full bg-[#00bfa5] text-[#041527] flex items-center justify-center shrink-0">
                       <CheckIcon className="w-3 h-3" />
                     </span>
                     <span>{point}</span>
@@ -348,7 +348,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
-                      <div className="w-11 h-11 rounded-xl bg-[#071a2f] text-[#22ebcb] flex items-center justify-center shadow-xs">
+                      <div className="w-11 h-11 rounded-xl bg-[#00a896] text-white flex items-center justify-center shadow-xs">
                         {item.icon}
                       </div>
                       <span className="text-xs font-bold text-slate-400 tracking-wider">
@@ -376,7 +376,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
       <section id="perbandingan" className="bg-white py-16 sm:py-20 px-5 sm:px-8 border-t border-slate-200/70">
         <div className="max-w-[1140px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold tracking-wide">
+            <span className="inline-block px-3.5 py-1 rounded-full bg-[#eaf6f6] border border-[#bce3e0] text-[#0f535c] text-xs font-semibold tracking-wide">
               Perbandingan Operasional
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0c1e35] mt-3 tracking-tight">
@@ -395,8 +395,8 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 <div className="col-span-5 text-xs font-bold uppercase tracking-wider text-slate-500">
                   Situasi di Lapangan
                 </div>
-                <div className="col-span-7 flex items-center gap-2 text-sm font-bold text-rose-700">
-                  <span className="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                <div className="col-span-7 flex items-center gap-2 text-sm font-bold text-slate-600">
+                  <span className="w-5 h-5 rounded-full bg-slate-200 text-slate-500 flex items-center justify-center shrink-0">
                     <XMarkIcon className="w-3 h-3" />
                   </span>
                   <span>Cara Manual (Tanpa Sistem)</span>
@@ -410,7 +410,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                       {row.aspect}
                     </div>
                     <div className="col-span-7 text-xs sm:text-[13px] text-slate-600 leading-relaxed flex items-start gap-2.5">
-                      <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-rose-100/80 text-rose-500 flex items-center justify-center">
+                      <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-slate-200 text-slate-500 flex items-center justify-center">
                         <XMarkIcon className="w-2.5 h-2.5" />
                       </span>
                       <span>{row.manual}</span>
@@ -420,8 +420,8 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               </div>
             </div>
 
-            {/* Right Column: Highlighted Amanin Card */}
-            <div className="md:col-span-5 rounded-2xl border-2 border-[#00bfa5] bg-white shadow-[0_20px_50px_rgba(0,191,165,0.14)] overflow-hidden flex flex-col relative">
+            {/* Right Column: Highlighted Amanin Tosca Card */}
+            <div className="md:col-span-5 rounded-2xl border-2 border-[#00bfa5] bg-white shadow-[0_20px_50px_rgba(0,168,150,0.14)] overflow-hidden flex flex-col relative">
               <div className="bg-[#071a2f] text-white px-6 py-5 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
                   <span className="w-7 h-7 rounded-lg bg-[#00bfa5]/20 border border-[#00bfa5]/40 text-[#22ebcb] flex items-center justify-center">
@@ -436,20 +436,20 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 </span>
               </div>
 
-              <div className="divide-y divide-slate-100 flex-1 flex flex-col justify-between">
+              <div className="divide-y divide-[#bce3e0]/60 flex-1 flex flex-col justify-between">
                 {COMPARISON_ROWS.map((row) => (
-                  <div key={row.aspect} className="px-6 py-5 bg-emerald-50/30 hover:bg-emerald-50/60 transition flex items-start gap-3 flex-1">
-                    <span className="mt-0.5 shrink-0 w-5 h-5 rounded-full bg-[#00bfa5]/15 border border-[#00bfa5]/30 text-[#0f535c] flex items-center justify-center">
+                  <div key={row.aspect} className="px-6 py-5 bg-[#eaf6f6]/55 hover:bg-[#eaf6f6]/90 transition flex items-start gap-3 flex-1">
+                    <span className="mt-0.5 shrink-0 w-5 h-5 rounded-full bg-[#00a896] text-white flex items-center justify-center">
                       <CheckIcon className="w-3 h-3" />
                     </span>
-                    <span className="text-xs sm:text-[13.5px] font-medium text-slate-800 leading-relaxed">
+                    <span className="text-xs sm:text-[13.5px] font-medium text-[#0c1e35] leading-relaxed">
                       {row.amanin}
                     </span>
                   </div>
                 ))}
               </div>
 
-              <div className="p-5 bg-[#f4fbfa] border-t border-[#bce3e0]/60">
+              <div className="p-5 bg-[#eaf6f6]/80 border-t border-[#bce3e0]">
                 <button
                   type="button"
                   onClick={() => openDemoModal("Simulasi Perbandingan Sistem Amanin")}
@@ -470,17 +470,17 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                   {row.aspect}
                 </div>
                 <div className="p-4 space-y-3">
-                  <div className="flex items-start gap-2.5 text-xs text-slate-600 bg-rose-50/50 p-3 rounded-xl border border-rose-100">
-                    <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center">
+                  <div className="flex items-start gap-2.5 text-xs text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                    <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-slate-200 text-slate-500 flex items-center justify-center">
                       <XMarkIcon className="w-3 h-3" />
                     </span>
                     <div>
-                      <span className="block font-bold text-rose-700 mb-0.5">Cara Manual</span>
+                      <span className="block font-bold text-slate-700 mb-0.5">Cara Manual</span>
                       <span>{row.manual}</span>
                     </div>
                   </div>
-                  <div className="flex items-start gap-2.5 text-xs text-slate-800 bg-emerald-50/60 p-3 rounded-xl border border-emerald-200/70">
-                    <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                  <div className="flex items-start gap-2.5 text-xs text-[#0c1e35] bg-[#eaf6f6]/75 p-3 rounded-xl border border-[#bce3e0]">
+                    <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-[#00a896] text-white flex items-center justify-center">
                       <CheckIcon className="w-3 h-3" />
                     </span>
                     <div>
