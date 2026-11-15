@@ -48,28 +48,28 @@ export const metadata: Metadata = {
 
 const INSTALLMENT_FAQS: FaqItem[] = [
   {
-    q: "Apakah kunci Amanin MDM akan hilang jika nasabah melakukan Factory Reset?",
-    a: "Tidak. Amanin menggunakan teknologi Android Enterprise (Device Owner) yang tertanam pada level sistem. Fitur Factory Reset melalui menu Pengaturan maupun tombol fisik (Recovery Mode) dapat diblokir sepenuhnya selama masa cicilan berlangsung.",
+    q: "Apakah kunci Amanin akan hilang jika pembeli melakukan Reset Pabrik (Factory Reset)?",
+    a: "Tidak. Proteksi Amanin tertanam langsung di sistem HP Android. Menu Reset Pabrik dari Pengaturan maupun reset paksa lewat tombol fisik HP otomatis diblokir selama cicilan belum lunas.",
   },
   {
-    q: "Bagaimana tampilan HP nasabah saat dikunci karena telat bayar cicilan?",
-    a: "Layar smartphone nasabah akan otomatis menampilkan layar penguncian penuh (Kiosk Lockdown) berisi informasi tagihan yang tertunggak, nomor rekening/Virtual Account pembayaran, serta tombol hubungi admin/CS. Nasabah tidak bisa membuka WhatsApp, kamera, game, atau aplikasi lainnya sampai cicilan dibayarkan.",
+    q: "Bagaimana tampilan HP pembeli saat dikunci karena telat bayar cicilan?",
+    a: "Layar HP pembeli otomatis terkunci penuh dan menampilkan info tagihan yang tertunggak, nomor rekening/Virtual Account pembayaran, serta tombol hubungi admin toko. Pembeli tidak bisa membuka WhatsApp, kamera, game, atau aplikasi lain sampai angsuran dibayar.",
   },
   {
-    q: "Berapa lama proses pendaftaran (enrollment) HP baru di toko sebelum diserahkan ke pembeli?",
-    a: "Sangat cepat, hanya sekitar 2–3 menit. Admin toko cukup menyalakan HP baru (atau yang sudah di-reset), memindai kode Enrollment QR dari dashboard Amanin, dan seluruh proteksi anti-reset otomatis aktif.",
+    q: "Berapa lama proses pemasangan sistem Amanin di HP baru sebelum diserahkan ke pembeli?",
+    a: "Sangat cepat, hanya sekitar 2–3 menit. Admin toko cukup menyalakan HP, scan kode QR dari akun Amanin, dan proteksi anti-reset langsung aktif.",
   },
   {
-    q: "Bagaimana jika cicilan nasabah sudah lunas sepenuhnya?",
-    a: "Saat angsuran nasabah telah lunas 100%, admin dapat menekan tombol 'Release / Lepas Proteksi' dari dashboard Amanin dari jarak jauh. Perangkat akan kembali menjadi HP normal sepenuhnya tanpa perlu dibawa kembali ke toko.",
+    q: "Bagaimana jika cicilan pembeli sudah lunas sepenuhnya?",
+    a: "Saat angsuran sudah lunas 100%, admin cukup klik tombol 'Lepas Proteksi' dari panel admin Amanin. HP akan langsung kembali normal sepenuhnya dari jarak jauh tanpa pembeli perlu datang lagi ke toko.",
   },
   {
     q: "Merek HP Android apa saja yang bisa dipasang sistem pengunci cicilan Amanin?",
-    a: "Amanin mendukung hampir seluruh merek HP Android yang beredar di Indonesia seperti Samsung, Xiaomi, Redmi, POCO, OPPO, Vivo, Realme, Infinix, Tecno, dan Itel dengan sistem operasi Android 8.0 ke atas.",
+    a: "Amanin mendukung hampir seluruh merek HP Android yang beredar di Indonesia seperti Samsung, Xiaomi, Redmi, POCO, OPPO, Vivo, Realme, Infinix, Tecno, dan Itel (Android 8.0 ke atas).",
   },
   {
-    q: "Apakah Amanin MDM aman secara hukum dan tidak melanggar privasi nasabah?",
-    a: "Ya. Pemasangan sistem pengunci dilakukan secara transparan dengan persetujuan nasabah pada akad perjanjian kredit di awal. Amanin hanya mengelola kebijakan penguncian layar dan pencegahan reset pabrik, serta tidak mengakses data pribadi nasabah seperti isi chat WhatsApp, galeri foto, maupun kontak.",
+    q: "Apakah sistem Amanin aman secara hukum dan tidak mengganggu privasi pembeli?",
+    a: "Ya. Pemasangan sistem dilakukan secara terbuka dengan persetujuan pembeli di surat perjanjian kredit awal. Amanin hanya mengatur kunci layar dan blokir reset pabrik—tidak mengintip isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
   },
 ];
 

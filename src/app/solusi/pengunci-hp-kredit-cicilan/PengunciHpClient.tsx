@@ -122,54 +122,54 @@ function TrendingUpIcon({ className = "w-5 h-5" }: { className?: string }) {
 const WORKFLOW_STEPS = [
   {
     step: "01",
-    tag: "Aktivasi 2 Menit",
-    title: "Scan Enrollment QR",
-    desc: "Saat serah terima unit di toko atau kantor cabang, pindai QR Amanin untuk mengaktifkan proteksi Android Enterprise Device Owner.",
+    tag: "Cukup 2 Menit",
+    title: "Scan QR Saat Serah Terima",
+    desc: "Sebelum HP diserahkan ke pembeli di toko atau cabang, admin cukup scan kode QR dari akun Amanin untuk mengaktifkan pengaman.",
     icon: <QrCodeIcon className="w-5 h-5" />,
   },
   {
     step: "02",
-    tag: "Anti Factory Reset",
-    title: "Blokir Reset & Uninstall",
-    desc: "Nasabah tidak dapat menghapus aplikasi pengaman, masuk ke mode reset pabrik (Recovery), maupun mengganti ROM perangkat.",
+    tag: "Anti Reset Pabrik",
+    title: "Blokir Reset & Hapus Aplikasi",
+    desc: "Pembeli tidak bisa menghapus aplikasi pengaman, tidak bisa reset pabrik dari Pengaturan, dan tidak bisa reset paksa lewat tombol HP.",
     icon: <ShieldCheckIcon className="w-5 h-5" />,
   },
   {
     step: "03",
-    tag: "1-Klik Lockdown",
-    title: "Kunci Saat Menunggak",
-    desc: "Jika pembayaran terlambat, kunci perangkat dari dashboard. Layar HP otomatis terkunci dan menampilkan detail tagihan serta kontak admin.",
+    tag: "Kunci 1 Klik",
+    title: "Kunci Layar Saat Telat Bayar",
+    desc: "Jika cicilan melewati jatuh tempo, kunci HP dari HP/laptop admin. Layar pembeli langsung terkunci dan menampilkan info tagihan serta kontak toko.",
     icon: <LockClosedIcon className="w-5 h-5" />,
   },
   {
     step: "04",
-    tag: "Remote Release",
-    title: "Buka & Lepas Saat Lunas",
-    desc: "Buka kunci seketika setelah angsuran dibayar, dan lepaskan proteksi permanen jarak jauh saat cicilan lunas tanpa perlu ke toko.",
+    tag: "Lepas Jarak Jauh",
+    title: "Buka Otomatis Saat Lunas",
+    desc: "Buka kunci seketika setelah angsuran masuk, dan lepas proteksi secara permanen dari jarak jauh saat cicilan lunas tanpa perlu ke toko.",
     icon: <UnlockIcon className="w-5 h-5" />,
   },
 ];
 
 const COMPARISON_ROWS = [
   {
-    aspect: "Saat Nasabah Menunggak Cicilan",
-    manual: "Harus menagih manual ke rumah; nomor WA admin sering diblokir nasabah.",
-    amanin: "Layar HP langsung dikunci jarak jauh; nasabah sendiri yang menghubungi admin untuk membayar.",
+    aspect: "Saat Pembeli Telat Bayar Cicilan",
+    manual: "Harus menagih manual ke rumah; nomor WhatsApp admin sering diblokir pembeli.",
+    amanin: "Layar HP langsung dikunci dari jarak jauh; pembeli sendiri yang menghubungi admin untuk membayar.",
   },
   {
-    aspect: "Risiko Factory Reset / Dijual Lagi",
-    manual: "Sangat rawan di-reset pabrik lalu digadaikan atau dijual ke pihak ketiga.",
-    amanin: "Menu Factory Reset & mode pemulihan terkunci permanen oleh kebijakan Android Enterprise.",
+    aspect: "Risiko HP Di-Reset & Dijual Lagi",
+    manual: "Sangat rawan di-reset pabrik lalu digadaikan atau dijual ke pihak lain.",
+    amanin: "Menu Reset Pabrik & reset paksa terkunci permanen selama cicilan belum lunas.",
   },
   {
-    aspect: "Kontrol Banyak Cabang Toko",
-    manual: "Rekap manual via spreadsheet yang rawan selisih data antar cabang.",
-    amanin: "Terpusat di 1 Dashboard Cloud dengan pembagian kuota & hak akses per cabang.",
+    aspect: "Pantau Banyak Cabang Toko",
+    manual: "Rekap manual pakai catatan atau Excel yang rawan selisih data antar cabang.",
+    amanin: "Semua cabang terpantau di 1 panel admin online dengan hak akses masing-masing cabang.",
   },
   {
-    aspect: "Pelepasan Kontrak Saat Lunas",
-    manual: "Tidak ada sistem kontrol perangkat sejak awal serah terima unit.",
-    amanin: "1-Klik unenroll jarak jauh tanpa nasabah perlu datang kembali ke toko.",
+    aspect: "Saat Cicilan Sudah Lunas",
+    manual: "Tidak ada kontrol perangkat sejak awal serah terima HP.",
+    amanin: "Cukup 1 klik lepas proteksi dari jarak jauh, HP kembali normal tanpa pembeli perlu datang ke toko.",
   },
 ];
 
@@ -242,22 +242,22 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               <h1 className="text-3xl sm:text-4xl xl:text-[42px] font-extrabold tracking-tight leading-[1.16]">
                 Aplikasi Pengunci HP Kredit &amp; Cicilan{" "}
                 <span className="text-[#00bfa5]">
-                  Jarak Jauh (Anti Factory Reset)
+                  Jarak Jauh (Anti Reset Pabrik)
                 </span>
               </h1>
 
               <p className="text-sm sm:text-base text-slate-300/90 leading-relaxed max-w-2xl">
-                Jalankan layanan cicilan smartphone mandiri dengan lebih aman.{" "}
-                <strong className="text-white font-semibold">Amanin MDM</strong>{" "}
-                membantu toko HP, distributor gadget, koperasi simpan pinjam, dan leasing mengunci layar perangkat secara otomatis saat angsuran menunggak serta mencegah unit di-reset paksa atau dijual ulang.
+                Jalankan layanan cicilan smartphone mandiri dengan tenang.{" "}
+                <strong className="text-white font-semibold">Amanin</strong>{" "}
+                membantu toko HP, distributor gadget, koperasi simpan pinjam, dan lembaga pembiayaan mengunci layar HP pembeli secara otomatis saat angsuran telat serta mencegah HP di-reset paksa atau dijual ulang.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs sm:text-sm text-slate-200">
                 {[
-                  "Kunci layar instan via Dashboard Cloud",
-                  "Blokir Factory Reset & Safe Mode",
+                  "Kunci layar instan dari HP atau laptop admin",
+                  "Blokir Reset Pabrik & hapus aplikasi paksa",
                   "Support Samsung, Xiaomi, OPPO, Vivo, Infinix",
-                  "Aktivasi cepat 2 menit via Scan QR",
+                  "Pasang cepat 2 menit cukup Scan QR",
                 ].map((point) => (
                   <div key={point} className="flex items-center gap-2.5">
                     <span className="w-5 h-5 rounded-full bg-[#00bfa5]/15 border border-[#00bfa5]/40 text-[#22ebcb] flex items-center justify-center shrink-0">
@@ -372,58 +372,130 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
         </div>
       </section>
 
-      {/* ================= PERBANDINGAN TANPA MDM VS AMANIN MDM ================= */}
+      {/* ================= PERBANDINGAN CARA MANUAL VS AMANIN ================= */}
       <section id="perbandingan" className="bg-white py-16 sm:py-20 px-5 sm:px-8 border-t border-slate-200/70">
-        <div className="max-w-[980px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-10">
+        <div className="max-w-[1140px] mx-auto">
+          <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="inline-block px-3.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold tracking-wide">
               Perbandingan Operasional
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0c1e35] mt-3 tracking-tight">
-              Kredit HP Tanpa Proteksi vs Dengan Amanin MDM
+              Kredit HP Cara Manual vs Dengan Amanin
             </h2>
+            <p className="text-sm sm:text-[15px] text-slate-600 mt-2.5">
+              Lihat perbedaan nyata pengelolaan kredit HP sebelum dan sesudah memakai sistem pengunci Amanin.
+            </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-xs">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr className="bg-[#071a2f] text-white">
-                  <th className="p-4 font-bold w-[28%]">Aspek Keamanan Bisnis</th>
-                  <th className="p-4 font-bold text-rose-200 w-[36%]">Kredit Manual (Tanpa MDM)</th>
-                  <th className="p-4 font-bold text-[#22ebcb] bg-[#0b2542] w-[36%]">Dengan Amanin MDM</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200 bg-white">
+          {/* Desktop Modern Comparison Matrix */}
+          <div className="hidden md:grid md:grid-cols-12 gap-5 items-stretch">
+            {/* Left & Middle Columns (Aspek + Cara Manual) */}
+            <div className="md:col-span-7 rounded-2xl border border-slate-200 bg-[#f9fbfd] overflow-hidden flex flex-col">
+              <div className="grid grid-cols-12 bg-slate-100/90 border-b border-slate-200 px-6 py-5 items-center">
+                <div className="col-span-5 text-xs font-bold uppercase tracking-wider text-slate-500">
+                  Situasi di Lapangan
+                </div>
+                <div className="col-span-7 flex items-center gap-2 text-sm font-bold text-rose-700">
+                  <span className="w-5 h-5 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                    <XMarkIcon className="w-3 h-3" />
+                  </span>
+                  <span>Cara Manual (Tanpa Sistem)</span>
+                </div>
+              </div>
+
+              <div className="divide-y divide-slate-200/80 flex-1 flex flex-col justify-between">
                 {COMPARISON_ROWS.map((row) => (
-                  <tr key={row.aspect}>
-                    <td className="p-4 font-semibold text-slate-800 align-top">
+                  <div key={row.aspect} className="grid grid-cols-12 px-6 py-5 gap-4 items-start flex-1">
+                    <div className="col-span-5 text-sm font-bold text-[#0c1e35] leading-snug">
                       {row.aspect}
-                    </td>
-                    <td className="p-4 text-slate-600 align-top">
-                      <div className="flex items-start gap-2">
-                        <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center">
-                          <XMarkIcon className="w-3 h-3" />
-                        </span>
-                        <span>{row.manual}</span>
-                      </div>
-                    </td>
-                    <td className="p-4 font-medium text-slate-800 bg-emerald-50/45 align-top">
-                      <div className="flex items-start gap-2">
-                        <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
-                          <CheckIcon className="w-3 h-3" />
-                        </span>
-                        <span>{row.amanin}</span>
-                      </div>
-                    </td>
-                  </tr>
+                    </div>
+                    <div className="col-span-7 text-xs sm:text-[13px] text-slate-600 leading-relaxed flex items-start gap-2.5">
+                      <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-rose-100/80 text-rose-500 flex items-center justify-center">
+                        <XMarkIcon className="w-2.5 h-2.5" />
+                      </span>
+                      <span>{row.manual}</span>
+                    </div>
+                  </div>
                 ))}
-              </tbody>
-            </table>
+              </div>
+            </div>
+
+            {/* Right Column: Highlighted Amanin Card */}
+            <div className="md:col-span-5 rounded-2xl border-2 border-[#00bfa5] bg-white shadow-[0_20px_50px_rgba(0,191,165,0.14)] overflow-hidden flex flex-col relative">
+              <div className="bg-[#071a2f] text-white px-6 py-5 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-2.5">
+                  <span className="w-7 h-7 rounded-lg bg-[#00bfa5]/20 border border-[#00bfa5]/40 text-[#22ebcb] flex items-center justify-center">
+                    <ShieldCheckIcon className="w-4 h-4" />
+                  </span>
+                  <span className="text-sm font-extrabold tracking-tight">
+                    Dengan Sistem Amanin
+                  </span>
+                </div>
+                <span className="px-2.5 py-1 rounded-full bg-[#00bfa5] text-[#041527] text-[10px] font-extrabold uppercase tracking-wider">
+                  Lebih Aman
+                </span>
+              </div>
+
+              <div className="divide-y divide-slate-100 flex-1 flex flex-col justify-between">
+                {COMPARISON_ROWS.map((row) => (
+                  <div key={row.aspect} className="px-6 py-5 bg-emerald-50/30 hover:bg-emerald-50/60 transition flex items-start gap-3 flex-1">
+                    <span className="mt-0.5 shrink-0 w-5 h-5 rounded-full bg-[#00bfa5]/15 border border-[#00bfa5]/30 text-[#0f535c] flex items-center justify-center">
+                      <CheckIcon className="w-3 h-3" />
+                    </span>
+                    <span className="text-xs sm:text-[13.5px] font-medium text-slate-800 leading-relaxed">
+                      {row.amanin}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="p-5 bg-[#f4fbfa] border-t border-[#bce3e0]/60">
+                <button
+                  type="button"
+                  onClick={() => openDemoModal("Simulasi Perbandingan Sistem Amanin")}
+                  className="group w-full btn-teal text-white font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl inline-flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <span>Coba Simulasi Sekarang</span>
+                  <ArrowRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {/* Mobile Stacked Comparison Cards */}
+          <div className="md:hidden space-y-4">
+            {COMPARISON_ROWS.map((row) => (
+              <div key={row.aspect} className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs">
+                <div className="bg-[#071a2f] text-white px-4 py-3 text-sm font-bold">
+                  {row.aspect}
+                </div>
+                <div className="p-4 space-y-3">
+                  <div className="flex items-start gap-2.5 text-xs text-slate-600 bg-rose-50/50 p-3 rounded-xl border border-rose-100">
+                    <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center">
+                      <XMarkIcon className="w-3 h-3" />
+                    </span>
+                    <div>
+                      <span className="block font-bold text-rose-700 mb-0.5">Cara Manual</span>
+                      <span>{row.manual}</span>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-2.5 text-xs text-slate-800 bg-emerald-50/60 p-3 rounded-xl border border-emerald-200/70">
+                    <span className="mt-0.5 shrink-0 w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                      <CheckIcon className="w-3 h-3" />
+                    </span>
+                    <div>
+                      <span className="block font-bold text-[#0f535c] mb-0.5">Dengan Amanin</span>
+                      <span className="font-medium">{row.amanin}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* ================= KEPERCAYAAN, LEGALITAS & ROI ================= */}
+      {/* ================= KEPERCAYAAN, LEGALITAS & NILAI BISNIS ================= */}
       <section id="keamanan-legalitas" className="bg-[#f9fbfd] py-16 sm:py-20 px-5 sm:px-8 border-t border-slate-200/70">
         <div className="max-w-[1240px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-12">
@@ -431,7 +503,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               Keamanan &amp; Nilai Bisnis
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0c1e35] mt-3 tracking-tight">
-              Aman secara prosedur, melindungi margin bisnis Anda
+              Aman secara prosedur, menjaga modal usaha Anda
             </h2>
           </div>
 
@@ -441,10 +513,10 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 <DocumentCheckIcon className="w-5 h-5" />
               </div>
               <h3 className="text-base font-bold text-[#0c1e35]">
-                Berbasis Persetujuan Akad
+                Sesuai Kesepakatan Kredit
               </h3>
               <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
-                Aktivasi MDM dilakukan secara transparan saat serah terima unit dengan persetujuan tertulis nasabah pada perjanjian kredit atau sewa-beli.
+                Pemasangan sistem pengaman dilakukan secara terbuka saat serah terima HP dengan persetujuan tertulis pembeli di surat perjanjian cicilan.
               </p>
             </div>
 
@@ -453,10 +525,10 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 <ShieldCheckIcon className="w-5 h-5" />
               </div>
               <h3 className="text-base font-bold text-[#0c1e35]">
-                Privasi Nasabah Terjaga
+                Privasi Pembeli Tetap Aman
               </h3>
               <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
-                Amanin hanya mengatur kebijakan penguncian layar dan pemblokiran reset pabrik—tidak menyadap chat WhatsApp, foto galeri, maupun data pribadi nasabah.
+                Amanin hanya mengatur kunci layar dan blokir reset pabrik—tidak bisa membuka isi chat WhatsApp, galeri foto, maupun data pribadi pembeli.
               </p>
             </div>
 
@@ -465,10 +537,10 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 <TrendingUpIcon className="w-5 h-5" />
               </div>
               <h3 className="text-base font-bold text-[#0c1e35]">
-                Proteksi Aset &amp; ROI Jelas
+                Modal &amp; Untung Lebih Terjaga
               </h3>
               <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
-                Mencegah 1 unit smartphone gagal bayar atau dijual paksa sudah menyelamatkan omzet jutaan rupiah—jauh melampaui biaya lisensi perangkat per unit.
+                Menyelamatkan 1 unit HP saja dari risiko gagal bayar atau dijual paksa sudah melindungi modal jutaan rupiah—jauh lebih hemat dibanding biaya sistemnya.
               </p>
             </div>
           </div>
