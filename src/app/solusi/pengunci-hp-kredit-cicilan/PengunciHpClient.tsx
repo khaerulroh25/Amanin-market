@@ -294,18 +294,23 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
 
             {/* Right Visual: Locked Device App Screen Mockup */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="relative w-full max-w-[340px] sm:max-w-[360px]">
+              <div className="relative w-full max-w-[340px] sm:max-w-[380px]">
+                {/* Soft ambient teal glow behind transparent mockup */}
                 <div
-                  className="absolute -inset-4 rounded-[36px] bg-[#00bfa5]/15 blur-2xl pointer-events-none"
+                  className="pointer-events-none absolute -inset-6 rounded-full opacity-75 blur-3xl animate-pulse"
+                  style={{
+                    background:
+                      "radial-gradient(circle at 50% 50%, rgba(0, 191, 165, 0.32), rgba(2, 132, 199, 0.14) 55%, transparent 78%)",
+                  }}
                   aria-hidden="true"
                 />
-                <div className="relative rounded-3xl overflow-hidden border border-white/15 bg-[#081b31]/90 shadow-[0_24px_64px_rgba(0,0,0,0.5)]">
+                <div className="relative animate-[securityShieldFloat_5s_ease-in-out_infinite] transition-transform duration-500 hover:scale-[1.02]">
                   <img
                     src="/images/Locked Device App Screen Mockup.png"
                     alt="Tampilan layar HP cicilan terkunci otomatis oleh aplikasi pengunci HP kredit Amanin MDM"
                     width={1024}
                     height={1536}
-                    className="w-full h-auto block object-cover"
+                    className="w-full h-auto block select-none drop-shadow-[0_24px_48px_rgba(0,0,0,0.6)]"
                   />
                 </div>
               </div>
