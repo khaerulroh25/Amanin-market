@@ -136,12 +136,10 @@ export default function MdmPerusahaanPage() {
               ← Kembali ke Beranda
             </Link>
             <a
-              href={waEnterpriseUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="https://systems.amanin.cloud/register"
               className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2"
             >
-              <span>Jadwalkan Demo Enterprise</span>
+              <span>Coba Gratis</span>
               <span aria-hidden="true">→</span>
             </a>
           </div>
@@ -358,12 +356,10 @@ export default function MdmPerusahaanPage() {
           </p>
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
             <a
-              href={waEnterpriseUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="https://systems.amanin.cloud/register"
               className="btn-teal text-white font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2"
             >
-              <span>Jadwalkan Demo dengan Tim Teknis</span>
+              <span>Coba Gratis Sekarang</span>
               <span>→</span>
             </a>
             <Link

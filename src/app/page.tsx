@@ -7,8 +7,10 @@ import { HeroMockup } from "@/components/HeroMockup";
 import { DemoModal } from "@/components/DemoModal";
 import { IndonesiaMap } from "@/components/IndonesiaMap";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import { PricingSection } from "@/components/PricingSection";
 
 const WHATSAPP_NUMBER = "6285814064274";
+const REGISTER_URL = "https://systems.amanin.cloud/register";
 
 const INITIAL_POLICIES = [
   { id: "install", label: "Batasi instalasi aplikasi", enabled: true },
@@ -130,19 +132,21 @@ export default function AmaninLandingPage() {
             <a href="#keamanan" className="hover:text-[#22ebcb] transition">
               Keamanan
             </a>
+            <a href="#harga" className="hover:text-[#22ebcb] transition">
+              Harga
+            </a>
             <a href="#faq" className="hover:text-[#22ebcb] transition">
               FAQ
             </a>
           </nav>
 
-          <button
-            type="button"
-            onClick={() => openDemoModal("Jadwalkan Demo Amanin")}
+          <a
+            href={REGISTER_URL}
             className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2 cursor-pointer"
           >
-            <span>Jadwalkan Demo</span>
+            <span>Coba Gratis</span>
             <span aria-hidden="true">→</span>
-          </button>
+          </a>
         </header>
 
         {/* HERO MAIN CONTENT */}
@@ -166,20 +170,19 @@ export default function AmaninLandingPage() {
               </p>
 
               <div className="pt-2 flex flex-wrap items-center gap-3.5">
-                <button
-                  type="button"
-                  onClick={() => openDemoModal("Jadwalkan Demo Amanin")}
+                <a
+                  href={REGISTER_URL}
                   className="btn-teal text-white font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2.5 cursor-pointer"
                 >
-                  <span>Jadwalkan Demo</span>
+                  <span>Coba Gratis</span>
                   <span aria-hidden="true">→</span>
-                </button>
+                </a>
 
                 <a
-                  href="#fitur"
+                  href="#harga"
                   className="btn-secondary-shimmer px-6 py-3 rounded-lg border border-slate-500/60 bg-white/[0.03] hover:bg-white/[0.08] text-white font-semibold text-sm transition"
                 >
-                  Lihat Fitur
+                  Lihat Harga
                 </a>
               </div>
             </div>
@@ -850,6 +853,9 @@ export default function AmaninLandingPage() {
         </div>
       </section>
 
+      {/* ================= SECTION 4B: HARGA & PAKET ================= */}
+      <PricingSection />
+
       {/* ================= SECTION 5: FAQ ================= */}
       <section id="faq" className="bg-[#f9fbfd] pt-16 sm:pt-20 pb-16 sm:pb-24 lg:pb-32 px-5 sm:px-8">
         <div className="max-w-[1140px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
@@ -963,18 +969,17 @@ export default function AmaninLandingPage() {
                 Siap mengelola perangkat Anda dengan lebih aman dan efisien?
               </h2>
               <p className="text-sm sm:text-[15px] text-slate-300 max-w-lg leading-relaxed">
-                Jadwalkan demo sekarang dan lihat bagaimana Amanin dapat mendukung operasional bisnis Anda.
+                Daftar dan coba gratis sekarang untuk melihat bagaimana Amanin mendukung operasional bisnis Anda.
               </p>
 
               <div className="pt-3 flex flex-wrap items-center gap-3.5">
-                <button
-                  type="button"
-                  onClick={() => openDemoModal("Jadwalkan Demo Amanin")}
+                <a
+                  href={REGISTER_URL}
                   className="btn-teal text-white font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2.5 cursor-pointer"
                 >
-                  <span>Jadwalkan Demo</span>
+                  <span>Coba Gratis</span>
                   <span aria-hidden="true">→</span>
-                </button>
+                </a>
 
                 <a
                   href={salesWhatsAppUrl}
