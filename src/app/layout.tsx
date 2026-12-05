@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 const inter = Inter({
@@ -161,6 +162,7 @@ export default function RootLayout({
         />
       </head>
       <body className="antialiased selection:bg-[#00bfa5] selection:text-white">
+        <GoogleAnalytics />
         {children}
       </body>
     </html>
