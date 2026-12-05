@@ -349,6 +349,9 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
             <a href="#faq" className="hover:text-[#22ebcb] transition">
               FAQ
             </a>
+            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
+              Panduan
+            </Link>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -848,7 +851,22 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               href="/solusi/mdm-android-perusahaan"
               className="hover:text-[#22ebcb] transition"
             >
-              Lihat Solusi MDM Perusahaan
+              Solusi MDM Perusahaan
+            </Link>
+            <span aria-hidden="true" className="text-slate-600">
+              •
+            </span>
+            <Link
+              href="/solusi/kiosk-mode-tablet-kasir-pos"
+              className="hover:text-[#22ebcb] transition"
+            >
+              Kiosk Mode Kasir POS
+            </Link>
+            <span aria-hidden="true" className="text-slate-600">
+              •
+            </span>
+            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
+              Panduan Kredit HP
             </Link>
             <span aria-hidden="true" className="text-slate-600">
               •

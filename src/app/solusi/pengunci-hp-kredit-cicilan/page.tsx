@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { PengunciHpClient, type FaqItem } from "./PengunciHpClient";
 
 export const metadata: Metadata = {
-  title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset | Amanin",
+  title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset (Mulai Rp10.000) | Amanin",
   description:
-    "Aplikasi pengunci HP kredit & cicilan otomatis untuk toko HP, koperasi, dan leasing. Kunci layar jarak jauh & blokir factory reset. Jadwalkan demo gratis!",
+    "Aplikasi pengunci HP kredit & cicilan jarak jauh anti factory reset untuk toko HP, koperasi, & leasing. Mulai Rp10.000/HP/bulan, setup 2 menit via QR. Coba Gratis 7 Hari!",
   keywords: [
     "aplikasi pengunci hp kredit",
     "aplikasi lock hp cicilan",
@@ -104,11 +104,14 @@ export default function PengunciHpKreditPage() {
       description:
         "Sistem pengunci HP kredit dan cicilan jarak jauh dengan proteksi anti factory reset untuk toko smartphone, koperasi, BPR, dan lembaga pembiayaan di Indonesia.",
       offers: {
-        "@type": "Offer",
-        price: "0",
+        "@type": "AggregateOffer",
+        lowPrice: "10000",
+        highPrice: "12000",
         priceCurrency: "IDR",
+        offerCount: "2",
         availability: "https://schema.org/InStock",
-        description: "Tersedia sesi demo dan konsultasi gratis sebelum berlangganan.",
+        description:
+          "Mulai Rp10.000/device/bulan (Bundling min. 50 device) atau Rp12.000/device/bulan (Non-Bundling tanpa minimum). Tersedia Coba Gratis 7 Hari untuk 2 perangkat.",
       },
     },
     {

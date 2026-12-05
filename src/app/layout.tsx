@@ -11,9 +11,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://amanin.cloud"),
-  title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan & Perusahaan",
+  title: "Amanin MDM Indonesia — Pengunci HP Kredit, Kiosk Mode & Kontrol Android",
   description:
-    "Kelola, pantau, dan amankan perangkat Android dalam satu dashboard. Pantau status perangkat, atur kebijakan penggunaan, dan sederhanakan proses enrollment untuk operasional bisnis dan perangkat cicilan.",
+    "Platform Mobile Device Management (MDM) Android Indonesia mulai Rp10.000/HP/bulan. Kunci HP cicilan jarak jauh anti-reset, Kiosk Mode kasir POS, & kontrol multi-cabang. Coba Gratis 7 Hari!",
   icons: {
     icon: [
       { url: "/favicon.png", type: "image/png", sizes: "48x48" },
@@ -107,9 +107,14 @@ export default function RootLayout({
       description:
         "Platform Mobile Device Management (MDM) untuk mengelola perangkat Android, khususnya perangkat cicilan dan operasional multi-cabang, dalam satu dashboard yang aman dan mudah digunakan.",
       offers: {
-        "@type": "Offer",
+        "@type": "AggregateOffer",
+        lowPrice: "10000",
+        highPrice: "12000",
         priceCurrency: "IDR",
+        offerCount: "2",
         availability: "https://schema.org/InStock",
+        description:
+          "Paket Non-Bundling Rp12.000/device/bulan (tanpa minimum) dan Bundling Rp10.000/device/bulan (min. 50 device). Tersedia Coba Gratis 7 Hari.",
       },
     },
     {

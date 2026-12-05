@@ -138,6 +138,9 @@ export default function AmaninLandingPage() {
             <a href="#faq" className="hover:text-[#22ebcb] transition">
               FAQ
             </a>
+            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
+              Panduan
+            </Link>
           </nav>
 
           <a
@@ -1011,6 +1014,36 @@ export default function AmaninLandingPage() {
                 />
               </div>
             </div>
+          </div>
+
+          {/* Clean SEO Footer Links */}
+          <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <Link
+                href="/solusi/pengunci-hp-kredit-cicilan"
+                className="hover:text-[#22ebcb] transition"
+              >
+                Pengunci HP Kredit &amp; Cicilan
+              </Link>
+              <Link
+                href="/solusi/mdm-android-perusahaan"
+                className="hover:text-[#22ebcb] transition"
+              >
+                MDM Android Perusahaan
+              </Link>
+              <Link
+                href="/solusi/kiosk-mode-tablet-kasir-pos"
+                className="hover:text-[#22ebcb] transition"
+              >
+                Kiosk Mode Kasir POS
+              </Link>
+              <Link href="/panduan" className="hover:text-[#22ebcb] transition">
+                Panduan &amp; Artikel
+              </Link>
+            </div>
+            <span className="text-slate-500">
+              © {new Date().getFullYear()} Amanin MDM Indonesia
+            </span>
           </div>
         </div>
       </footer>
