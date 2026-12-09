@@ -25,6 +25,22 @@ export const metadata: Metadata = {
 
 const GUIDES = [
   {
+    href: "/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+    category: "FAKTA ANTI-RESET",
+    readTime: "5 menit baca",
+    title:
+      "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset",
+    desc: "Jawaban tuntas apakah HP cicilan bisa di-reset lewat Pengaturan atau Recovery Mode, beda App Lock biasa vs MDM + Google FRP, serta tips untuk toko HP & pembeli.",
+  },
+  {
+    href: "/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+    category: "PERBANDINGAN SOLUSI",
+    readTime: "5 menit baca",
+    title:
+      "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri",
+    desc: "Perbandingan sistem pengunci kredit HP untuk usaha, perorangan, konter, dan koperasi: dukungan semua merek Android, kendali penuh margin, & biaya mulai Rp10.000/HP.",
+  },
+  {
     href: "/panduan/cara-mengunci-hp-kredit-jarak-jauh",
     category: "TEKNIS & PROTEKSI",
     readTime: "5 menit baca",
