@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { KitaPantauLogo } from "@/components/KitaPantauLogo";
-import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import { BlogArticleLayout } from "@/components/BlogArticleLayout";
+import { buildArticleMetadata } from "@/lib/articleSeo";
 
-const REGISTER_URL = "https://system.kitapantau.com/register";
+const SLUG = "apakah-hp-kredit-bisa-di-reset-pabrik";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildArticleMetadata({
+  slug: SLUG,
   title:
     "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset | KitaPantau",
   description:
     "Apakah HP kredit / cicilan bisa di-reset pabrik lewat Pengaturan atau Recovery Mode? Simak jawaban lengkap beda App Lock biasa vs MDM Android Enterprise + Google FRP untuk toko HP & pembeli.",
+  ogTitle:
+    "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerjanya | KitaPantau",
+  ogDescription:
+    "Penjelasan lengkap apakah HP cicilan bisa di-factory reset melalui Pengaturan maupun Recovery Mode, serta cara kerja proteksi anti-reset MDM Android Enterprise.",
   keywords: [
     "apakah hp kredit bisa di reset",
     "hp kredit apakah bisa di reset",
@@ -20,21 +24,7 @@ export const metadata: Metadata = {
     "aplikasi pengunci hp kredit anti reset",
     "KitaPantau MDM",
   ],
-  alternates: {
-    canonical:
-      "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
-  },
-  openGraph: {
-    title:
-      "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerjanya | KitaPantau",
-    description:
-      "Penjelasan lengkap apakah HP cicilan bisa di-factory reset melalui Pengaturan maupun Recovery Mode, serta cara kerja proteksi anti-reset MDM Android Enterprise.",
-    url: "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
-    siteName: "KitaPantau MDM Indonesia",
-    type: "article",
-    locale: "id_ID",
-  },
-};
+});
 
 const RESET_FAQS = [
   {
@@ -56,364 +46,248 @@ const RESET_FAQS = [
 ];
 
 export default function ApakahHpKreditBisaDiResetPage() {
-  const jsonLd = [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Beranda",
-          item: "https://kitapantau.com",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Blog",
-          item: "https://kitapantau.com/blog",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Apakah HP Kredit Bisa di Reset Pabrik?",
-          item: "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
-        },
-      ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      headline:
-        "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset",
-      description:
-        "Jawaban lengkap apakah HP kredit dan cicilan bisa di-reset pabrik lewat Pengaturan maupun Recovery Mode, serta cara toko HP mengaktifkan proteksi anti-reset MDM.",
-      author: {
-        "@type": "Organization",
-        name: "Tim KitaPantau MDM Indonesia",
-        url: "https://kitapantau.com",
-      },
-      publisher: {
-        "@type": "Organization",
-        name: "KitaPantau",
-        logo: {
-          "@type": "ImageObject",
-          url: "https://kitapantau.com/favicon.png",
-        },
-      },
-      datePublished: "2026-12-09",
-      dateModified: "2026-12-09",
-      mainEntityOfPage:
-        "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: RESET_FAQS.map((item) => ({
-        "@type": "Question",
-        name: item.q,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: item.a,
-        },
-      })),
-    },
-  ];
-
   return (
-    <div className="min-h-screen flex flex-col bg-[#061527] text-slate-900">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+    <BlogArticleLayout
+      slug={SLUG}
+      category="ANTI-RESET"
+      breadcrumbTitle="Apakah HP Kredit Bisa di Reset Pabrik?"
+      title="Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset"
+      lead="Pertanyaan 'apakah HP kreditan bisa di-reset pabrik?' sering dicari baik oleh pemilik toko HP yang ingin melindungi modal usahanya maupun calon pembeli HP bekas. Berikut jawaban jujur, perbandingan jenis pengunci, dan penjelasan teknis lengkapnya."
+      schemaHeadline="Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset"
+      schemaDescription="Jawaban lengkap apakah HP kredit dan cicilan bisa di-reset pabrik lewat Pengaturan maupun Recovery Mode, serta cara toko HP mengaktifkan proteksi anti-reset MDM."
+      publishedAt="9 Desember 2026"
+      dateIso="2026-12-09"
+      readTime="5 menit baca"
+      illustrationVariant="anti-reset"
+      quickSummaryBadge="JAWABAN SINGKAT"
+      quickSummaryTitle="HP kredit yang dipasangi sistem pengaman MDM Android Enterprise (seperti KitaPantau MDM) TIDAK BISA di-reset pabrik selama masa cicilan berlangsung. Menu Reset Pabrik di Pengaturan otomatis diblokir sistem, dan jika dipaksa reset lewat tombol Recovery Mode, HP akan terkunci oleh Google FRP Admin."
+      quickSummaryNote="Sebaliknya, jika toko HP hanya memasang aplikasi pengunci layar biasa dari Play Store (bukan MDM Device Owner), HP tersebut masih sangat mudah di-reset pabrik dalam hitungan menit."
+      tocItems={[
+        {
+          id: "perbandingan-ketahanan",
+          label: "Perbandingan Ketahanan HP Kredit Terhadap Reset Pabrik",
+        },
+        {
+          id: "cara-kerja-recovery-frp",
+          label: "Jika Dipaksa Reset Lewat Recovery Mode & Safe Mode",
+        },
+        {
+          id: "panduan-toko-dan-pembeli",
+          label: "Panduan Praktis untuk Pemilik Toko HP & Pembeli Bekas",
+        },
+        {
+          id: "cara-lepas-lunas",
+          label: "Kapan & Bagaimana Proteksi Dilepas Saat Cicilan Lunas",
+        },
+      ]}
+      midCtaEyebrow="UNTUK TOKO HP, KONTER & KOPERASI"
+      midCtaTitle="Ingin unit kredit HP toko Anda 100% anti-reset?"
+      midCtaDesc="Uji langsung KitaPantau MDM gratis 7 hari (kuota 2 perangkat, tanpa kartu kredit). Biaya mulai Rp10.000/device/bulan."
+      faqTitle="Pertanyaan Seputar Reset HP Kredit"
+      faqs={RESET_FAQS}
+      relatedLinks={[
+        {
+          href: "/blog/cara-mengunci-hp-kredit-jarak-jauh",
+          badge: "KEAMANAN",
+          title: "Cara Mengunci HP Kredit Jarak Jauh (Anti-Reset) →",
+          desc: "Langkah teknis setup Android Enterprise Device Owner via Scan QR dalam 2 menit.",
+        },
+        {
+          href: "/solusi/pengunci-hp-kredit-cicilan",
+          badge: "HALAMAN SOLUSI",
+          title: "Aplikasi Pengunci HP Kredit & Cicilan KitaPantau →",
+          desc: "Kunci layar jarak jauh 1 klik, blokir reset pabrik, & daftar harga lengkap.",
+        },
+      ]}
+    >
+      {/* Section 1 */}
+      <section id="perbandingan-ketahanan" className="space-y-4 scroll-mt-8">
+        <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
+          1. Perbandingan Ketahanan HP Kredit Terhadap Reset Pabrik
+        </h2>
+        <p className="text-sm sm:text-[15px]">
+          Bisa atau tidaknya HP cicilan di-reset sangat bergantung pada jenis
+          pengamanan yang dipasang toko sebelum serah terima unit. Di lapangan,
+          masih banyak konter HP atau usaha kredit mandiri yang mengira semua
+          aplikasi pengunci punya kekuatan yang sama—padahal celah keamanannya
+          berbeda jauh.
+        </p>
 
-      {/* Header */}
-      <div className="bg-hero-gradient text-white">
-        <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="KitaPantau Beranda">
-            <KitaPantauLogo size="md" />
-          </Link>
-          <div className="flex items-center gap-5">
-            <Link
-              href="/blog"
-              className="hidden sm:inline-block text-xs font-medium text-slate-300 hover:text-[#22ebcb] transition"
-            >
-              ← Semua Artikel
-            </Link>
-            <a
-              href={REGISTER_URL}
-              className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2"
-            >
-              <span>Coba Gratis</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </header>
-
-        <section className="max-w-[1240px] mx-auto px-5 sm:px-8 pt-7 sm:pt-10 pb-14">
-          <nav
-            aria-label="Breadcrumb"
-            className="mb-5 flex flex-wrap items-center gap-2 text-xs text-slate-400"
-          >
-            <Link href="/" className="hover:text-[#22ebcb] transition">
-              Beranda
-            </Link>
-            <span aria-hidden="true">›</span>
-            <Link href="/blog" className="hover:text-[#22ebcb] transition">
-              Blog
-            </Link>
-            <span aria-hidden="true">›</span>
-            <span className="text-slate-200 font-medium">
-              Apakah HP Kredit Bisa di Reset Pabrik?
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 space-y-2">
+            <span className="inline-block px-2.5 py-0.5 rounded bg-rose-100 text-rose-700 text-[10.5px] font-bold uppercase">
+              Sangat Rawan
             </span>
-          </nav>
-
-          <div className="flex flex-wrap items-center gap-3 text-xs text-slate-300 mb-4">
-            <span className="px-3 py-1 rounded-full bg-white/[0.06] border border-white/15 text-[#22ebcb] font-bold uppercase tracking-wider text-[10.5px]">
-              FAKTA ANTI-RESET
-            </span>
-            <span>Diperbarui 9 Desember 2026 • 5 menit baca</span>
-          </div>
-
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight max-w-3xl">
-            Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta &amp; Cara Kerja
-            Anti-Reset
-          </h1>
-          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed max-w-3xl">
-            Pertanyaan <em>&ldquo;apakah HP kreditan bisa di-reset pabrik?&rdquo;</em>{" "}
-            sering dicari baik oleh pemilik toko HP yang ingin melindungi modal
-            usahanya maupun calon pembeli HP bekas. Berikut jawaban jujur dan
-            penjelasan teknis lengkapnya.
-          </p>
-        </section>
-      </div>
-
-      {/* Article Body */}
-      <main className="flex-1 bg-white py-12 sm:py-16 px-5 sm:px-8">
-        <article className="max-w-[820px] mx-auto space-y-10 text-slate-700 leading-relaxed">
-          {/* Quick Direct Answer Box (Featured Snippet Friendly) */}
-          <div className="rounded-2xl bg-[#f0fdfa] border-2 border-[#00bfa5] p-6 space-y-2.5">
-            <span className="inline-block px-3 py-0.5 rounded-full bg-[#00bfa5] text-[#041527] text-[11px] font-extrabold uppercase tracking-wider">
-              JAWABAN SINGKAT
-            </span>
-            <p className="text-sm sm:text-base font-bold text-[#0c1e35] leading-relaxed">
-              HP kredit yang dipasangi sistem pengaman MDM Android Enterprise
-              (seperti KitaPantau MDM) TIDAK BISA di-reset pabrik selama masa
-              cicilan berlangsung. Menu Reset Pabrik di Pengaturan otomatis
-              diblokir sistem, dan jika dipaksa reset lewat tombol Recovery Mode,
-              HP akan terkunci oleh Google FRP Admin.
-            </p>
-            <p className="text-xs sm:text-sm text-[#0f535c]">
-              Sebaliknya, jika toko HP hanya memasang aplikasi pengunci layar
-              biasa dari Play Store (bukan MDM Device Owner), HP tersebut masih
-              sangat mudah di-reset pabrik dalam hitungan menit.
+            <h3 className="text-base font-bold text-[#0c1e35]">
+              Kredit Tanpa Sistem
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              HP langsung bisa di-reset pabrik dari Pengaturan, diganti akun
+              Google, lalu dijual atau digadaikan oleh pembeli bermasalah.
             </p>
           </div>
 
-          {/* Comparison of 3 Types */}
-          <section className="space-y-4">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
-              1. Perbandingan Ketahanan HP Kredit Terhadap Reset Pabrik
-            </h2>
-            <p className="text-sm sm:text-[15px]">
-              Bisa atau tidaknya HP cicilan di-reset sangat bergantung pada
-              jenis pengamanan yang dipasang toko sebelum serah terima unit:
+          <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-5 space-y-2">
+            <span className="inline-block px-2.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10.5px] font-bold uppercase">
+              Mudah Dibobol
+            </span>
+            <h3 className="text-base font-bold text-[#0c1e35]">
+              App Lock Biasa
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              Aplikasi pengunci dari Play Store langsung hilang saat HP masuk
+              Safe Mode atau dilakukan Factory Reset lewat tombol Power + Volume.
             </p>
+          </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 space-y-2">
-                <span className="inline-block px-2.5 py-0.5 rounded bg-rose-100 text-rose-700 text-[10.5px] font-bold uppercase">
-                  Sangat Rawan
-                </span>
-                <h3 className="text-base font-bold text-[#0c1e35]">
-                  Kredit Tanpa Sistem
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  HP langsung bisa di-reset pabrik dari Pengaturan, diganti akun
-                  Google, lalu dijual atau digadaikan oleh pembeli nakal.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-5 space-y-2">
-                <span className="inline-block px-2.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10.5px] font-bold uppercase">
-                  Mudah Dibobol
-                </span>
-                <h3 className="text-base font-bold text-[#0c1e35]">
-                  App Lock Biasa
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Aplikasi pengunci dari Play Store langsung hilang saat HP
-                  masuk Safe Mode atau dilakukan Factory Reset lewat tombol
-                  Power + Volume.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border-2 border-[#00bfa5] bg-[#07182d] text-white p-5 space-y-2">
-                <span className="inline-block px-2.5 py-0.5 rounded bg-[#00bfa5] text-[#041527] text-[10.5px] font-extrabold uppercase">
-                  Aman Maksimal
-                </span>
-                <h3 className="text-base font-bold text-white">
-                  KitaPantau MDM (Device Owner)
-                </h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  Menu Reset Pabrik dinonaktifkan di level OS Android, USB
-                  Debugging diblokir, dan Google FRP Admin aktif mengunci jika
-                  dipaksa hard-reset.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* How Recovery Mode & FRP Works */}
-          <section className="space-y-3.5">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
-              2. Apa yang Terjadi Jika HP Kredit Dipaksa Reset Lewat Recovery
-              Mode?
-            </h2>
-            <p className="text-sm sm:text-[15px]">
-              Banyak pemilik konter HP khawatir pembeli akan mematikan HP lalu
-              menekan kombinasi tombol <strong>Power + Volume</strong> untuk
-              melakukan <em>Wipe Data / Factory Reset</em> melalui Recovery Mode.
-              Pada sistem MDM resmi berbasis Android Enterprise seperti{" "}
-              <strong>KitaPantau</strong>, ada tiga lapis perlindungan:
+          <div className="rounded-2xl border-2 border-[#00bfa5] bg-[#07182d] text-white p-5 space-y-2">
+            <span className="inline-block px-2.5 py-0.5 rounded bg-[#00bfa5] text-[#041527] text-[10.5px] font-extrabold uppercase">
+              Aman Maksimal
+            </span>
+            <h3 className="text-base font-bold text-white">
+              KitaPantau MDM (Device Owner)
+            </h3>
+            <p className="text-xs text-slate-300 leading-relaxed">
+              Menu Reset Pabrik dinonaktifkan di level OS Android, jalur ADB /
+              Opsi Pengembang diblokir, dan Google FRP Admin aktif mengunci jika
+              dipaksa hard-reset.
             </p>
-            <ul className="space-y-2.5 text-sm sm:text-[15px] pl-5 list-disc">
+          </div>
+        </div>
+
+        <p className="text-sm sm:text-[15px]">
+          Perbedaan kuncinya terletak pada hak akses sistem. Aplikasi pengunci
+          biasa hanya berjalan sebagai <em>aplikasi pengguna standar</em> yang
+          bisa dicopot atau dinonaktifkan oleh sistem Android kapan saja.
+          Sebaliknya, sistem Mobile Device Management (MDM) resmi seperti
+          KitaPantau terdaftar sebagai <strong>Device Owner</strong> langsung di
+          dalam ekosistem Android Enterprise Google.
+        </p>
+      </section>
+
+      {/* Section 2 */}
+      <section id="cara-kerja-recovery-frp" className="space-y-4 scroll-mt-8">
+        <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
+          2. Apa yang Terjadi Jika HP Kredit Dipaksa Reset Lewat Recovery Mode?
+        </h2>
+        <p className="text-sm sm:text-[15px]">
+          Kekhawatiran terbesar pemilik konter HP adalah skenario saat pembeli
+          mematikan ponsel lalu menekan kombinasi tombol{" "}
+          <strong>Power + Volume</strong> untuk melakukan{" "}
+          <em>Wipe Data / Factory Reset</em> melalui menu{" "}
+          <strong>Recovery Mode</strong>, atau membawa HP ke tempat servis
+          tidak resmi untuk dihapus paksa lewat kabel USB laptop.
+        </p>
+        <p className="text-sm sm:text-[15px]">
+          Pada sistem MDM resmi berbasis Android Enterprise seperti{" "}
+          <strong>KitaPantau</strong>, terdapat empat lapis pertahanan yang
+          bekerja bersamaan di level sistem operasi:
+        </p>
+        <ul className="space-y-3 text-sm sm:text-[15px] pl-5 list-disc">
+          <li>
+            <strong>Lapis 1 — Menu Reset Pabrik Mati Total:</strong> Kebijakan{" "}
+            <code>factoryResetDisabled</code> menonaktifkan tombol{" "}
+            <em>Hapus Semua Data (Factory Reset)</em> di menu Pengaturan
+            Android. Menu tersebut menjadi abu-abu atau memunculkan keterangan
+            dibatasi oleh administrator organisasi.
+          </li>
+          <li>
+            <strong>Lapis 2 — Blokir Opsi Pengembang, USB Debugging &amp; Safe Mode:</strong>{" "}
+            Pembeli tidak bisa mengaktifkan <em>Developer Options</em> / USB
+            Debugging (ADB) untuk mengoprek lewat komputer maupun mematikan
+            aplikasi pengaman lewat Safe Mode Android.
+          </li>
+          <li>
+            <strong>Lapis 3 — Google FRP Admin (Factory Reset Protection):</strong>{" "}
+            Jika HP dipaksa <em>wipe</em> dari Recovery Mode tombol fisik,
+            saat menyala kembali Android wajib meminta login akun Google Admin
+            milik toko sebelum bisa masuk ke layar utama. Tanpa otorisasi
+            admin, HP tidak dapat dipakai maupun dijual ulang.
+          </li>
+          <li>
+            <strong>Lapis 4 — Deteksi Peringatan Keamanan Real-Time:</strong>{" "}
+            Dashboard KitaPantau mencatat log peringatan apabila terdeteksi
+            indikasi <em>restart paksa</em>, pencabutan kartu SIM, atau
+            perangkat mendadak offline tidak wajar agar cabang bisa segera
+            menindaklanjuti.
+          </li>
+        </ul>
+      </section>
+
+      {/* Section 3 */}
+      <section id="panduan-toko-dan-pembeli" className="space-y-4 scroll-mt-8">
+        <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
+          3. Panduan Praktis untuk Pemilik Toko HP &amp; Calon Pembeli Bekas
+        </h2>
+        <p className="text-sm sm:text-[15px]">
+          Topik ini relevan untuk dua pihak sekaligus: pelaku usaha kredit HP
+          yang ingin mencegah gagal bayar, serta masyarakat umum yang hendak
+          membeli HP bekas agar tidak tertipu membeli unit cicilan macet.
+        </p>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div className="rounded-2xl border border-slate-200 bg-[#f9fbfd] p-5 space-y-3">
+            <h3 className="text-base font-bold text-[#0c1e35]">
+              Untuk Pemilik Toko HP / Koperasi
+            </h3>
+            <ul className="space-y-2 text-xs sm:text-sm text-slate-600 leading-relaxed list-disc pl-4">
               <li>
-                <strong>Lapis 1 — Menu Pengaturan Reset Mati Total:</strong>{" "}
-                Kebijakan <code>factoryResetDisabled</code> menonaktifkan tombol
-                reset di dalam pengaturan Android dan mencegah penambahan akun
-                pengguna baru.
+                Pasang MDM <strong>sebelum</strong> unit diserahkan (saat HP
+                masih di layar selamat datang awal lewat Scan QR 2 menit).
               </li>
               <li>
-                <strong>Lapis 2 — Google FRP Admin (Factory Reset Protection):</strong>{" "}
-                Jika HP dipaksa hard-reset lewat tombol fisik Recovery Mode,
-                saat menyala kembali Android wajib meminta login akun Google
-                Admin toko sebelum bisa masuk ke layar utama. HP tidak bisa
-                dipakai maupun dijual ulang.
+                Cantumkan persetujuan proteksi perangkat secara terbuka dalam
+                surat perjanjian cicilan yang ditandatangani pembeli.
               </li>
               <li>
-                <strong>Lapis 3 — Deteksi Anomali di Dashboard Cabang:</strong>{" "}
-                KitaPantau mencatat peringatan otomatis apabila terdeteksi{" "}
-                <em>restart paksa / berulang</em> atau perangkat mendadak
-                offline saat baterai masih tinggi.
+                Simpan data identitas pembeli, nomor WhatsApp aktif, dan tautkan
+                ke ID perangkat di dashboard agar penagihan rapi.
               </li>
             </ul>
-          </section>
-
-          {/* Dual Audience Advice */}
-          <section className="space-y-4">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
-              3. Penting Diketahui Pemilik Toko HP &amp; Pembeli
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <div className="rounded-2xl border border-slate-200 bg-[#f9fbfd] p-5 space-y-2">
-                <h3 className="text-base font-bold text-[#0c1e35]">
-                  Untuk Pemilik Toko HP / Koperasi
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Pastikan sistem MDM dipasang <strong>sebelum</strong> HP
-                  diberikan ke pembeli (saat layar awal / fresh reset via Scan
-                  QR 2 menit) dan cantumkan secara terbuka dalam surat
-                  perjanjian cicilan. Saat cicilan lunas, cukup 1 klik lepas
-                  proteksi dari jarak jauh.
-                </p>
-              </div>
-              <div className="rounded-2xl border border-slate-200 bg-[#f9fbfd] p-5 space-y-2">
-                <h3 className="text-base font-bold text-[#0c1e35]">
-                  Untuk Calon Pembeli HP Bekas
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Sebelum membeli HP second, selalu cek menu{" "}
-                  <em>Pengaturan → Tentang Ponsel</em> dan coba masuk ke menu
-                  Reset Pabrik (jangan dieksekusi, cukup cek apakah tombolnya
-                  aktif). Jika tertulis <em>&ldquo;Dikelola oleh organisasi&rdquo;</em>,
-                  artinya HP masih terikat cicilan.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* CTA Banner */}
-          <div className="rounded-2xl bg-[#07182d] text-white p-6 sm:p-8 border border-[#00bfa5]/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
-            <div className="space-y-1.5">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#22ebcb]">
-                UNTUK TOKO HP, KONTER &amp; KOPERASI
-              </span>
-              <h3 className="text-lg sm:text-xl font-extrabold">
-                Ingin unit kredit HP toko Anda 100% anti-reset?
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-300">
-                Uji langsung KitaPantau MDM gratis 7 hari (2 perangkat, tanpa kartu
-                kredit). Biaya mulai Rp10.000/HP/bulan.
-              </p>
-            </div>
-            <a
-              href={REGISTER_URL}
-              className="btn-teal text-white font-semibold text-sm px-6 py-3 rounded-xl inline-flex items-center gap-2 shrink-0"
-            >
-              <span>Coba Gratis 7 Hari</span>
-              <span aria-hidden="true">→</span>
-            </a>
           </div>
 
-          {/* FAQ */}
-          <section className="space-y-4 pt-2">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
-              Pertanyaan Seputar Reset HP Kredit
-            </h2>
-            <div className="space-y-3">
-              {RESET_FAQS.map((item) => (
-                <div
-                  key={item.q}
-                  className="rounded-xl border border-slate-200 bg-[#f9fbfd] p-5"
-                >
-                  <h3 className="text-sm sm:text-base font-bold text-[#0c1e35]">
-                    {item.q}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                    {item.a}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
+          <div className="rounded-2xl border border-slate-200 bg-[#f9fbfd] p-5 space-y-3">
+            <h3 className="text-base font-bold text-[#0c1e35]">
+              Untuk Calon Pembeli HP Bekas
+            </h3>
+            <ul className="space-y-2 text-xs sm:text-sm text-slate-600 leading-relaxed list-disc pl-4">
+              <li>
+                Buka <em>Pengaturan → Tentang Ponsel / Manajemen Umum</em> dan
+                periksa apakah muncul keterangan{" "}
+                <em>&ldquo;Perangkat ini dikelola oleh organisasi&rdquo;</em>.
+              </li>
+              <li>
+                Pastikan menu Reset Pabrik aktif (bisa diakses) dan minta
+                penjual melakukan reset bersih di tempat sebelum pembayaran.
+              </li>
+              <li>
+                Hindari HP yang menawarkan harga jauh di bawah pasaran tanpa dus
+                dan nota pembelian resmi.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-          {/* Related Links */}
-          <section className="pt-6 border-t border-slate-200">
-            <p className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
-              Baca Juga
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <Link
-                href="/solusi/pengunci-hp-kredit-cicilan"
-                className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
-              >
-                <span className="block text-sm font-bold text-[#0c1e35]">
-                  Aplikasi Pengunci HP Kredit &amp; Cicilan KitaPantau →
-                </span>
-                <span className="block text-xs text-slate-500 mt-1">
-                  Kunci layar jarak jauh 1 klik, anti-reset pabrik, &amp; harga
-                  mulai Rp10.000/HP.
-                </span>
-              </Link>
-              <Link
-                href="/blog/alternatif-payjoy-samsung-finance-toko-hp"
-                className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
-              >
-                <span className="block text-sm font-bold text-[#0c1e35]">
-                  Alternatif PayJoy &amp; Samsung Finance+ untuk Toko HP →
-                </span>
-                <span className="block text-xs text-slate-500 mt-1">
-                  Perbandingan sistem pengunci kredit mandiri untuk usaha &amp;
-                  konter HP.
-                </span>
-              </Link>
-            </div>
-          </section>
-        </article>
-      </main>
-
-      <FloatingWhatsApp />
-    </div>
+      {/* Section 4 */}
+      <section id="cara-lepas-lunas" className="space-y-3.5 scroll-mt-8">
+        <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
+          4. Kapan dan Bagaimana Proteksi Dilepas Saat Cicilan Lunas?
+        </h2>
+        <p className="text-sm sm:text-[15px]">
+          Setelah pembeli menyelesaikan seluruh angsuran hingga lunas 100%,
+          hak kepemilikan perangkat sepenuhnya menjadi milik pembeli. Melalui
+          dashboard KitaPantau, admin tidak perlu meminta pembeli membawa HP
+          kembali ke toko.
+        </p>
+        <p className="text-sm sm:text-[15px]">
+          Admin cukup membuka detail perangkat tersebut lalu memindahkan policy
+          ke status <strong>Lunas / Lepas Proteksi</strong>. Secara otomatis
+          sistem mencabut pengawasan MDM dari perangkat, mengaktifkan kembali
+          menu Reset Pabrik, dan menghapus aplikasi agen dari ponsel pembeli
+          dalam hitungan detik selama perangkat terhubung ke internet.
+        </p>
+      </section>
+    </BlogArticleLayout>
   );
 }
