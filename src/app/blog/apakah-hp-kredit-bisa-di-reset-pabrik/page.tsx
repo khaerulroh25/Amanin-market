@@ -29,7 +29,7 @@ export const metadata: Metadata = buildArticleMetadata({
 const RESET_FAQS = [
   {
     q: "Apakah HP kreditan bisa di-reset pabrik lewat menu Pengaturan?",
-    a: "Tidak bisa jika HP tersebut sudah dipasangi sistem MDM Android Enterprise (seperti KitaPantau MDM, Samsung Finance+, atau PayJoy). Tombol Reset Pabrik (Factory Reset) di menu Pengaturan otomatis dinonaktifkan oleh sistem operasi Android selama cicilan belum lunas.",
+    a: "Menu Reset Pabrik di Pengaturan otomatis dinonaktifkan oleh sistem operasi Android selama masa cicilan bila perangkat sudah dipasangi sistem MDM Android Enterprise (seperti KitaPantau MDM) pada mode Device Owner.",
   },
   {
     q: "Bagaimana jika HP kredit dipaksa reset lewat Recovery Mode (tombol Power + Volume)?",
@@ -41,7 +41,7 @@ const RESET_FAQS = [
   },
   {
     q: "Kapan HP kredit bisa di-reset pabrik secara normal lagi?",
-    a: "Begitu seluruh cicilan dinyatakan lunas 100%, admin toko atau lembaga pembiayaan cukup melepaskan proteksi (kebijakan Lunas / Unenroll) dari jarak jauh melalui dashboard MDM. Setelah dilepas, menu Reset Pabrik dan seluruh fitur HP kembali normal sepenuhnya seperti HP tunai.",
+    a: "Begitu seluruh cicilan dinyatakan lunas sepenuhnya, admin toko atau lembaga pembiayaan cukup melepaskan proteksi (kebijakan Lunas / Unenroll) dari jarak jauh melalui dashboard MDM. Setelah dilepas, menu Reset Pabrik dan seluruh fitur HP kembali normal seperti HP tunai.",
   },
 ];
 
@@ -60,7 +60,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
       readTime="5 menit baca"
       illustrationVariant="anti-reset"
       quickSummaryBadge="JAWABAN SINGKAT"
-      quickSummaryTitle="HP kredit yang dipasangi sistem pengaman MDM Android Enterprise (seperti KitaPantau MDM) TIDAK BISA di-reset pabrik selama masa cicilan berlangsung. Menu Reset Pabrik di Pengaturan otomatis diblokir sistem, dan jika dipaksa reset lewat tombol Recovery Mode, HP akan terkunci oleh Google FRP Admin."
+      quickSummaryTitle="HP kredit yang dipasangi sistem pengaman MDM Android Enterprise (seperti KitaPantau MDM) membatasi penuh akses reset pabrik selama masa cicilan berlangsung. Menu Reset Pabrik di Pengaturan otomatis dinonaktifkan sistem, dan apabila dilakukan wipe melalui tombol Recovery Mode standar, perangkat akan tertahan di verifikasi Google FRP Admin."
       quickSummaryNote="Sebaliknya, jika toko HP hanya memasang aplikasi pengunci layar biasa dari Play Store (bukan MDM Device Owner), HP tersebut masih sangat mudah di-reset pabrik dalam hitungan menit."
       tocItems={[
         {
@@ -81,7 +81,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
         },
       ]}
       midCtaEyebrow="UNTUK TOKO HP, KONTER & KOPERASI"
-      midCtaTitle="Ingin unit kredit HP toko Anda 100% anti-reset?"
+      midCtaTitle="Ingin melindungi unit kredit HP toko dari risiko reset pabrik?"
       midCtaDesc="Uji langsung KitaPantau MDM gratis 7 hari (kuota 2 perangkat, tanpa kartu kredit). Biaya mulai Rp10.000/device/bulan."
       faqTitle="Pertanyaan Seputar Reset HP Kredit"
       faqs={RESET_FAQS}
@@ -142,7 +142,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
 
           <div className="rounded-2xl border-2 border-[#00bfa5] bg-[#07182d] text-white p-5 space-y-2">
             <span className="inline-block px-2.5 py-0.5 rounded bg-[#00bfa5] text-[#041527] text-[10.5px] font-extrabold uppercase">
-              Aman Maksimal
+              Proteksi Berlapis
             </span>
             <h3 className="text-base font-bold text-white">
               KitaPantau MDM (Device Owner)
@@ -212,6 +212,16 @@ export default function ApakahHpKreditBisaDiResetPage() {
             menindaklanjuti.
           </li>
         </ul>
+        <div className="rounded-xl border border-slate-200 bg-[#f9fbfd] p-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <strong className="text-[#0c1e35]">Catatan transparansi teknis:</strong>{" "}
+          Proteksi Android Enterprise dan Google FRP bekerja menutup celah reset
+          standar di level sistem operasi (Pengaturan, Safe Mode, USB
+          Debugging, dan Recovery Mode bawaan). Meski demikian, sistem perangkat
+          lunak tetap perlu dipadukan dengan SOP toko (verifikasi KTP, DP
+          memadai, dan perjanjian kredit tertulis) untuk mengantisipasi risiko
+          non-sistem seperti perangkat hilang fisik, rusak, atau pembongkaran
+          perangkat keras ilegal.
+        </div>
       </section>
 
       {/* Section 3 */}
@@ -275,7 +285,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
           4. Kapan dan Bagaimana Proteksi Dilepas Saat Cicilan Lunas?
         </h2>
         <p className="text-sm sm:text-[15px]">
-          Setelah pembeli menyelesaikan seluruh angsuran hingga lunas 100%,
+          Setelah pembeli menyelesaikan seluruh angsuran hingga lunas sepenuhnya,
           hak kepemilikan perangkat sepenuhnya menjadi milik pembeli. Melalui
           dashboard KitaPantau, admin tidak perlu meminta pembeli membawa HP
           kembali ke toko.

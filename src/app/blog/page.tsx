@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Blog KitaPantau | Artikel Kredit HP & MDM Android Indonesia",
     description:
-      "Pelajari strategi bisnis kredit HP anti macet, cara kerja proteksi anti factory reset, dan manajemen perangkat Android perusahaan.",
+      "Pelajari strategi bisnis kredit HP aman & minim risiko macet, cara kerja proteksi anti factory reset, dan manajemen perangkat Android perusahaan.",
     url: "https://kitapantau.com/blog",
     siteName: "KitaPantau MDM Indonesia",
     type: "website",

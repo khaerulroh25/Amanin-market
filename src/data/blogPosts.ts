@@ -75,15 +75,14 @@ export const BLOG_POSTS: BlogPost[] = [
     popularRank: 1,
   },
   {
-    slug: "alternatif-payjoy-samsung-finance-toko-hp",
-    href: "/blog/alternatif-payjoy-samsung-finance-toko-hp",
-    title: "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri",
+    slug: "skema-pembiayaan-vs-mdm-mandiri-toko-hp",
+    href: "/blog/skema-pembiayaan-vs-mdm-mandiri-toko-hp",
+    title: "Skema Leasing Eksternal vs Sistem MDM Mandiri untuk Toko HP Kredit",
     excerpt:
-      "Perbandingan sistem pengunci kredit HP untuk usaha, perorangan, konter, dan koperasi: dukungan semua merek Android, kendali penuh margin, & biaya mulai Rp10.000/HP.",
+      "Perbandingan model pembiayaan pihak ketiga dan sistem pengunci kredit HP mandiri untuk toko, perorangan, serta koperasi di beragam merek Android mulai Rp10.000/HP.",
     category: "MDM",
     filterTags: ["MDM", "Kredit HP", "Bisnis & Koperasi"],
     tags: ["hp-kredit", "mdm", "kredit-mandiri", "android"],
-    coverImage: "/images/blog/alternatif-payjoy-samsung-finance-toko-hp.jpg",
     illustrationVariant: "comparison",
     readTime: "5 menit baca",
     publishedAt: "9 Desember 2026",
@@ -106,7 +105,8 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "cara-buka-usaha-kredit-hp-aman",
     href: "/blog/cara-buka-usaha-kredit-hp-aman",
-    title: "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko dan Pemula",
+    title:
+      "Cara Buka Usaha Kredit HP Aman & Minim Risiko Macet untuk Toko dan Pemula",
     excerpt:
       "Panduan lengkap dari skema DP ideal, verifikasi identitas pembeli, klausul surat perjanjian kredit, hingga hitungan biaya proteksi HP agar modal jutaan rupiah tetap terjaga.",
     category: "Bisnis & Koperasi",

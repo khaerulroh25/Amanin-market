@@ -7,11 +7,11 @@ const SLUG = "cara-buka-usaha-kredit-hp-aman";
 export const metadata: Metadata = buildArticleMetadata({
   slug: SLUG,
   title:
-    "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko Pemula | KitaPantau",
+    "Cara Buka Usaha Kredit HP Aman & Minim Risiko Macet untuk Toko Pemula | KitaPantau",
   description:
     "Panduan praktis membuka usaha kredit HP mandiri bagi konter, toko HP, dan koperasi: tips besaran DP, verifikasi pembeli, surat perjanjian cicilan, dan pengamanan HP anti-reset jarak jauh.",
   ogTitle:
-    "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko | KitaPantau",
+    "Cara Buka Usaha Kredit HP Aman & Minim Risiko Macet untuk Toko | KitaPantau",
   ogDescription:
     "Pelajari 5 fondasi penting menjalankan bisnis kredit smartphone mandiri agar omzet naik tanpa rugi akibat pembeli kabur atau HP digadaikan.",
   keywords: [
@@ -50,9 +50,9 @@ export default function CaraBukaUsahaKreditHpPage() {
       slug={SLUG}
       category="Bisnis & Koperasi"
       breadcrumbTitle="Cara Buka Usaha Kredit HP Aman"
-      title="Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko dan Pemula"
-      lead="Menyediakan opsi cicilan mandiri terbukti bisa menaikkan penjualan toko HP secara drastis. Namun tanpa sistem pengamanan yang tepat, satu saja unit yang dibawa kabur bisa menghabiskan untung dari puluhan transaksi lain."
-      schemaHeadline="Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko dan Pemula"
+      title="Cara Buka Usaha Kredit HP Aman & Minim Risiko Macet untuk Toko dan Pemula"
+      lead="Menyediakan opsi cicilan mandiri terbukti bisa menaikkan penjualan toko HP secara drastis. Namun tanpa sistem pengamanan dan SOP verifikasi yang tepat, satu saja unit bermasalah dapat menggerus keuntungan dari banyak transaksi lain."
+      schemaHeadline="Cara Buka Usaha Kredit HP Aman & Minim Risiko Macet untuk Toko dan Pemula"
       schemaDescription="Panduan langkah demi langkah membuka layanan kredit smartphone mandiri di toko HP dan koperasi dengan proteksi risiko gagal bayar."
       publishedAt="5 Desember 2026"
       dateIso="2026-12-05"
@@ -60,7 +60,7 @@ export default function CaraBukaUsahaKreditHpPage() {
       illustrationVariant="business-credit"
       quickSummaryBadge="RINGKASAN CEPAT"
       quickSummaryTitle="Bisnis kredit HP mandiri bisa berjalan sangat menguntungkan bagi konter, toko HP, maupun koperasi asalkan menggabungkan 5 fondasi: DP 20%–30%, verifikasi KTP & kontak darurat, surat perjanjian bermeterai/tertulis, pengaman MDM anti-reset sebelum serah terima, serta pencatatan jatuh tempo terpusat."
-      quickSummaryNote="Dengan biaya proteksi Rp10.000–Rp12.000/device/bulan (kurang dari 0,5% nilai HP), toko terhindar dari kerugian jutaan rupiah per unit akibat HP di-reset atau digadaikan."
+      quickSummaryNote="Dengan biaya proteksi Rp10.000–Rp12.000/device/bulan (kurang dari 0,5% nilai HP), toko dapat meminimalkan risiko kerugian jutaan rupiah per unit akibat penyalahgunaan perangkat maupun reset tanpa izin."
       tocItems={[
         {
           id: "peluang-dan-risiko",
@@ -92,10 +92,10 @@ export default function CaraBukaUsahaKreditHpPage() {
           desc: "Panduan teknis cara kerja Android Enterprise Device Owner & Scan QR 2 menit.",
         },
         {
-          href: "/blog/alternatif-payjoy-samsung-finance-toko-hp",
+          href: "/blog/skema-pembiayaan-vs-mdm-mandiri-toko-hp",
           badge: "MDM",
-          title: "Alternatif PayJoy & Samsung Finance+ untuk Toko HP",
-          desc: "Perbandingan sistem pengunci kredit mandiri untuk semua merek Android.",
+          title: "Skema Leasing Eksternal vs Sistem MDM Mandiri untuk Toko HP",
+          desc: "Perbandingan model pembiayaan pihak ketiga vs sistem MDM mandiri di beragam merek Android.",
         },
       ]}
     >

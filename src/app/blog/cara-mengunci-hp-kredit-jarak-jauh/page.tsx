@@ -9,7 +9,7 @@ export const metadata: Metadata = buildArticleMetadata({
   title:
     "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android | KitaPantau",
   description:
-    "Panduan lengkap cara mengunci HP kredit & cicilan jarak jauh yang tidak bisa di-reset pabrik. Pelajari cara kerja Android Enterprise Device Owner, setup QR 2 menit, & pelepasan saat lunas.",
+    "Panduan lengkap cara mengunci HP kredit & cicilan jarak jauh dengan pembatasan reset pabrik. Pelajari cara kerja Android Enterprise Device Owner, setup QR 2 menit, & pelepasan saat lunas.",
   ogTitle:
     "Cara Mengunci HP Kredit Jarak Jauh & Blokir Reset Pabrik | KitaPantau",
   ogDescription:
@@ -50,9 +50,9 @@ export default function CaraMengunciHpKreditPage() {
       category="Keamanan"
       breadcrumbTitle="Cara Mengunci HP Kredit Jarak Jauh"
       title="Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android"
-      lead="Banyak pemilik toko HP dan koperasi kecewa saat memakai aplikasi pengunci biasa dari Play Store karena mudah dihapus atau di-reset pabrik oleh pembeli. Berikut penjelasan teknis sekaligus langkah resmi mengunci HP cicilan yang benar-benar tahan reset."
+      lead="Banyak pemilik toko HP dan koperasi kecewa saat memakai aplikasi pengunci biasa dari Play Store karena mudah dihapus atau di-reset pabrik oleh pembeli. Berikut penjelasan teknis sekaligus langkah resmi mengunci HP cicilan dengan proteksi reset berlapis."
       schemaHeadline="Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android"
-      schemaDescription="Panduan teknis dan praktis cara mengunci HP kredit jarak jauh menggunakan Android Enterprise Device Owner agar tidak bisa di-reset pabrik oleh pembeli."
+      schemaDescription="Panduan teknis dan praktis cara mengunci HP kredit jarak jauh menggunakan Android Enterprise Device Owner untuk membatasi risiko reset pabrik selama masa cicilan."
       publishedAt="5 Desember 2026"
       dateIso="2026-12-05"
       readTime="5 menit baca"
@@ -92,7 +92,7 @@ export default function CaraMengunciHpKreditPage() {
         {
           href: "/blog/cara-buka-usaha-kredit-hp-aman",
           badge: "BISNIS & KOPERASI",
-          title: "Cara Buka Usaha Kredit HP Aman & Anti Macet",
+          title: "Cara Buka Usaha Kredit HP Aman & Minim Risiko Macet",
           desc: "Tips DP, verifikasi pembeli, dan surat perjanjian cicilan untuk toko HP.",
         },
       ]}
@@ -156,7 +156,8 @@ export default function CaraMengunciHpKreditPage() {
             Apa saja yang dikunci di level sistem saat pakai KitaPantau MDM?
           </p>
           <p className="leading-relaxed">
-            Menu <strong>Reset Pabrik</strong> dinonaktifkan permanen,{" "}
+            Menu <strong>Reset Pabrik</strong> dinonaktifkan selama masa
+            pengawasan cicilan,{" "}
             <strong>USB Debugging / Opsi Pengembang</strong> diblokir,{" "}
             <strong>Safe Mode &amp; penambahan akun baru</strong> dibatasi,
             sistem <strong>Google FRP Admin</strong> aktif, dan layar perangkat
@@ -165,11 +166,13 @@ export default function CaraMengunciHpKreditPage() {
           </p>
         </div>
         <p className="text-sm sm:text-[15px]">
-          Selain proteksi reset, KitaPantau juga tetap menjaga{" "}
+          Selain proteksi sistem, KitaPantau juga tetap menjaga{" "}
           <strong>privasi pembeli</strong>: admin toko hanya bisa mengatur
           kebijakan keamanan kredit, lokasi perangkat untuk pengamanan aset, dan
           status koneksi jaringan, tanpa akses ke isi chat WhatsApp, galeri foto,
-          kontak, maupun sandi pribadi pembeli.
+          kontak, maupun sandi pribadi pembeli. Sebagai perangkat lunak
+          manajemen risiko, efektivitas proteksi ini optimal bila disertai
+          pemeriksaan kondisi awal unit dan perjanjian tertulis di toko.
         </p>
       </section>
 
@@ -201,8 +204,8 @@ export default function CaraMengunciHpKreditPage() {
             },
             {
               num: "04",
-              title: "Buka Seketika Saat Bayar & Lepas Permanen Saat Lunas",
-              text: "Begitu transfer atau setoran masuk, kembalikan ke kebijakan normal dalam 1 klik dan layar langsung terbuka kembali. Saat cicilan lunas 100%, ubah ke mode Lunas dan proteksi dicabut dari jarak jauh tanpa pembeli perlu datang ke toko.",
+              title: "Buka Seketika Saat Bayar & Lepas Saat Lunas",
+              text: "Begitu transfer atau setoran masuk, kembalikan ke kebijakan normal dalam 1 klik dan layar langsung terbuka kembali. Saat cicilan lunas sepenuhnya, ubah ke mode Lunas dan proteksi dicabut dari jarak jauh tanpa pembeli perlu datang ke toko.",
             },
           ].map((step) => (
             <div
