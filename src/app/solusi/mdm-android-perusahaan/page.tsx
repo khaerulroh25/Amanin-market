@@ -63,11 +63,11 @@ const TRUST_PILLARS = [
   },
   {
     value: "Multi-Cabang",
-    label: "Hak akses RBAC terpisah per cabang",
+    label: "Hak akses terpisah untuk tiap cabang",
   },
   {
     value: "Mulai Rp10.000",
-    label: "Biaya transparan per HP / bulan",
+    label: "Biaya transparan per perangkat / bulan",
   },
 ];
 
@@ -82,14 +82,14 @@ const INDUSTRY_CASES = [
   {
     badge: "LOGISTIK & EKSPEDISI",
     title: "HP Kurir, Driver & Armada Lapangan",
-    desc: "Pantau lokasi GPS & status online perangkat armada secara real-time, hemat kuota data internet dengan memblokir sosmed/streaming, dan pastikan aplikasi pengiriman selalu versi terbaru.",
+    desc: "Pantau lokasi GPS & status online perangkat armada secara real-time, hemat kuota data internet dengan memblokir media sosial & streaming, dan pastikan aplikasi pengiriman selalu versi terbaru.",
     href: "#harga",
     linkLabel: "Lihat Paket Bundling Armada →",
   },
   {
     badge: "DISTRIBUSI & SALES",
     title: "Sales Force, Surveyor & Kolektor",
-    desc: "Deploy aplikasi katalog, form survey, atau SFA ke ratusan HP cabang dalam hitungan menit lewat Enrollment QR. Kunci perangkat seketika jika perangkat hilang atau staf resign.",
+    desc: "Pasang aplikasi katalog, formulir survei, atau aplikasi sales (SFA) ke ratusan perangkat cabang dalam hitungan menit lewat Enrollment QR. Kunci perangkat seketika jika hilang atau karyawan sudah tidak bertugas.",
     href: REGISTER_URL,
     linkLabel: "Coba Gratis di 2 Perangkat →",
     external: true,
@@ -99,30 +99,30 @@ const INDUSTRY_CASES = [
 const GOVERNANCE_ITEMS = [
   {
     title: "Role-Based Access Control (RBAC) Multi-Cabang",
-    desc: "Admin pusat dapat memantau seluruh perangkat nasional, sementara admin cabang atau kepala toko hanya memiliki akses ke unit di lokasi masing-masing.",
+    desc: "Admin pusat dapat memantau seluruh perangkat di semua cabang, sementara admin cabang atau kepala toko hanya memiliki akses ke unit di lokasi masing-masing.",
   },
   {
     title: "Proteksi Aset & Anti Factory Reset",
-    desc: "Perangkat inventaris kantor terlindungi dari reset paksa, instalasi APK tidak resmi, dan perpindahan kepemilikan ilegal—lengkap dengan pelacakan lokasi aktif.",
+    desc: "Perangkat inventaris kantor terlindungi dari reset paksa, instalasi APK tidak resmi, dan pengalihan atau penyalahgunaan perangkat—lengkap dengan pelacakan lokasi aktif.",
   },
   {
     title: "Audit Log Aktivitas & Kebijakan Real-Time",
-    desc: "Setiap perubahan policy, pengiriman perintah kunci/buka, hingga distribusi aplikasi tercatat rapi untuk kebutuhan kepatuhan dan audit IT internal.",
+    desc: "Setiap perubahan kebijakan (policy), pengiriman perintah kunci/buka layar, hingga distribusi aplikasi tercatat rapi untuk kebutuhan kepatuhan dan audit IT internal.",
   },
 ];
 
 const ENTERPRISE_FAQS = [
   {
     q: "Apa itu fitur Kiosk Mode pada KitaPantau MDM?",
-    a: "Kiosk Mode memungkinkan perusahaan mengunci smartphone atau tablet Android agar hanya dapat membuka satu aplikasi tertentu (Single-App Kiosk, misalnya aplikasi Kasir POS atau Absensi) atau beberapa aplikasi kerja pilihan (Multi-App Kiosk). Karyawan tidak dapat membuka pengaturan sistem, browser bebas, media sosial, atau menginstal game.",
+    a: "Kiosk Mode memungkinkan perusahaan mengunci smartphone atau tablet Android agar hanya dapat membuka satu aplikasi tertentu (Single-App Kiosk, misalnya aplikasi Kasir POS atau Absensi) atau beberapa aplikasi kerja pilihan (Multi-App Kiosk). Karyawan tidak dapat membuka pengaturan sistem, browser umum, media sosial, atau menginstal game.",
   },
   {
     q: "Bagaimana cara update aplikasi internal (APK) ke ratusan perangkat di berbagai cabang?",
-    a: "Admin IT cukup mengunggah file APK perusahaan atau memilih aplikasi dari Managed Google Play di dashboard KitaPantau. Aplikasi akan terinstal dan ter-update secara otomatis (silent install) di seluruh perangkat cabang yang dituju tanpa perlu mengambil perangkat dari staf lapangan.",
+    a: "Admin IT cukup mengunggah file APK perusahaan atau memilih aplikasi dari Managed Google Play di dashboard KitaPantau. Aplikasi akan terpasang dan diperbarui otomatis (silent install) di seluruh perangkat cabang yang dituju tanpa perlu menarik perangkat dari staf lapangan.",
   },
   {
     q: "Apakah setiap cabang bisa memiliki admin dan kebijakan perangkat yang berbeda?",
-    a: "Ya. KitaPantau memiliki fitur Master Cabang & Role-Based Access Control (RBAC). Admin pusat dapat memantau seluruh cabang nasional, sementara admin cabang hanya dapat melihat dan mengelola perangkat di cabangnya masing-masing.",
+    a: "Ya. KitaPantau memiliki fitur Master Cabang & Role-Based Access Control (RBAC). Admin pusat dapat memantau seluruh cabang, sementara admin cabang hanya dapat melihat dan mengelola perangkat di cabangnya masing-masing.",
   },
   {
     q: "Apakah KitaPantau dapat mencegah perangkat kantor dibawa pulang atau disalahgunakan?",
@@ -421,12 +421,12 @@ export default function MdmPerusahaanPage() {
               TATA KELOLA IT ENTERPRISE
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold tracking-tight leading-tight">
-              Skala dari 5 hingga ribuan perangkat tanpa menambah beban tim IT
+              Kelola 5 hingga ribuan perangkat tanpa menambah beban tim IT
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-300/90 leading-relaxed">
-              Setup perangkat baru hanya membutuhkan 2 menit via Enrollment QR.
-              Begitu tersambung Wi-Fi, kebijakan keamanan dan aplikasi kerja
-              langsung terpasang otomatis.
+              Pemasangan perangkat baru hanya membutuhkan 2 menit via Enrollment
+              QR. Begitu tersambung ke internet, kebijakan keamanan dan aplikasi
+              kerja langsung terpasang otomatis.
             </p>
           </div>
 
@@ -474,8 +474,8 @@ export default function MdmPerusahaanPage() {
               hak akses multi-cabang di KitaPantau.
             </p>
             <p className="text-xs text-slate-500 pt-1">
-              Ingin konsultasi arsitektur IT? Gunakan tombol chat WhatsApp di
-              pojok kanan bawah layar Anda.
+              Ingin konsultasi penerapan untuk perusahaan Anda? Gunakan tombol
+              chat WhatsApp di pojok kanan bawah layar Anda.
             </p>
           </div>
 
