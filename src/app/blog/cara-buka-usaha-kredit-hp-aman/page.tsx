@@ -48,7 +48,7 @@ export default function CaraBukaUsahaKreditHpPage() {
   return (
     <BlogArticleLayout
       slug={SLUG}
-      category="BISNIS & KOPERASI"
+      category="Bisnis & Koperasi"
       breadcrumbTitle="Cara Buka Usaha Kredit HP Aman"
       title="Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko dan Pemula"
       lead="Menyediakan opsi cicilan mandiri terbukti bisa menaikkan penjualan toko HP secara drastis. Namun tanpa sistem pengamanan yang tepat, satu saja unit yang dibawa kabur bisa menghabiskan untung dari puluhan transaksi lain."

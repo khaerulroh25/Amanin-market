@@ -49,7 +49,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
   return (
     <BlogArticleLayout
       slug={SLUG}
-      category="ANTI-RESET"
+      category="Anti-Reset"
       breadcrumbTitle="Apakah HP Kredit Bisa di Reset Pabrik?"
       title="Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset"
       lead="Pertanyaan 'apakah HP kreditan bisa di-reset pabrik?' sering dicari baik oleh pemilik toko HP yang ingin melindungi modal usahanya maupun calon pembeli HP bekas. Berikut jawaban jujur, perbandingan jenis pengunci, dan penjelasan teknis lengkapnya."

@@ -47,7 +47,7 @@ export default function CaraMengunciHpKreditPage() {
   return (
     <BlogArticleLayout
       slug={SLUG}
-      category="KEAMANAN"
+      category="Keamanan"
       breadcrumbTitle="Cara Mengunci HP Kredit Jarak Jauh"
       title="Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android"
       lead="Banyak pemilik toko HP dan koperasi kecewa saat memakai aplikasi pengunci biasa dari Play Store karena mudah dihapus atau di-reset pabrik oleh pembeli. Berikut penjelasan teknis sekaligus langkah resmi mengunci HP cicilan yang benar-benar tahan reset."

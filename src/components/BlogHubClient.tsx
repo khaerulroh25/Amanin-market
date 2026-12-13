@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
@@ -25,6 +25,28 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] =
     useState<BlogFilterCategory>("Semua");
+  const [activeTag, setActiveTag] = useState<string>("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get("category");
+    const tag = params.get("tag");
+    if (cat && BLOG_CATEGORIES.includes(cat as BlogFilterCategory)) {
+      setActiveCategory(cat as BlogFilterCategory);
+    }
+    if (tag) {
+      setActiveTag(tag.toLowerCase());
+    }
+  }, []);
+
+  const resetFilters = () => {
+    setSearchQuery("");
+    setActiveCategory("Semua");
+    setActiveTag("");
+    if (typeof window !== "undefined" && window.location.search) {
+      window.history.replaceState(null, "", "/blog");
+    }
+  };
 
   const featuredPost = useMemo(
     () => posts.find((p) => p.isFeatured) ?? posts[0],
@@ -46,17 +68,22 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
       const matchesCat =
         activeCategory === "Semua" ||
         post.filterTags.includes(activeCategory);
+      const matchesTag =
+        !activeTag || post.tags.some((t) => t.toLowerCase() === activeTag);
       const matchesQuery =
         !q ||
         post.title.toLowerCase().includes(q) ||
         post.excerpt.toLowerCase().includes(q) ||
-        post.category.toLowerCase().includes(q);
-      return matchesCat && matchesQuery;
+        post.category.toLowerCase().includes(q) ||
+        post.tags.some((t) => t.toLowerCase().includes(q));
+      return matchesCat && matchesTag && matchesQuery;
     });
-  }, [posts, searchQuery, activeCategory]);
+  }, [posts, searchQuery, activeCategory, activeTag]);
 
   const isFiltered =
-    searchQuery.trim().length > 0 || activeCategory !== "Semua";
+    searchQuery.trim().length > 0 ||
+    activeCategory !== "Semua" ||
+    activeTag.length > 0;
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f5f8fa] text-slate-900">
@@ -295,18 +322,22 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
           {/* Artikel Terbaru / Filtered Grid */}
           <div>
             <div className="flex items-center justify-between gap-3 mb-4">
-              <h2 className="text-lg sm:text-xl font-extrabold text-[#0c1e35]">
-                {isFiltered
-                  ? `Menampilkan ${filteredPosts.length} Artikel`
-                  : "Artikel Terbaru"}
-              </h2>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <h2 className="text-lg sm:text-xl font-extrabold text-[#0c1e35]">
+                  {isFiltered
+                    ? `Menampilkan ${filteredPosts.length} Artikel`
+                    : "Artikel Terbaru"}
+                </h2>
+                {activeTag && (
+                  <span className="px-2.5 py-0.5 rounded-md bg-[#dff5ee] text-[#0b5e54] text-xs font-bold">
+                    #{activeTag}
+                  </span>
+                )}
+              </div>
               {isFiltered && (
                 <button
                   type="button"
-                  onClick={() => {
-                    setSearchQuery("");
-                    setActiveCategory("Semua");
-                  }}
+                  onClick={resetFilters}
                   className="text-xs font-bold text-[#00897b] hover:underline cursor-pointer"
                 >
                   Reset filter
@@ -375,10 +406,7 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
                 </p>
                 <button
                   type="button"
-                  onClick={() => {
-                    setSearchQuery("");
-                    setActiveCategory("Semua");
-                  }}
+                  onClick={resetFilters}
                   className="px-4 py-2 rounded-lg bg-[#00a896] text-white text-xs font-bold cursor-pointer"
                 >
                   Tampilkan Semua Artikel
