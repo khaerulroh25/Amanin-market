@@ -129,7 +129,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
 
       {/* Header */}
       <div className="bg-hero-gradient text-white">
-        <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
+        <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
           <Link href="/" aria-label="KitaPantau Beranda">
             <KitaPantauLogo size="md" />
           </Link>
@@ -150,7 +150,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
           </div>
         </header>
 
-        <section className="max-w-[820px] mx-auto px-5 sm:px-8 pt-10 pb-14">
+        <section className="max-w-[1240px] mx-auto px-5 sm:px-8 pt-7 sm:pt-10 pb-14">
           <nav
             aria-label="Breadcrumb"
             className="mb-5 flex flex-wrap items-center gap-2 text-xs text-slate-400"
@@ -175,11 +175,11 @@ export default function ApakahHpKreditBisaDiResetPage() {
             <span>Diperbarui 9 Desember 2026 • 5 menit baca</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight max-w-3xl">
             Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta &amp; Cara Kerja
             Anti-Reset
           </h1>
-          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed max-w-3xl">
             Pertanyaan <em>&ldquo;apakah HP kreditan bisa di-reset pabrik?&rdquo;</em>{" "}
             sering dicari baik oleh pemilik toko HP yang ingin melindungi modal
             usahanya maupun calon pembeli HP bekas. Berikut jawaban jujur dan

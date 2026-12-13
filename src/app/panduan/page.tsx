@@ -106,7 +106,7 @@ export default function PanduanHubPage() {
 
       {/* Header & Hero */}
       <div className="bg-hero-gradient text-white">
-        <header className="max-w-[1140px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
+        <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
           <Link href="/" aria-label="KitaPantau Beranda">
             <KitaPantauLogo size="md" />
           </Link>
@@ -142,7 +142,7 @@ export default function PanduanHubPage() {
           </a>
         </header>
 
-        <section className="max-w-[1140px] mx-auto px-5 sm:px-8 pt-10 pb-14">
+        <section className="max-w-[1240px] mx-auto px-5 sm:px-8 pt-7 sm:pt-10 pb-14 lg:pb-16">
           <nav
             aria-label="Breadcrumb"
             className="mb-5 flex items-center gap-2 text-xs text-slate-400"
@@ -170,7 +170,7 @@ export default function PanduanHubPage() {
 
       {/* Guides List */}
       <main className="flex-1 bg-[#f9fbfd] py-14 sm:py-18 px-5 sm:px-8">
-        <div className="max-w-[1140px] mx-auto space-y-14">
+        <div className="max-w-[1240px] mx-auto space-y-14">
           <div>
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35] mb-6">
               Panduan Terbaru

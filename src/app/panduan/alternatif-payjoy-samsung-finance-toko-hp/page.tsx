@@ -128,7 +128,7 @@ export default function AlternatifPayjoyPage() {
 
       {/* Header */}
       <div className="bg-hero-gradient text-white">
-        <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
+        <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
           <Link href="/" aria-label="KitaPantau Beranda">
             <KitaPantauLogo size="md" />
           </Link>
@@ -149,7 +149,7 @@ export default function AlternatifPayjoyPage() {
           </div>
         </header>
 
-        <section className="max-w-[820px] mx-auto px-5 sm:px-8 pt-10 pb-14">
+        <section className="max-w-[1240px] mx-auto px-5 sm:px-8 pt-7 sm:pt-10 pb-14">
           <nav
             aria-label="Breadcrumb"
             className="mb-5 flex flex-wrap items-center gap-2 text-xs text-slate-400"
@@ -174,11 +174,11 @@ export default function AlternatifPayjoyPage() {
             <span>Diperbarui 9 Desember 2026 • 5 menit baca</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight max-w-3xl">
             Alternatif PayJoy &amp; Samsung Finance+ untuk Toko HP Kredit
             Mandiri
           </h1>
-          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed max-w-3xl">
             Banyak pemilik konter HP, usaha perorangan, dan koperasi ingin
             menjalankan program cicilan HP dengan sistem pengunci seperti
             leasing besar, namun tidak ingin dibatasi hanya pada satu merek HP

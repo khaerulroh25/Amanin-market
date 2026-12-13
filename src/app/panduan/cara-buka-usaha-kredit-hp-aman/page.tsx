@@ -122,7 +122,7 @@ export default function CaraBukaUsahaKreditHpPage() {
 
       {/* Header */}
       <div className="bg-hero-gradient text-white">
-        <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
+        <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
           <Link href="/" aria-label="KitaPantau Beranda">
             <KitaPantauLogo size="md" />
           </Link>
@@ -143,7 +143,7 @@ export default function CaraBukaUsahaKreditHpPage() {
           </div>
         </header>
 
-        <section className="max-w-[820px] mx-auto px-5 sm:px-8 pt-10 pb-14">
+        <section className="max-w-[1240px] mx-auto px-5 sm:px-8 pt-7 sm:pt-10 pb-14">
           <nav
             aria-label="Breadcrumb"
             className="mb-5 flex flex-wrap items-center gap-2 text-xs text-slate-400"
@@ -168,11 +168,11 @@ export default function CaraBukaUsahaKreditHpPage() {
             <span>Diperbarui 5 Desember 2026 • 6 menit baca</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight max-w-3xl">
             Cara Buka Usaha Kredit HP Aman &amp; Anti Macet untuk Toko dan
             Pemula
           </h1>
-          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed">
+          <p className="text-sm sm:text-base text-slate-300/90 mt-4 leading-relaxed max-w-3xl">
             Menyediakan opsi cicilan mandiri terbukti bisa menaikkan penjualan
             toko HP secara drastis. Namun tanpa sistem pengamanan yang tepat,
             satu saja unit yang dibawa kabur bisa menghabiskan untung dari
