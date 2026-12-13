@@ -310,6 +310,24 @@ export default function MdmPerusahaanPage() {
                   className="relative z-10 w-full h-auto block drop-shadow-[0_24px_48px_rgba(0,0,0,0.45)]"
                   draggable={false}
                 />
+
+                {/* Animated Floating Security Lock Badge */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute top-[43%] right-[1.5%] sm:right-[2%] z-20 flex items-center justify-center"
+                >
+                  <span className="absolute w-16 h-16 sm:w-20 sm:h-20 rounded-full border border-emerald-400/50 bg-emerald-400/15 animate-security-ripple" />
+                  <span className="absolute w-16 h-16 sm:w-20 sm:h-20 rounded-full border border-[#22ebcb]/45 bg-[#22ebcb]/10 animate-security-ripple-delayed" />
+                  <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#22c55e] via-[#10b981] to-[#059669] border-2 border-white/90 shadow-[0_0_26px_rgba(16,185,129,0.75)] flex items-center justify-center animate-shield-float">
+                    <svg
+                      className="w-6 h-6 sm:w-7 sm:h-7 text-white drop-shadow-xs"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2Zm-7-2a2 2 0 1 1 4 0v2h-4V7Zm3 8.73V17a1 1 0 1 1-2 0v-1.27a2 2 0 1 1 2 0Z" />
+                    </svg>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
