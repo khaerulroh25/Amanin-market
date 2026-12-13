@@ -81,10 +81,10 @@ const INDUSTRY_CASES = [
   },
   {
     badge: "LOGISTIK & EKSPEDISI",
-    title: "HP Kurir, Driver & Armada Lapangan",
-    desc: "Pantau lokasi GPS & status online perangkat armada secara real-time, hemat kuota data internet dengan memblokir media sosial & streaming, dan pastikan aplikasi pengiriman selalu versi terbaru.",
+    title: "HP Kurir, Driver & Tim Lapangan",
+    desc: "Pantau lokasi GPS & status online perangkat tim lapangan secara real-time, hemat kuota internet dengan memblokir media sosial & streaming, serta pastikan aplikasi pengiriman selalu versi terbaru.",
     href: "#harga",
-    linkLabel: "Lihat Paket Bundling Armada →",
+    linkLabel: "Lihat Paket Bundling Perusahaan →",
   },
   {
     badge: "DISTRIBUSI & SALES",
