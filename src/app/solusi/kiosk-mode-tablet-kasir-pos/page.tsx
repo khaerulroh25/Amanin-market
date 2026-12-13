@@ -3,6 +3,10 @@ import Link from "next/link";
 import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PricingSection } from "@/components/PricingSection";
+import {
+  ComparisonVsSection,
+  type ComparisonRowItem,
+} from "@/components/ComparisonVsSection";
 
 const REGISTER_URL = "https://system.kitapantau.com/register";
 
@@ -70,7 +74,7 @@ const POS_TRUST_PILLARS = [
   },
 ];
 
-const POS_COMPARISON = [
+const POS_COMPARISON: ComparisonRowItem[] = [
   {
     aspect: "Penyalahgunaan Saat Jam Kerja",
     badge: "100% Fokus Kasir",
@@ -78,6 +82,8 @@ const POS_COMPARISON = [
       "Kasir sering membuka YouTube, TikTok, atau menginstal game di tablet toko saat outlet sepi.",
     kitapantau:
       "Layar terkunci hanya ke aplikasi Kasir POS & absensi—tombol Home, Play Store, dan browser otomatis diblokir.",
+    manualIcon: "list",
+    kitapantauIcon: "phone",
   },
   {
     aspect: "Performa & Kuota Internet Outlet",
@@ -86,6 +92,8 @@ const POS_COMPARISON = [
       "Tablet cepat lemot, memori penuh oleh foto/video pribadi, dan kuota Wi-Fi habis dipakai nonton.",
     kitapantau:
       "Tidak ada aplikasi latar belakang yang tidak perlu—tablet kasir tetap ringan, responsif, dan hemat kuota.",
+    manualIcon: "refresh",
+    kitapantauIcon: "check-circle",
   },
   {
     aspect: "Update Aplikasi di Banyak Outlet",
@@ -94,6 +102,8 @@ const POS_COMPARISON = [
       "Harus mengajari staf tiap cabang satu per satu untuk update aplikasi kasir atau instal ulang APK.",
     kitapantau:
       "Push dan update aplikasi POS dari kantor pusat ke puluhan outlet sekaligus secara otomatis.",
+    manualIcon: "hierarchy",
+    kitapantauIcon: "layers",
   },
   {
     aspect: "Keamanan Aset Tablet Inventaris",
@@ -102,6 +112,8 @@ const POS_COMPARISON = [
       "Tablet rawan di-reset pabrik, dibawa pulang tanpa izin, atau diubah password Wi-Fi outlet.",
     kitapantau:
       "Reset pabrik & pengaturan sistem terkunci permanen; pemilik bisa mengunci tablet dari jarak jauh kapan saja.",
+    manualIcon: "calendar",
+    kitapantauIcon: "shield",
   },
 ];
 
@@ -378,107 +390,23 @@ export default function KioskModePosPage() {
       </div>
 
       {/* ================= BEFORE VS AFTER SPLIT CARDS ================= */}
-      <section
+      <ComparisonVsSection
         id="perbandingan"
-        className="bg-white py-16 sm:py-22 px-5 sm:px-8"
-      >
-        <div className="max-w-[1080px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-[#eaf6f6] border border-[#bce3e0] text-[#0f535c] text-[11px] font-bold uppercase tracking-wider">
-              PERBANDINGAN OUTLET
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight">
-              Tablet Kasir Biasa vs Kiosk Mode KitaPantau
-            </h2>
-            <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
-              Hentikan kebocoran produktivitas dan gangguan operasional di meja
-              kasir outlet Anda.
-            </p>
-          </div>
-
-          <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
-            <div
-              className="hidden lg:flex items-center justify-center w-12 h-12 rounded-full bg-white border-2 border-slate-200 shadow-[0_10px_28px_rgba(15,23,42,0.14)] text-xs font-black tracking-wider text-[#0c1e35] absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 select-none"
-              aria-hidden="true"
-            >
-              VS
-            </div>
-
-            {/* Left Card: Tablet Biasa */}
-            <div className="rounded-3xl border border-slate-200/95 bg-slate-50/90 p-6 sm:p-8 flex flex-col justify-between">
-              <div>
-                <span className="inline-block px-3 py-1 rounded-full bg-rose-50 border border-rose-200/80 text-rose-600 text-[10.5px] font-bold uppercase tracking-wider mb-4">
-                  ✕ Tablet Tanpa Kiosk Mode
-                </span>
-                <h3 className="text-xl sm:text-2xl font-extrabold text-slate-700">
-                  Tablet Android Biasa
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                  Bebas dipakai membuka aplikasi pribadi saat pemilik tidak di
-                  tempat.
-                </p>
-
-                <div className="mt-6 divide-y divide-slate-200/80 border-t border-slate-200/80">
-                  {POS_COMPARISON.map((row) => (
-                    <div key={row.aspect} className="py-4">
-                      <h4 className="text-sm font-bold text-slate-700">
-                        {row.aspect}
-                      </h4>
-                      <p className="text-xs sm:text-[13px] text-slate-500 mt-1 leading-relaxed">
-                        {row.manual}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* Right Card: Kiosk Mode KitaPantau */}
-            <div className="rounded-3xl bg-[#07182d] text-white p-6 sm:p-8 border-2 border-[#00bfa5] shadow-[0_24px_60px_rgba(0,168,150,0.2)] relative overflow-hidden flex flex-col justify-between">
-              <div className="relative z-10">
-                <span className="inline-block px-3 py-1 rounded-full bg-[#00bfa5] text-[#041527] text-[10.5px] font-extrabold uppercase tracking-wider mb-4">
-                  ✓ Direkomendasikan
-                </span>
-                <h3 className="text-xl sm:text-2xl font-extrabold text-white">
-                  Kiosk Mode KitaPantau
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                  Tablet khusus operasional outlet yang stabil dan mudah
-                  dikontrol.
-                </p>
-
-                <div className="mt-6 divide-y divide-white/10 border-t border-white/10">
-                  {POS_COMPARISON.map((row) => (
-                    <div key={row.aspect} className="py-4">
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <h4 className="text-sm font-bold text-white">
-                          {row.aspect}
-                        </h4>
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#00bfa5]/15 border border-[#00bfa5]/35 text-[#22ebcb] text-[10.5px] font-bold">
-                          {row.badge}
-                        </span>
-                      </div>
-                      <p className="text-xs sm:text-[13px] text-slate-300/95 mt-1.5 leading-relaxed">
-                        {row.kitapantau}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="relative z-10 mt-6">
-                <a
-                  href={REGISTER_URL}
-                  className="btn-teal w-full text-white font-semibold text-sm px-5 py-3.5 rounded-xl inline-flex items-center justify-center gap-2"
-                >
-                  <span>Coba Gratis 7 Hari</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        sectionClassName="bg-white py-16 sm:py-22 px-5 sm:px-8"
+        eyebrow="PERBANDINGAN OUTLET"
+        title="Tablet Kasir Biasa vs Kiosk Mode KitaPantau"
+        subtitle="Hentikan kebocoran produktivitas dan gangguan operasional di meja kasir outlet Anda."
+        leftBadge="Tablet Tanpa Kiosk Mode"
+        leftTitle="Tablet Android Biasa"
+        leftSubtitle="Bebas dipakai membuka aplikasi pribadi saat pemilik tidak di tempat."
+        leftFooter="Operasional outlet terganggu & aset tablet inventaris berisiko tinggi."
+        rightMetaBadge="Kontrol Penuh 24/7"
+        rightTitlePrefix="Kiosk Mode "
+        rightTitleHighlight="KitaPantau"
+        rightSubtitle="Tablet khusus operasional outlet yang stabil dan mudah dikontrol."
+        rows={POS_COMPARISON}
+        registerUrl={REGISTER_URL}
+      />
 
       {/* ================= SKENARIO PENGGUNAAN ================= */}
       <section

@@ -4,6 +4,10 @@ import Link from "next/link";
 import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PricingSection } from "@/components/PricingSection";
+import {
+  ComparisonVsSection,
+  type ComparisonRowItem,
+} from "@/components/ComparisonVsSection";
 
 export interface FaqItem {
   q: string;
@@ -83,24 +87,6 @@ function CheckIcon({ className = "w-3.5 h-3.5" }: { className?: string }) {
       aria-hidden="true"
     >
       <path d="M20 6 9 17l-5-5" />
-    </svg>
-  );
-}
-
-function XMarkIcon({ className = "w-3.5 h-3.5" }: { className?: string }) {
-  return (
-    <svg
-      className={className}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M18 6 6 18" />
-      <path d="m6 6 12 12" />
     </svg>
   );
 }
@@ -267,14 +253,16 @@ const WORKFLOW_STEPS = [
   },
 ];
 
-const COMPARISON_ROWS = [
+const COMPARISON_ROWS: ComparisonRowItem[] = [
   {
     aspect: "Saat Pembeli Telat Bayar",
     badge: "Kunci 1 Klik",
     manual:
-      "Harus menagih manual ke rumah; nomor WhatsApp admin sering diblokir pembeli.",
+      "Harus menagih manual ke rumah, nomor WhatsApp admin sering diblokir pembeli.",
     kitapantau:
       "Layar HP dikunci jarak jauh dalam 1 klik; pembeli sendiri yang menghubungi admin untuk membayar.",
+    manualIcon: "list",
+    kitapantauIcon: "phone",
   },
   {
     aspect: "Risiko Reset & Dijual Lagi",
@@ -283,6 +271,8 @@ const COMPARISON_ROWS = [
       "Sangat rawan di-reset pabrik lalu digadaikan atau dijual ke pihak lain.",
     kitapantau:
       "Menu Reset Pabrik dan reset paksa terkunci permanen selama cicilan belum lunas.",
+    manualIcon: "refresh",
+    kitapantauIcon: "shield",
   },
   {
     aspect: "Pantau Banyak Cabang",
@@ -291,6 +281,8 @@ const COMPARISON_ROWS = [
       "Rekap manual pakai catatan atau Excel yang rawan selisih data antar cabang.",
     kitapantau:
       "Semua cabang terpantau di 1 panel admin online dengan hak akses terpisah tiap cabang.",
+    manualIcon: "hierarchy",
+    kitapantauIcon: "layers",
   },
   {
     aspect: "Saat Cicilan Sudah Lunas",
@@ -299,6 +291,8 @@ const COMPARISON_ROWS = [
       "Tidak ada kontrol perangkat sejak awal serah terima HP kepada pembeli.",
     kitapantau:
       "Cukup 1 klik lepas proteksi jarak jauh, HP kembali normal tanpa pembeli perlu datang ke toko.",
+    manualIcon: "calendar",
+    kitapantauIcon: "check-circle",
   },
 ];
 
@@ -554,164 +548,22 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
       </section>
 
       {/* ================= 3. PERBANDINGAN — BEFORE VS AFTER SPLIT CARDS ================= */}
-      <section
+      <ComparisonVsSection
         id="perbandingan"
-        className="bg-white py-16 sm:py-22 px-5 sm:px-8 border-t border-slate-200/70"
-      >
-        <div className="max-w-[1080px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
-            <span className="inline-block px-4 py-1 rounded-full bg-[#eaf6f6] border border-[#bce3e0] text-[#0f535c] text-[11px] font-bold uppercase tracking-wider">
-              PERBANDINGAN OPERASIONAL
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight">
-              Kredit HP Cara Manual vs Dengan KitaPantau
-            </h2>
-            <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
-              Rasakan bedanya mengelola unit cicilan tanpa sistem dibanding
-              kendali penuh jarak jauh dalam satu dashboard.
-            </p>
-          </div>
-
-          <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
-            {/* Desktop Floating Center VS Badge */}
-            <div
-              className="hidden lg:flex items-center justify-center w-12 h-12 rounded-full bg-white border-2 border-slate-200 shadow-[0_10px_28px_rgba(15,23,42,0.14)] text-xs font-black tracking-wider text-[#0c1e35] absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 select-none"
-              aria-hidden="true"
-            >
-              VS
-            </div>
-
-            {/* LEFT CARD: Cara Manual (Muted) */}
-            <div className="rounded-3xl border border-slate-200/95 bg-slate-50/90 p-6 sm:p-8 flex flex-col justify-between">
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-rose-200/80 text-rose-600 text-[10.5px] font-bold uppercase tracking-wider">
-                    <XMarkIcon className="w-3 h-3" />
-                    <span>Tanpa Sistem • Risiko Tinggi</span>
-                  </span>
-                </div>
-
-                <h3 className="text-xl sm:text-2xl font-extrabold text-slate-700 tracking-tight">
-                  Cara Manual
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                  Mengandalkan catatan manual &amp; penagihan konvensional.
-                </p>
-
-                <div className="mt-6 divide-y divide-slate-200/80 border-t border-slate-200/80">
-                  {COMPARISON_ROWS.map((row) => (
-                    <div
-                      key={row.aspect}
-                      className="py-4.5 flex items-start gap-3.5"
-                    >
-                      <span className="mt-0.5 shrink-0 w-6 h-6 rounded-full bg-rose-100/90 text-rose-500 flex items-center justify-center">
-                        <XMarkIcon className="w-3 h-3" />
-                      </span>
-                      <div>
-                        <h4 className="text-sm font-bold text-slate-700">
-                          {row.aspect}
-                        </h4>
-                        <p className="text-xs sm:text-[13px] text-slate-500 mt-1 leading-relaxed">
-                          {row.manual}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="mt-6 pt-4 border-t border-slate-200/80 text-xs text-slate-500 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-rose-400 shrink-0" />
-                <span>
-                  Risiko kredit macet &amp; unit hilang sulit dikendalikan sejak
-                  awal.
-                </span>
-              </div>
-            </div>
-
-            {/* Mobile VS Divider */}
-            <div
-              className="flex lg:hidden items-center justify-center -my-2"
-              aria-hidden="true"
-            >
-              <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white border-2 border-slate-200 shadow-sm text-[11px] font-black tracking-wider text-[#0c1e35]">
-                VS
-              </span>
-            </div>
-
-            {/* RIGHT CARD: Dengan Sistem KitaPantau (Elevated Dark Navy) */}
-            <div className="rounded-3xl bg-[#07182d] text-white p-6 sm:p-8 border-2 border-[#00bfa5] shadow-[0_24px_60px_rgba(0,168,150,0.2)] relative overflow-hidden flex flex-col justify-between">
-              {/* Ambient Teal Glow */}
-              <div
-                className="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full opacity-25 blur-3xl"
-                style={{
-                  background:
-                    "radial-gradient(circle, #22ebcb 0%, transparent 70%)",
-                }}
-                aria-hidden="true"
-              />
-
-              <div className="relative z-10">
-                <div className="flex items-center justify-between gap-2 mb-4 flex-wrap">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#00bfa5] text-[#041527] text-[10.5px] font-extrabold uppercase tracking-wider">
-                    <ShieldCheckIcon className="w-3.5 h-3.5" />
-                    <span>Direkomendasikan</span>
-                  </span>
-                  <span className="inline-block px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 text-[#22ebcb] text-[10.5px] font-semibold">
-                    Kontrol Penuh 24/7
-                  </span>
-                </div>
-
-                <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
-                  Dengan Sistem KitaPantau
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                  Kendali perangkat terpusat &amp; proteksi otomatis anti-reset.
-                </p>
-
-                <div className="mt-6 divide-y divide-white/10 border-t border-white/10">
-                  {COMPARISON_ROWS.map((row) => (
-                    <div
-                      key={row.aspect}
-                      className="py-4.5 flex items-start gap-3.5"
-                    >
-                      <span className="mt-0.5 shrink-0 w-6 h-6 rounded-full bg-[#00bfa5] text-[#041527] flex items-center justify-center">
-                        <CheckIcon className="w-3.5 h-3.5" />
-                      </span>
-                      <div className="flex-1 min-w-0">
-                        <div className="flex flex-wrap items-center justify-between gap-2">
-                          <h4 className="text-sm font-bold text-white">
-                            {row.aspect}
-                          </h4>
-                          <span className="px-2.5 py-0.5 rounded-full bg-[#00bfa5]/15 border border-[#00bfa5]/35 text-[#22ebcb] text-[10.5px] font-bold whitespace-nowrap">
-                            {row.badge}
-                          </span>
-                        </div>
-                        <p className="text-xs sm:text-[13px] text-slate-300/95 mt-1.5 leading-relaxed">
-                          {row.kitapantau}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="relative z-10 mt-7 pt-2 space-y-2.5">
-                <a
-                  href={REGISTER_URL}
-                  className="group w-full btn-teal text-white font-semibold text-sm px-5 py-3.5 rounded-xl inline-flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <span>Coba Gratis 7 Hari</span>
-                  <ArrowRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-                </a>
-                <p className="text-center text-[11.5px] text-slate-400">
-                  Kuota 2 perangkat • Tanpa kartu kredit
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        eyebrow="PERBANDINGAN OPERASIONAL"
+        title="Kredit HP Cara Manual vs Dengan KitaPantau"
+        subtitle="Rasakan bedanya mengelola unit cicilan tanpa sistem dibanding kendali penuh jarak jauh dalam satu dashboard."
+        leftBadge="Tanpa Sistem • Risiko Tinggi"
+        leftTitle="Cara Manual"
+        leftSubtitle="Mengandalkan catatan manual & penagihan konvensional."
+        leftFooter="Risiko kredit macet & unit hilang sulit dikendalikan sejak awal."
+        rightMetaBadge="Kontrol Penuh 24/7"
+        rightTitlePrefix="Dengan Sistem "
+        rightTitleHighlight="KitaPantau"
+        rightSubtitle="Kendali perangkat terpusat & proteksi otomatis anti-reset."
+        rows={COMPARISON_ROWS}
+        registerUrl={REGISTER_URL}
+      />
 
       {/* ================= 4. DARK VISUAL ANCHOR: PRIVASI, LEGALITAS & NILAI BISNIS ================= */}
       <section
