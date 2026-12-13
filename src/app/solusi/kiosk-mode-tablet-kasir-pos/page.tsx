@@ -259,8 +259,8 @@ export default function KioskModePosPage() {
             </span>
           </nav>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-7 space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+            <div className="lg:col-span-6 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.05] border border-white/10 text-xs font-medium text-[#22ebcb]">
                 <span
                   className="w-1.5 h-1.5 rounded-full bg-[#22ebcb]"
@@ -269,7 +269,7 @@ export default function KioskModePosPage() {
                 <span>Solusi Cafe, Restoran, Retail &amp; Franchise</span>
               </div>
 
-              <h1 className="text-3xl sm:text-4xl xl:text-[44px] font-extrabold tracking-tight leading-[1.14]">
+              <h1 className="text-3xl sm:text-4xl xl:text-[42px] font-extrabold tracking-tight leading-[1.14]">
                 Kiosk Mode Android untuk{" "}
                 <span className="text-[#22ebcb]">Tablet Kasir POS</span>
               </h1>
@@ -303,67 +303,22 @@ export default function KioskModePosPage() {
               </div>
             </div>
 
-            {/* Right Visual: Simulated Tablet POS Kiosk */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="w-full max-w-[390px] rounded-[26px] p-3 bg-gradient-to-b from-slate-700 to-slate-900 border border-slate-600 shadow-[0_24px_60px_rgba(0,191,165,0.24)]">
-                <div className="rounded-[18px] bg-[#081b31] border border-[#00bfa5]/40 p-5 space-y-4">
-                  <div className="flex items-center justify-between text-[10.5px] border-b border-white/10 pb-2.5">
-                    <span className="font-bold text-[#22ebcb]">
-                      ● SINGLE-APP KIOSK POS
-                    </span>
-                    <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold">
-                      OUTLET KEMANG
-                    </span>
-                  </div>
-
-                  <div className="rounded-xl bg-[#0d2746] border border-white/10 p-4 space-y-3">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <p className="text-xs font-bold text-white">
-                          Kasir POS Aktif
-                        </p>
-                        <p className="text-[11px] text-slate-400">
-                          Auto-launch • Printer Thermal Terhubung
-                        </p>
-                      </div>
-                      <span className="px-2.5 py-1 rounded-lg bg-[#00bfa5] text-[#041527] text-[10px] font-extrabold">
-                        TERKUNCI
-                      </span>
-                    </div>
-
-                    <div className="grid grid-cols-3 gap-2 pt-1 text-center text-[10.5px]">
-                      <div className="rounded-lg bg-white/[0.05] p-2.5">
-                        <span className="block text-slate-400">Transaksi</span>
-                        <span className="font-extrabold text-white text-sm">
-                          148
-                        </span>
-                      </div>
-                      <div className="rounded-lg bg-white/[0.05] p-2.5">
-                        <span className="block text-slate-400">Baterai</span>
-                        <span className="font-extrabold text-emerald-300 text-sm">
-                          94%
-                        </span>
-                      </div>
-                      <div className="rounded-lg bg-white/[0.05] p-2.5">
-                        <span className="block text-slate-400">Status</span>
-                        <span className="font-extrabold text-[#22ebcb] text-sm">
-                          Online
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="rounded-xl bg-[#0c223b] border border-white/10 p-3 text-[11px] space-y-1.5">
-                    <div className="flex justify-between text-slate-300">
-                      <span>YouTube, TikTok, Game &amp; Browser:</span>
-                      <span className="text-rose-400 font-bold">Diblokir</span>
-                    </div>
-                    <div className="flex justify-between text-slate-300">
-                      <span>Tombol Keluar &amp; Reset Pabrik:</span>
-                      <span className="text-rose-400 font-bold">Nonaktif</span>
-                    </div>
-                  </div>
-                </div>
+            {/* Right Visual: KitaPantau Tablet POS Kiosk Hardware Mockup */}
+            <div className="lg:col-span-6 flex justify-center lg:justify-end">
+              <div className="relative w-full max-w-[600px] select-none">
+                <div
+                  className="pointer-events-none absolute -inset-4 rounded-full opacity-55 blur-3xl"
+                  style={{
+                    background:
+                      "radial-gradient(circle at 52% 50%, rgba(0, 191, 165, 0.34), rgba(2, 132, 199, 0.14) 60%, transparent 82%)",
+                  }}
+                />
+                <img
+                  src="/images/kitapantau-kiosk-pos-hero.png"
+                  alt="Simulasi Kiosk Mode Android untuk Tablet Kasir POS KitaPantau dengan Scanner Barcode dan Printer Thermal"
+                  className="relative z-10 w-full h-auto block drop-shadow-[0_24px_48px_rgba(0,0,0,0.45)]"
+                  draggable={false}
+                />
               </div>
             </div>
           </div>
