@@ -247,9 +247,9 @@ export default function MdmPerusahaanPage() {
             </span>
           </nav>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
             {/* Left Copy */}
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-6 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.05] border border-white/10 text-xs font-medium text-[#22ebcb]">
                 <span
                   className="w-1.5 h-1.5 rounded-full bg-[#22ebcb]"
@@ -258,7 +258,7 @@ export default function MdmPerusahaanPage() {
                 <span>Solusi Enterprise, Retail, Logistik &amp; Multi-Cabang</span>
               </div>
 
-              <h1 className="text-3xl sm:text-4xl xl:text-[44px] font-extrabold tracking-tight leading-[1.14]">
+              <h1 className="text-3xl sm:text-4xl xl:text-[42px] font-extrabold tracking-tight leading-[1.14]">
                 MDM Android Perusahaan &amp;{" "}
                 <span className="text-[#22ebcb]">
                   Kiosk Mode Multi-Cabang
@@ -294,81 +294,22 @@ export default function MdmPerusahaanPage() {
               </div>
             </div>
 
-            {/* Right Visual: Simulated Kiosk Mode Screen */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="w-full max-w-[350px] rounded-[32px] p-3 bg-gradient-to-b from-slate-700 to-slate-900 border border-slate-600 shadow-[0_24px_60px_rgba(0,191,165,0.24)]">
-                <div className="rounded-[24px] bg-[#081b31] border border-[#00bfa5]/40 p-5 space-y-4">
-                  <div className="flex items-center justify-between text-[10px] text-slate-300 border-b border-white/10 pb-2.5">
-                    <span className="font-semibold text-[#22ebcb]">
-                      ● KIOSK MODE AKTIF
-                    </span>
-                    <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold">
-                      CABANG JAKARTA
-                    </span>
-                  </div>
-
-                  <div className="text-center py-1">
-                    <p className="text-xs font-bold text-white">
-                      Perangkat Operasional Perusahaan
-                    </p>
-                    <p className="text-[11px] text-slate-400 mt-0.5">
-                      Hanya aplikasi kerja yang diizinkan oleh Admin IT
-                    </p>
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-2.5">
-                    {[
-                      {
-                        name: "Aplikasi Kasir POS",
-                        status: "Aktif",
-                        color: "bg-emerald-500",
-                      },
-                      {
-                        name: "Kurir & Pengiriman",
-                        status: "Aktif",
-                        color: "bg-sky-500",
-                      },
-                      {
-                        name: "Absensi Karyawan",
-                        status: "Aktif",
-                        color: "bg-teal-500",
-                      },
-                      {
-                        name: "Katalog & Stok",
-                        status: "Aktif",
-                        color: "bg-indigo-500",
-                      },
-                    ].map((app) => (
-                      <div
-                        key={app.name}
-                        className="rounded-xl bg-[#0d2746] border border-white/10 p-3 flex flex-col items-center text-center gap-1.5"
-                      >
-                        <div
-                          className={`w-9 h-9 rounded-xl ${app.color} text-white font-bold flex items-center justify-center text-sm shadow-xs`}
-                        >
-                          ✓
-                        </div>
-                        <span className="text-[11px] font-semibold text-white leading-tight">
-                          {app.name}
-                        </span>
-                        <span className="text-[9.5px] text-emerald-300">
-                          {app.status}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="rounded-xl bg-[#0c223b] border border-white/10 p-3 text-[11px] space-y-1.5">
-                    <div className="flex justify-between text-slate-300">
-                      <span>Game, Sosmed &amp; APK Luar:</span>
-                      <span className="text-rose-400 font-bold">Diblokir</span>
-                    </div>
-                    <div className="flex justify-between text-slate-300">
-                      <span>Pengaturan Sistem &amp; Reset:</span>
-                      <span className="text-rose-400 font-bold">Terkunci</span>
-                    </div>
-                  </div>
-                </div>
+            {/* Right Visual: KitaPantau Enterprise Dashboard & Device Mockup */}
+            <div className="lg:col-span-6 flex justify-center lg:justify-end">
+              <div className="relative w-full max-w-[620px] select-none">
+                <div
+                  className="pointer-events-none absolute -inset-4 rounded-full opacity-55 blur-3xl"
+                  style={{
+                    background:
+                      "radial-gradient(circle at 55% 52%, rgba(0, 191, 165, 0.34), rgba(2, 132, 199, 0.14) 60%, transparent 82%)",
+                  }}
+                />
+                <img
+                  src="/images/kitapantau-enterprise-hero.png"
+                  alt="Dashboard MDM Android Perusahaan KitaPantau Multi-Cabang di Laptop dan Smartphone"
+                  className="relative z-10 w-full h-auto block drop-shadow-[0_24px_48px_rgba(0,0,0,0.45)]"
+                  draggable={false}
+                />
               </div>
             </div>
           </div>
