@@ -77,21 +77,21 @@ const INDUSTRY_CASES = [
     title: "Tablet Kasir POS & Layar Menu Digital",
     desc: "Ubah tablet Android menjadi mesin kasir khusus dengan Single-App Kiosk Mode. Staf tidak bisa keluar dari aplikasi kasir, membuka YouTube/game, atau mengubah pengaturan Wi-Fi.",
     href: "/solusi/kiosk-mode-tablet-kasir-pos",
-    linkLabel: "Pelajari Kiosk Mode Kasir POS →",
+    linkLabel: "Pelajari Kiosk Mode Kasir POS",
   },
   {
     badge: "LOGISTIK & EKSPEDISI",
     title: "HP Kurir, Driver & Tim Lapangan",
     desc: "Pantau lokasi GPS & status online perangkat tim lapangan secara real-time, hemat kuota internet dengan memblokir media sosial & streaming, serta pastikan aplikasi pengiriman selalu versi terbaru.",
     href: "#harga",
-    linkLabel: "Lihat Paket Bundling Perusahaan →",
+    linkLabel: "Lihat Paket Bundling Perusahaan",
   },
   {
     badge: "DISTRIBUSI & SALES",
     title: "Sales Force, Surveyor & Kolektor",
     desc: "Pasang aplikasi katalog, formulir survei, atau aplikasi sales (SFA) ke ratusan perangkat cabang dalam hitungan menit lewat Enrollment QR. Kunci perangkat seketika jika hilang atau karyawan sudah tidak bertugas.",
     href: REGISTER_URL,
-    linkLabel: "Coba Gratis di 2 Perangkat →",
+    linkLabel: "Coba Gratis di 2 Perangkat",
     external: true,
   },
 ];
@@ -103,7 +103,7 @@ const GOVERNANCE_ITEMS = [
   },
   {
     title: "Proteksi Aset & Anti Factory Reset",
-    desc: "Perangkat inventaris kantor terlindungi dari reset paksa, instalasi APK tidak resmi, dan pengalihan atau penyalahgunaan perangkat—lengkap dengan pelacakan lokasi aktif.",
+    desc: "Perangkat inventaris kantor terlindungi dari reset paksa, instalasi APK tidak resmi, dan pengalihan atau penyalahgunaan perangkat, lengkap dengan pelacakan lokasi aktif.",
   },
   {
     title: "Audit Log Aktivitas & Kebijakan Real-Time",
@@ -157,7 +157,7 @@ export default function MdmPerusahaanPage() {
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "KitaPantau Enterprise MDM — Kiosk Mode & Manajemen Perangkat Multi-Cabang",
+      name: "KitaPantau Enterprise MDM | Kiosk Mode & Manajemen Perangkat Multi-Cabang",
       url: "https://kitapantau.com/solusi/mdm-android-perusahaan",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
@@ -228,7 +228,6 @@ export default function MdmPerusahaanPage() {
             className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2"
           >
             <span>Coba Gratis</span>
-            <span aria-hidden="true">→</span>
           </a>
         </header>
 
@@ -279,8 +278,7 @@ export default function MdmPerusahaanPage() {
                     className="btn-teal text-white font-semibold text-sm px-6 py-3.5 rounded-xl inline-flex items-center gap-2.5"
                   >
                     <span>Coba Gratis 7 Hari</span>
-                    <span aria-hidden="true">→</span>
-                  </a>
+                    </a>
                   <a
                     href="#harga"
                     className="btn-secondary-shimmer px-6 py-3.5 rounded-xl border border-white/20 bg-white/[0.04] hover:bg-white/[0.1] text-white font-semibold text-sm transition"
@@ -520,7 +518,6 @@ export default function MdmPerusahaanPage() {
               className="btn-teal text-white font-semibold text-sm px-7 py-3.5 rounded-xl inline-flex items-center gap-2"
             >
               <span>Coba Gratis 7 Hari</span>
-              <span aria-hidden="true">→</span>
             </a>
           </div>
 

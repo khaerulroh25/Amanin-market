@@ -284,13 +284,9 @@ export function ComparisonVsSection({
             <div className="relative z-10 mt-7 pt-2 space-y-3">
               <a
                 href={registerUrl}
-                className="group w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-[#0ea885] via-[#00bfa5] to-[#14e8be] hover:brightness-110 text-white font-bold text-sm shadow-[0_8px_24px_rgba(0,191,165,0.35)] inline-flex items-center justify-center gap-2 transition cursor-pointer"
+                className="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-[#0ea885] via-[#00bfa5] to-[#14e8be] hover:brightness-110 text-white font-bold text-sm shadow-[0_8px_24px_rgba(0,191,165,0.35)] inline-flex items-center justify-center gap-2 transition cursor-pointer"
               >
                 <span>Coba Gratis 7 Hari</span>
-                <svg className="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg>
               </a>
               <div className="flex items-center justify-center gap-4 text-[11.5px] text-slate-300">
                 <span className="inline-flex items-center gap-1.5">

@@ -31,7 +31,7 @@ const BRANCH_DATA = [
 const FAQ_ITEMS = [
   {
     q: "Apa itu KitaPantau MDM?",
-    a: "KitaPantau adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan dalam satu dashboard.",
+    a: "KitaPantau adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh, khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan dalam satu dashboard.",
   },
   {
     q: "Bagaimana cara kerja pengunci HP kredit / cicilan di KitaPantau?",
@@ -51,7 +51,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Apakah data perangkat aman dan ada biaya implementasi?",
-    a: "Keamanan adalah prioritas utama KitaPantau dengan enkripsi penuh, Role-Based Access Control (RBAC), dan Audit Log real-time. Kami menawarkan skema harga berlangganan yang fleksibel sesuai jumlah perangkat—hubungi Tim Sales kami untuk demo gratis.",
+    a: "Keamanan adalah prioritas utama KitaPantau dengan enkripsi penuh, Role-Based Access Control (RBAC), dan Audit Log real-time. Kami menawarkan skema harga berlangganan yang fleksibel sesuai jumlah perangkat. Hubungi Tim Sales kami untuk demo gratis.",
   },
 ];
 
@@ -148,7 +148,6 @@ export default function KitaPantauLandingPage() {
             className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2 cursor-pointer"
           >
             <span>Coba Gratis</span>
-            <span aria-hidden="true">→</span>
           </a>
         </header>
 
@@ -178,7 +177,6 @@ export default function KitaPantauLandingPage() {
                   className="btn-teal text-white font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2.5 cursor-pointer"
                 >
                   <span>Coba Gratis</span>
-                  <span aria-hidden="true">→</span>
                 </a>
 
                 <a
@@ -537,7 +535,6 @@ export default function KitaPantauLandingPage() {
                   className="mt-5 pt-3 border-t border-slate-200/80 w-full flex items-center justify-between text-xs font-bold text-[#00a896] hover:text-[#007f72] group"
                 >
                   <span>{useCase.cta}</span>
-                  <span className="group-hover:translate-x-1 transition-transform">→</span>
                 </Link>
               </div>
             ))}
@@ -631,10 +628,6 @@ export default function KitaPantauLandingPage() {
                   </div>
                 </div>
               </div>
-              {/* Arrow to Step 2 on desktop */}
-              <div className="hidden md:flex items-center justify-center text-slate-400 text-xl self-center pl-2">
-                →
-              </div>
             </div>
 
             {/* Step 2 */}
@@ -657,10 +650,6 @@ export default function KitaPantauLandingPage() {
                     </svg>
                   </div>
                 </div>
-              </div>
-              {/* Arrow to Step 3 on desktop */}
-              <div className="hidden md:flex items-center justify-center text-slate-400 text-xl self-center pl-2">
-                →
               </div>
             </div>
 
@@ -981,7 +970,6 @@ export default function KitaPantauLandingPage() {
                   className="btn-teal text-white font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2.5 cursor-pointer"
                 >
                   <span>Coba Gratis</span>
-                  <span aria-hidden="true">→</span>
                 </a>
 
                 <a

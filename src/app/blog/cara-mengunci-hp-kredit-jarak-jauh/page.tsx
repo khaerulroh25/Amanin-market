@@ -58,7 +58,7 @@ export default function CaraMengunciHpKreditPage() {
       readTime="5 menit baca"
       illustrationVariant="remote-lock"
       quickSummaryBadge="RINGKASAN CEPAT"
-      quickSummaryTitle="Agar HP kredit tidak bisa di-uninstall maupun di-reset pabrik, sistem pengunci harus dipasang sebagai Android Enterprise Device Owner melalui scan QR saat HP masih dalam kondisi baru / layar selamat datang awal—bukan diinstal manual sebagai aplikasi biasa."
+      quickSummaryTitle="Agar HP kredit tidak bisa di-uninstall maupun di-reset pabrik, sistem pengunci harus dipasang sebagai Android Enterprise Device Owner melalui scan QR saat HP masih dalam kondisi baru / layar selamat datang awal, bukan diinstal manual sebagai aplikasi biasa."
       quickSummaryNote="Proses pemasangan hanya memakan waktu sekitar 2 menit per perangkat dan langsung memberi admin kendali penuh untuk mengunci layar, memantau status koneksi, hingga melepas proteksi saat lunas."
       tocItems={[
         {
@@ -86,13 +86,13 @@ export default function CaraMengunciHpKreditPage() {
         {
           href: "/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
           badge: "ANTI-RESET",
-          title: "Apakah HP Kredit Bisa di Reset Pabrik? →",
+          title: "Apakah HP Kredit Bisa di Reset Pabrik?",
           desc: "Penjelasan mendalam soal Recovery Mode, Google FRP Admin, dan cara cek HP bekas.",
         },
         {
           href: "/blog/cara-buka-usaha-kredit-hp-aman",
           badge: "BISNIS & KOPERASI",
-          title: "Cara Buka Usaha Kredit HP Aman & Anti Macet →",
+          title: "Cara Buka Usaha Kredit HP Aman & Anti Macet",
           desc: "Tips DP, verifikasi pembeli, dan surat perjanjian cicilan untuk toko HP.",
         },
       ]}
@@ -110,14 +110,14 @@ export default function CaraMengunciHpKreditPage() {
           terbatas.
         </p>
         <p className="text-sm sm:text-[15px]">
-          Pembeli yang berniat buruk—atau pihak ketiga penadah HP cicilan—bisa
+          Pembeli yang berniat buruk (atau pihak ketiga penadah HP cicilan) bisa
           menghilangkan pengaman biasa tersebut dengan sangat mudah melalui empat
           celah berikut:
         </p>
         <ul className="space-y-2.5 text-sm sm:text-[15px] pl-5 list-disc">
           <li>
             <strong>Uninstall langsung atau Force Stop:</strong> cukup masuk ke{" "}
-            <em>Pengaturan → Aplikasi → Paksa Berhenti / Copot Pemasangan</em>{" "}
+            menu <em>Pengaturan</em>, buka <em>Aplikasi</em>, lalu pilih <em>Paksa Berhenti</em> atau <em>Copot Pemasangan</em>{" "}
             atau cabut izin aksesibilitasnya.
           </li>
           <li>
@@ -148,7 +148,7 @@ export default function CaraMengunciHpKreditPage() {
           Agar kunci tidak bisa dibobol maupun di-reset pabrik, proteksi harus
           dipasang di level inti sistem operasi menggunakan{" "}
           <strong>Android Enterprise (Google AMAPI)</strong> dalam mode{" "}
-          <em>Device Owner</em>—arsitektur keamanan resmi Google yang sama
+          <em>Device Owner</em>, yaitu arsitektur keamanan resmi Google yang sama
           dengan yang dipakai perusahaan pembiayaan besar dan korporasi global.
         </p>
         <div className="rounded-2xl bg-[#f0fdfa] border border-[#bce3e0] p-5 sm:p-6 text-xs sm:text-sm text-[#0f535c] space-y-2.5">
@@ -168,7 +168,7 @@ export default function CaraMengunciHpKreditPage() {
           Selain proteksi reset, KitaPantau juga tetap menjaga{" "}
           <strong>privasi pembeli</strong>: admin toko hanya bisa mengatur
           kebijakan keamanan kredit, lokasi perangkat untuk pengamanan aset, dan
-          status koneksi jaringan—tanpa akses ke isi chat WhatsApp, galeri foto,
+          status koneksi jaringan, tanpa akses ke isi chat WhatsApp, galeri foto,
           kontak, maupun sandi pribadi pembeli.
         </p>
       </section>
@@ -202,7 +202,7 @@ export default function CaraMengunciHpKreditPage() {
             {
               num: "04",
               title: "Buka Seketika Saat Bayar & Lepas Permanen Saat Lunas",
-              text: "Begitu transfer atau setoran masuk, kembalikan ke kebijakan normal dalam 1 klik dan layar langsung terbuka kembali. Saat cicilan lunas 100%, ubah ke mode Lunas—proteksi dicabut dari jarak jauh tanpa pembeli perlu datang ke toko.",
+              text: "Begitu transfer atau setoran masuk, kembalikan ke kebijakan normal dalam 1 klik dan layar langsung terbuka kembali. Saat cicilan lunas 100%, ubah ke mode Lunas dan proteksi dicabut dari jarak jauh tanpa pembeli perlu datang ke toko.",
             },
           ].map((step) => (
             <div

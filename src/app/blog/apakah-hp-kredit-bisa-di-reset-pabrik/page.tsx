@@ -89,13 +89,13 @@ export default function ApakahHpKreditBisaDiResetPage() {
         {
           href: "/blog/cara-mengunci-hp-kredit-jarak-jauh",
           badge: "KEAMANAN",
-          title: "Cara Mengunci HP Kredit Jarak Jauh (Anti-Reset) →",
+          title: "Cara Mengunci HP Kredit Jarak Jauh (Anti-Reset)",
           desc: "Langkah teknis setup Android Enterprise Device Owner via Scan QR dalam 2 menit.",
         },
         {
           href: "/solusi/pengunci-hp-kredit-cicilan",
           badge: "HALAMAN SOLUSI",
-          title: "Aplikasi Pengunci HP Kredit & Cicilan KitaPantau →",
+          title: "Aplikasi Pengunci HP Kredit & Cicilan KitaPantau",
           desc: "Kunci layar jarak jauh 1 klik, blokir reset pabrik, & daftar harga lengkap.",
         },
       ]}
@@ -109,7 +109,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
           Bisa atau tidaknya HP cicilan di-reset sangat bergantung pada jenis
           pengamanan yang dipasang toko sebelum serah terima unit. Di lapangan,
           masih banyak konter HP atau usaha kredit mandiri yang mengira semua
-          aplikasi pengunci punya kekuatan yang sama—padahal celah keamanannya
+          aplikasi pengunci punya kekuatan yang sama, padahal celah keamanannya
           berbeda jauh.
         </p>
 
@@ -185,27 +185,27 @@ export default function ApakahHpKreditBisaDiResetPage() {
         </p>
         <ul className="space-y-3 text-sm sm:text-[15px] pl-5 list-disc">
           <li>
-            <strong>Lapis 1 — Menu Reset Pabrik Mati Total:</strong> Kebijakan{" "}
+            <strong>Lapis 1 (Menu Reset Pabrik Mati Total):</strong> Kebijakan{" "}
             <code>factoryResetDisabled</code> menonaktifkan tombol{" "}
             <em>Hapus Semua Data (Factory Reset)</em> di menu Pengaturan
             Android. Menu tersebut menjadi abu-abu atau memunculkan keterangan
             dibatasi oleh administrator organisasi.
           </li>
           <li>
-            <strong>Lapis 2 — Blokir Opsi Pengembang, USB Debugging &amp; Safe Mode:</strong>{" "}
+            <strong>Lapis 2 (Blokir Opsi Pengembang, USB Debugging &amp; Safe Mode):</strong>{" "}
             Pembeli tidak bisa mengaktifkan <em>Developer Options</em> / USB
             Debugging (ADB) untuk mengoprek lewat komputer maupun mematikan
             aplikasi pengaman lewat Safe Mode Android.
           </li>
           <li>
-            <strong>Lapis 3 — Google FRP Admin (Factory Reset Protection):</strong>{" "}
+            <strong>Lapis 3 (Google FRP Admin / Factory Reset Protection):</strong>{" "}
             Jika HP dipaksa <em>wipe</em> dari Recovery Mode tombol fisik,
             saat menyala kembali Android wajib meminta login akun Google Admin
             milik toko sebelum bisa masuk ke layar utama. Tanpa otorisasi
             admin, HP tidak dapat dipakai maupun dijual ulang.
           </li>
           <li>
-            <strong>Lapis 4 — Deteksi Peringatan Keamanan Real-Time:</strong>{" "}
+            <strong>Lapis 4 (Deteksi Peringatan Keamanan Real-Time):</strong>{" "}
             Dashboard KitaPantau mencatat log peringatan apabila terdeteksi
             indikasi <em>restart paksa</em>, pencabutan kartu SIM, atau
             perangkat mendadak offline tidak wajar agar cabang bisa segera
@@ -252,7 +252,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
             </h3>
             <ul className="space-y-2 text-xs sm:text-sm text-slate-600 leading-relaxed list-disc pl-4">
               <li>
-                Buka <em>Pengaturan → Tentang Ponsel / Manajemen Umum</em> dan
+                Buka menu <em>Pengaturan</em> lalu masuk ke <em>Tentang Ponsel / Manajemen Umum</em> dan
                 periksa apakah muncul keterangan{" "}
                 <em>&ldquo;Perangkat ini dikelola oleh organisasi&rdquo;</em>.
               </li>

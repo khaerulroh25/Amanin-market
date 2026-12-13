@@ -121,7 +121,6 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
             className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2"
           >
             <span>Coba Gratis</span>
-            <span aria-hidden="true">→</span>
           </a>
         </header>
 
@@ -280,12 +279,6 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
 
                     <span className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-bold text-[#00897b]">
                       <span>Baca artikel</span>
-                      <span
-                        aria-hidden="true"
-                        className="transition-transform group-hover:translate-x-0.5"
-                      >
-                        →
-                      </span>
                     </span>
                   </div>
                 </div>
@@ -430,7 +423,6 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
               className="btn-teal text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl inline-flex items-center gap-2 shrink-0"
             >
               <span>Lihat Solusi KitaPantau</span>
-              <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>

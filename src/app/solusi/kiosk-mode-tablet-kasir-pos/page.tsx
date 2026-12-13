@@ -81,7 +81,7 @@ const POS_COMPARISON: ComparisonRowItem[] = [
     manual:
       "Kasir sering membuka YouTube, TikTok, atau menginstal game di tablet toko saat outlet sepi.",
     kitapantau:
-      "Layar terkunci hanya ke aplikasi Kasir POS & absensi—tombol Home, Play Store, dan browser otomatis diblokir.",
+      "Layar terkunci hanya ke aplikasi Kasir POS & absensi, sedangkan tombol Home, Play Store, dan browser otomatis diblokir.",
     manualIcon: "list",
     kitapantauIcon: "phone",
   },
@@ -91,7 +91,7 @@ const POS_COMPARISON: ComparisonRowItem[] = [
     manual:
       "Tablet cepat lemot, memori penuh oleh foto/video pribadi, dan kuota Wi-Fi habis dipakai nonton.",
     kitapantau:
-      "Tidak ada aplikasi latar belakang yang tidak perlu—tablet kasir tetap ringan, responsif, dan hemat kuota.",
+      "Tidak ada aplikasi latar belakang yang tidak perlu sehingga tablet kasir tetap ringan, responsif, dan hemat kuota.",
     manualIcon: "refresh",
     kitapantauIcon: "check-circle",
   },
@@ -165,7 +165,7 @@ export default function KioskModePosPage() {
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "KitaPantau Kiosk Mode — Pengunci Tablet Kasir POS Android",
+      name: "KitaPantau Kiosk Mode | Pengunci Tablet Kasir POS Android",
       url: "https://kitapantau.com/solusi/kiosk-mode-tablet-kasir-pos",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
@@ -234,7 +234,6 @@ export default function KioskModePosPage() {
             className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2"
           >
             <span>Coba Gratis</span>
-            <span aria-hidden="true">→</span>
           </a>
         </header>
 
@@ -288,8 +287,7 @@ export default function KioskModePosPage() {
                     className="btn-teal text-white font-semibold text-sm px-6 py-3.5 rounded-xl inline-flex items-center gap-2.5"
                   >
                     <span>Coba Gratis 7 Hari</span>
-                    <span aria-hidden="true">→</span>
-                  </a>
+                    </a>
                   <a
                     href="#harga"
                     className="btn-secondary-shimmer px-6 py-3.5 rounded-xl border border-white/20 bg-white/[0.04] hover:bg-white/[0.1] text-white font-semibold text-sm transition"
@@ -472,7 +470,6 @@ export default function KioskModePosPage() {
               className="btn-teal text-white font-semibold text-sm px-7 py-3.5 rounded-xl inline-flex items-center gap-2"
             >
               <span>Coba Gratis 7 Hari</span>
-              <span aria-hidden="true">→</span>
             </a>
           </div>
 

@@ -88,13 +88,13 @@ export default function CaraBukaUsahaKreditHpPage() {
         {
           href: "/blog/cara-mengunci-hp-kredit-jarak-jauh",
           badge: "KEAMANAN",
-          title: "Cara Mengunci HP Kredit Jarak Jauh (Anti-Reset) →",
+          title: "Cara Mengunci HP Kredit Jarak Jauh (Anti-Reset)",
           desc: "Panduan teknis cara kerja Android Enterprise Device Owner & Scan QR 2 menit.",
         },
         {
           href: "/blog/alternatif-payjoy-samsung-finance-toko-hp",
           badge: "MDM",
-          title: "Alternatif PayJoy & Samsung Finance+ untuk Toko HP →",
+          title: "Alternatif PayJoy & Samsung Finance+ untuk Toko HP",
           desc: "Perbandingan sistem pengunci kredit mandiri untuk semua merek Android.",
         },
       ]}
@@ -146,7 +146,7 @@ export default function CaraBukaUsahaKreditHpPage() {
             {
               num: "4",
               title: "Pasang Sistem Pengunci HP Anti-Reset Sebelum Serah Terima",
-              body: "Sebelum dus dibawa pulang, daftarkan HP ke sistem MDM seperti KitaPantau via Scan QR (2 menit) dalam kondisi layar awal. Jika suatu saat pembeli telat membayar, Anda cukup mengunci layar HP dari jarak jauh—tanpa perlu repot menagih ke rumah atau khawatir HP di-reset lalu dijual.",
+              body: "Sebelum dus dibawa pulang, daftarkan HP ke sistem MDM seperti KitaPantau via Scan QR (2 menit) dalam kondisi layar awal. Jika suatu saat pembeli telat membayar, Anda cukup mengunci layar HP dari jarak jauh tanpa perlu repot menagih ke rumah atau khawatir HP di-reset lalu dijual.",
             },
             {
               num: "5",

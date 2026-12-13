@@ -59,8 +59,8 @@ export default function AlternatifPayjoyPage() {
       readTime="5 menit baca"
       illustrationVariant="comparison"
       quickSummaryBadge="RINGKASAN CEPAT"
-      quickSummaryTitle="Jika Anda menjalankan kredit HP dengan modal toko atau koperasi sendiri dan menjual beragam merek Android (Infinix, Xiaomi, OPPO, Vivo, hingga Samsung), sistem MDM mandiri seperti KitaPantau memberi kebebasan penuh atas DP, tenor, dan margin—tanpa syarat minimum pembelian maupun kontrak merek tunggal."
-      quickSummaryNote="Mulai dari Rp12.000/device/bulan tanpa minimum, atau Rp10.000/device/bulan untuk paket Bundling minimal 50 device—dan bisa diuji gratis 7 hari di 2 perangkat."
+      quickSummaryTitle="Jika Anda menjalankan kredit HP dengan modal toko atau koperasi sendiri dan menjual beragam merek Android (Infinix, Xiaomi, OPPO, Vivo, hingga Samsung), sistem MDM mandiri seperti KitaPantau memberi kebebasan penuh atas DP, tenor, dan margin tanpa syarat minimum pembelian maupun kontrak merek tunggal."
+      quickSummaryNote="Mulai dari Rp12.000/device/bulan tanpa minimum, atau Rp10.000/device/bulan untuk paket Bundling minimal 50 device, serta bisa diuji gratis 7 hari di 2 perangkat."
       tocItems={[
         {
           id: "tabel-perbandingan",
@@ -87,13 +87,13 @@ export default function AlternatifPayjoyPage() {
         {
           href: "/blog/cara-buka-usaha-kredit-hp-aman",
           badge: "BISNIS & KOPERASI",
-          title: "Cara Buka Usaha Kredit HP Aman & Anti Macet →",
+          title: "Cara Buka Usaha Kredit HP Aman & Anti Macet",
           desc: "5 fondasi wajib mulai dari skema DP 20–30%, verifikasi identitas, hingga perjanjian kredit.",
         },
         {
           href: "/solusi/pengunci-hp-kredit-cicilan",
           badge: "HALAMAN SOLUSI",
-          title: "Aplikasi Pengunci HP Kredit & Cicilan KitaPantau →",
+          title: "Aplikasi Pengunci HP Kredit & Cicilan KitaPantau",
           desc: "Lihat fitur lengkap, perbandingan cara manual vs sistem, dan daftar harga paket.",
         },
       ]}
@@ -255,7 +255,7 @@ export default function AlternatifPayjoyPage() {
             </p>
             <p className="text-xs text-slate-300 leading-relaxed">
               Dengan tarif Rp10.000–Rp12.000 per bulan, biaya pengaman selama 6
-              bulan penuh hanya kurang dari 3% harga HP—tetapi melindungi
+              bulan penuh hanya kurang dari 3% harga HP, tetapi melindungi
               100% sisa piutang dari risiko unit di-reset atau kabur.
             </p>
           </div>

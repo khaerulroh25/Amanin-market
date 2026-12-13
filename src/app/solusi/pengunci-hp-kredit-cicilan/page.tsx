@@ -69,7 +69,7 @@ const INSTALLMENT_FAQS: FaqItem[] = [
   },
   {
     q: "Apakah sistem KitaPantau aman secara hukum dan tidak mengganggu privasi pembeli?",
-    a: "Ya. Pemasangan sistem dilakukan secara terbuka dengan persetujuan pembeli di surat perjanjian kredit awal. KitaPantau hanya mengatur kunci layar dan blokir reset pabrik—tidak mengintip isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
+    a: "Ya. Pemasangan sistem dilakukan secara terbuka dengan persetujuan pembeli di surat perjanjian kredit awal. KitaPantau hanya mengatur kunci layar dan blokir reset pabrik, tanpa mengintip isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
   },
 ];
 
@@ -96,7 +96,7 @@ export default function PengunciHpKreditPage() {
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "KitaPantau MDM — Aplikasi Pengunci HP Kredit & Cicilan",
+      name: "KitaPantau MDM | Aplikasi Pengunci HP Kredit & Cicilan",
       url: "https://kitapantau.com/solusi/pengunci-hp-kredit-cicilan",
       image: "https://kitapantau.com/images/kitapantau-dual-phones.png",
       applicationCategory: "BusinessApplication",

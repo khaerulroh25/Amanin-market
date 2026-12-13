@@ -87,7 +87,6 @@ export function FloatingWhatsApp() {
                   </p>
                 </div>
                 <span className="text-[#22ebcb] group-hover:translate-x-0.5 transition-transform shrink-0 text-sm">
-                  →
                 </span>
               </button>
             ))}

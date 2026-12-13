@@ -3,14 +3,14 @@ import { BlogHubClient } from "@/components/BlogHubClient";
 import { BLOG_POSTS } from "@/data/blogPosts";
 
 export const metadata: Metadata = {
-  title: "Blog KitaPantau — Artikel Kredit HP Aman, Anti-Reset & MDM Android",
+  title: "Blog KitaPantau | Artikel Kredit HP Aman, Anti-Reset & MDM Android",
   description:
     "Kumpulan artikel dan insight praktis untuk pemilik toko HP, koperasi, leasing, dan tim IT tentang cara mengunci HP kredit jarak jauh, mencegah factory reset, serta penerapan Kiosk Mode Android.",
   alternates: {
     canonical: "https://kitapantau.com/blog",
   },
   openGraph: {
-    title: "Blog KitaPantau — Artikel Kredit HP & MDM Android Indonesia",
+    title: "Blog KitaPantau | Artikel Kredit HP & MDM Android Indonesia",
     description:
       "Pelajari strategi bisnis kredit HP anti macet, cara kerja proteksi anti factory reset, dan manajemen perangkat Android perusahaan.",
     url: "https://kitapantau.com/blog",

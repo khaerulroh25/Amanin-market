@@ -326,7 +326,7 @@ export function PricingSection() {
                   </span>
                 </div>
                 <p className="text-xs sm:text-[13px] text-slate-500 mt-1.5">
-                  Mulai dari 1 perangkat — tanpa minimum pembelian
+                  Mulai dari 1 perangkat (tanpa minimum pembelian)
                 </p>
               </div>
 
@@ -354,7 +354,6 @@ export function PricingSection() {
                 className="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-[#059669] via-[#10b981] to-[#00bfa5] hover:brightness-105 text-white font-bold text-sm shadow-[0_8px_22px_rgba(16,185,129,0.28)] inline-flex items-center justify-center gap-2 transition"
               >
                 <span>Coba Gratis Sekarang</span>
-                <span aria-hidden="true">→</span>
               </a>
               <a
                 href={nonBundlingWaUrl}
@@ -465,7 +464,6 @@ export function PricingSection() {
               >
                 <WhatsAppIcon className="w-4 h-4 text-white shrink-0" />
                 <span>Pilih Paket Bundling via WhatsApp</span>
-                <span aria-hidden="true">→</span>
               </a>
               <a
                 href={REGISTER_URL}
@@ -495,7 +493,6 @@ export function PricingSection() {
             className="px-4 py-2 rounded-lg bg-[#0c1e35] hover:bg-[#163252] text-white font-semibold text-xs sm:text-sm inline-flex items-center gap-1.5 shrink-0 transition"
           >
             <span>Mulai Coba Gratis</span>
-            <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>

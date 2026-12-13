@@ -173,8 +173,7 @@ export function DemoModal({ isOpen, onClose, defaultTopic = "Jadwalkan Demo Kita
                 className="w-full sm:flex-1 btn-teal text-white font-semibold text-sm py-3 px-5 rounded-lg flex items-center justify-center gap-2 cursor-pointer"
               >
                 <span>Kirim & Jadwalkan via WhatsApp</span>
-                <span>→</span>
-              </button>
+                  </button>
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
                   "Halo Tim Sales KitaPantau, saya ingin berkonsultasi mengenai platform MDM KitaPantau untuk bisnis saya."

@@ -11,7 +11,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kitapantau.com"),
-  title: "KitaPantau MDM Indonesia — Pengunci HP Kredit, Kiosk Mode & Kontrol Android",
+  title: "KitaPantau MDM Indonesia | Pengunci HP Kredit, Kiosk Mode & Kontrol Android",
   description:
     "Platform Mobile Device Management (MDM) Android Indonesia mulai Rp10.000/HP/bulan. Kunci HP cicilan jarak jauh anti-reset, Kiosk Mode kasir POS, & kontrol multi-cabang. Coba Gratis 7 Hari!",
   icons: {
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     canonical: "https://kitapantau.com",
   },
   openGraph: {
-    title: "KitaPantau — Mobile Device Management untuk Kontrol Perangkat Cicilan",
+    title: "KitaPantau | Mobile Device Management untuk Kontrol Perangkat Cicilan",
     description:
       "Kelola perangkat Android, terapkan kebijakan keamanan, distribusikan aplikasi, dan pantau perangkat dari satu dashboard dengan KitaPantau.",
     url: "https://kitapantau.com",
@@ -64,13 +64,13 @@ export const metadata: Metadata = {
         url: "https://kitapantau.com/images/kitapantau-dual-phones.png",
         width: 800,
         height: 945,
-        alt: "KitaPantau — Mobile Device Management Platform",
+        alt: "KitaPantau | Mobile Device Management Platform",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "KitaPantau — Mobile Device Management untuk Kontrol Perangkat Cicilan",
+    title: "KitaPantau | Mobile Device Management untuk Kontrol Perangkat Cicilan",
     description:
       "Kelola, pantau, dan amankan perangkat Android cicilan & operasional bisnis dari satu dashboard.",
     images: ["https://kitapantau.com/images/kitapantau-dual-phones.png"],
@@ -100,7 +100,7 @@ export default function RootLayout({
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "KitaPantau — Mobile Management Platform",
+      name: "KitaPantau | Mobile Management Platform",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
       description:
@@ -125,7 +125,7 @@ export default function RootLayout({
           name: "Apa itu KitaPantau MDM (Mobile Device Management)?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "KitaPantau adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan multi-cabang dalam satu dashboard.",
+            text: "KitaPantau adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh, khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan multi-cabang dalam satu dashboard.",
           },
         },
         {

@@ -22,24 +22,6 @@ const REGISTER_URL = "https://system.kitapantau.com/register";
 
 /* ================= INLINE SVG ICONS ================= */
 
-function ArrowRightIcon({ className = "w-4 h-4" }: { className?: string }) {
-  return (
-    <svg
-      className={className}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M5 12h14" />
-      <path d="m12 5 7 7-7 7" />
-    </svg>
-  );
-}
-
 function ChevronRightIcon({ className = "w-3.5 h-3.5" }: { className?: string }) {
   return (
     <svg
@@ -304,12 +286,12 @@ const TRUST_LEGAL_ITEMS = [
   },
   {
     title: "Privasi Pembeli Tetap Aman",
-    desc: "KitaPantau hanya mengatur kunci layar, lokasi keamanan, dan blokir reset pabrik—tidak bisa membuka isi chat WhatsApp, galeri foto, maupun akun pribadi.",
+    desc: "KitaPantau hanya mengatur kunci layar, lokasi keamanan, dan blokir reset pabrik, dan tidak bisa membuka isi chat WhatsApp, galeri foto, maupun akun pribadi.",
     icon: <ShieldCheckIcon className="w-5 h-5" />,
   },
   {
     title: "Modal & Untung Lebih Terjaga",
-    desc: "Menyelamatkan 1 unit smartphone saja dari risiko gagal bayar sudah melindungi modal jutaan rupiah—jauh lebih hemat dibanding biaya sistemnya.",
+    desc: "Menyelamatkan 1 unit smartphone saja dari risiko gagal bayar sudah melindungi modal jutaan rupiah, jauh lebih hemat dibanding biaya sistemnya.",
     icon: <TrendingUpIcon className="w-5 h-5" />,
   },
 ];
@@ -352,10 +334,9 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
             <a
               id="cta-header-demo"
               href={REGISTER_URL}
-              className="group btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2 cursor-pointer"
+              className="btn-teal text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg inline-flex items-center gap-2 cursor-pointer"
             >
               <span>Coba Gratis</span>
-              <ArrowRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
             </a>
           </div>
         </header>
@@ -376,7 +357,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
           </nav>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            {/* Left Copy — Clean & Focused Hierarchy */}
+            {/* Left Copy: Clean & Focused Hierarchy */}
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.05] border border-white/10 text-xs font-medium text-[#22ebcb]">
                 <span
@@ -403,10 +384,9 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                   <a
                     id="cta-hero-demo"
                     href={REGISTER_URL}
-                    className="group btn-teal text-white font-semibold text-sm px-6 py-3.5 rounded-xl inline-flex items-center gap-2.5 cursor-pointer"
+                    className="btn-teal text-white font-semibold text-sm px-6 py-3.5 rounded-xl inline-flex items-center gap-2.5 cursor-pointer"
                   >
                     <span>Coba Gratis 7 Hari</span>
-                    <ArrowRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
                   </a>
                   <a
                     href="#harga"
@@ -421,7 +401,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               </div>
             </div>
 
-            {/* Right Visual — Mockup + 2 Subtle Glass Status Badges */}
+            {/* Right Visual: Mockup + 2 Subtle Glass Status Badges */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative w-full max-w-[320px] sm:max-w-[360px]">
                 {/* Ambient Glow */}
@@ -490,7 +470,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
         </section>
       </div>
 
-      {/* ================= 2. CARA KERJA — CLEAN EDITORIAL 4-STEP FLOW ================= */}
+      {/* ================= 2. CARA KERJA: CLEAN EDITORIAL 4-STEP FLOW ================= */}
       <section
         id="cara-kerja-lock"
         className="bg-[#f9fbfd] py-16 sm:py-22 px-5 sm:px-8"
@@ -547,7 +527,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
         </div>
       </section>
 
-      {/* ================= 3. PERBANDINGAN — BEFORE VS AFTER SPLIT CARDS ================= */}
+      {/* ================= 3. PERBANDINGAN: BEFORE VS AFTER SPLIT CARDS ================= */}
       <ComparisonVsSection
         id="perbandingan"
         eyebrow="PERBANDINGAN OPERASIONAL"
@@ -691,10 +671,9 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
             <a
               id="cta-footer-demo"
               href={REGISTER_URL}
-              className="group btn-teal text-white font-semibold text-sm px-7 py-3.5 rounded-xl inline-flex items-center gap-2 cursor-pointer"
+              className="btn-teal text-white font-semibold text-sm px-7 py-3.5 rounded-xl inline-flex items-center gap-2 cursor-pointer"
             >
               <span>Coba Gratis 7 Hari</span>
-              <ArrowRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
             </a>
           </div>
 
