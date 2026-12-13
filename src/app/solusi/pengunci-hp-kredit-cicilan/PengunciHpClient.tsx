@@ -343,8 +343,8 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
             <a href="#faq" className="hover:text-[#22ebcb] transition">
               FAQ
             </a>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
           </nav>
 
@@ -717,8 +717,8 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
             <span aria-hidden="true" className="text-slate-600">
               •
             </span>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan Kredit HP
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog &amp; Artikel
             </Link>
             <span aria-hidden="true" className="text-slate-600">
               •

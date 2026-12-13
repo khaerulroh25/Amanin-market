@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
+    canonical: "https://kitapantau.com/blog/cara-buka-usaha-kredit-hp-aman",
   },
   openGraph: {
     title: "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko | KitaPantau",
     description:
       "Pelajari 5 fondasi penting menjalankan bisnis kredit smartphone mandiri agar omzet naik tanpa rugi akibat pembeli kabur atau HP digadaikan.",
-    url: "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
+    url: "https://kitapantau.com/blog/cara-buka-usaha-kredit-hp-aman",
     siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
@@ -63,14 +63,14 @@ export default function CaraBukaUsahaKreditHpPage() {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Panduan",
-          item: "https://kitapantau.com/panduan",
+          name: "Blog",
+          item: "https://kitapantau.com/blog",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Cara Buka Usaha Kredit HP Aman",
-          item: "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
+          item: "https://kitapantau.com/blog/cara-buka-usaha-kredit-hp-aman",
         },
       ],
     },
@@ -97,7 +97,7 @@ export default function CaraBukaUsahaKreditHpPage() {
       datePublished: "2026-12-05",
       dateModified: "2026-12-05",
       mainEntityOfPage:
-        "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
+        "https://kitapantau.com/blog/cara-buka-usaha-kredit-hp-aman",
     },
     {
       "@context": "https://schema.org",
@@ -128,10 +128,10 @@ export default function CaraBukaUsahaKreditHpPage() {
           </Link>
           <div className="flex items-center gap-5">
             <Link
-              href="/panduan"
+              href="/blog"
               className="hidden sm:inline-block text-xs font-medium text-slate-300 hover:text-[#22ebcb] transition"
             >
-              ← Semua Panduan
+              ← Semua Artikel
             </Link>
             <a
               href={REGISTER_URL}
@@ -152,8 +152,8 @@ export default function CaraBukaUsahaKreditHpPage() {
               Beranda
             </Link>
             <span aria-hidden="true">›</span>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
             <span aria-hidden="true">›</span>
             <span className="text-slate-200 font-medium">
@@ -326,7 +326,7 @@ export default function CaraBukaUsahaKreditHpPage() {
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/panduan/cara-mengunci-hp-kredit-jarak-jauh"
+                href="/blog/cara-mengunci-hp-kredit-jarak-jauh"
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">

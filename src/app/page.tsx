@@ -138,8 +138,8 @@ export default function KitaPantauLandingPage() {
             <a href="#faq" className="hover:text-[#22ebcb] transition">
               FAQ
             </a>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
           </nav>
 
@@ -1037,8 +1037,8 @@ export default function KitaPantauLandingPage() {
               >
                 Kiosk Mode Kasir POS
               </Link>
-              <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-                Panduan &amp; Artikel
+              <Link href="/blog" className="hover:text-[#22ebcb] transition">
+                Blog &amp; Artikel
               </Link>
             </div>
             <span className="text-slate-500">

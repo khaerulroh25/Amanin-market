@@ -22,14 +22,14 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical:
-      "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+      "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
   },
   openGraph: {
     title:
       "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerjanya | KitaPantau",
     description:
       "Penjelasan lengkap apakah HP cicilan bisa di-factory reset melalui Pengaturan maupun Recovery Mode, serta cara kerja proteksi anti-reset MDM Android Enterprise.",
-    url: "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+    url: "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
     siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
@@ -70,14 +70,14 @@ export default function ApakahHpKreditBisaDiResetPage() {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Panduan",
-          item: "https://kitapantau.com/panduan",
+          name: "Blog",
+          item: "https://kitapantau.com/blog",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Apakah HP Kredit Bisa di Reset Pabrik?",
-          item: "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+          item: "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
         },
       ],
     },
@@ -104,7 +104,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
       datePublished: "2026-12-09",
       dateModified: "2026-12-09",
       mainEntityOfPage:
-        "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+        "https://kitapantau.com/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
     },
     {
       "@context": "https://schema.org",
@@ -135,10 +135,10 @@ export default function ApakahHpKreditBisaDiResetPage() {
           </Link>
           <div className="flex items-center gap-5">
             <Link
-              href="/panduan"
+              href="/blog"
               className="hidden sm:inline-block text-xs font-medium text-slate-300 hover:text-[#22ebcb] transition"
             >
-              ← Semua Panduan
+              ← Semua Artikel
             </Link>
             <a
               href={REGISTER_URL}
@@ -159,8 +159,8 @@ export default function ApakahHpKreditBisaDiResetPage() {
               Beranda
             </Link>
             <span aria-hidden="true">›</span>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
             <span aria-hidden="true">›</span>
             <span className="text-slate-200 font-medium">
@@ -397,7 +397,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
                 </span>
               </Link>
               <Link
-                href="/panduan/alternatif-payjoy-samsung-finance-toko-hp"
+                href="/blog/alternatif-payjoy-samsung-finance-toko-hp"
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">

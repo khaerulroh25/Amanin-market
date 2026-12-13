@@ -21,14 +21,14 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical:
-      "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+      "https://kitapantau.com/blog/alternatif-payjoy-samsung-finance-toko-hp",
   },
   openGraph: {
     title:
       "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri | KitaPantau",
     description:
       "Ingin membuka kredit HP mandiri untuk usaha/konter tanpa terikat satu merek atau leasing besar? Simak perbandingan lengkapnya di sini.",
-    url: "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+    url: "https://kitapantau.com/blog/alternatif-payjoy-samsung-finance-toko-hp",
     siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
@@ -69,14 +69,14 @@ export default function AlternatifPayjoyPage() {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Panduan",
-          item: "https://kitapantau.com/panduan",
+          name: "Blog",
+          item: "https://kitapantau.com/blog",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Alternatif PayJoy & Samsung Finance+ untuk Toko HP",
-          item: "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+          item: "https://kitapantau.com/blog/alternatif-payjoy-samsung-finance-toko-hp",
         },
       ],
     },
@@ -103,7 +103,7 @@ export default function AlternatifPayjoyPage() {
       datePublished: "2026-12-09",
       dateModified: "2026-12-09",
       mainEntityOfPage:
-        "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+        "https://kitapantau.com/blog/alternatif-payjoy-samsung-finance-toko-hp",
     },
     {
       "@context": "https://schema.org",
@@ -134,10 +134,10 @@ export default function AlternatifPayjoyPage() {
           </Link>
           <div className="flex items-center gap-5">
             <Link
-              href="/panduan"
+              href="/blog"
               className="hidden sm:inline-block text-xs font-medium text-slate-300 hover:text-[#22ebcb] transition"
             >
-              ← Semua Panduan
+              ← Semua Artikel
             </Link>
             <a
               href={REGISTER_URL}
@@ -158,8 +158,8 @@ export default function AlternatifPayjoyPage() {
               Beranda
             </Link>
             <span aria-hidden="true">›</span>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
             <span aria-hidden="true">›</span>
             <span className="text-slate-200 font-medium">
@@ -354,7 +354,7 @@ export default function AlternatifPayjoyPage() {
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
-                href="/panduan/apakah-hp-kredit-bisa-di-reset-pabrik"
+                href="/blog/apakah-hp-kredit-bisa-di-reset-pabrik"
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">

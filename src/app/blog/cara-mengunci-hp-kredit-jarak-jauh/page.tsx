@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+    canonical: "https://kitapantau.com/blog/cara-mengunci-hp-kredit-jarak-jauh",
   },
   openGraph: {
     title: "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) | KitaPantau",
     description:
       "Kenapa aplikasi lock biasa gagal saat di-reset pabrik? Simak langkah praktis mengaktifkan proteksi anti-reset berbasis Android Enterprise untuk toko HP & koperasi.",
-    url: "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+    url: "https://kitapantau.com/blog/cara-mengunci-hp-kredit-jarak-jauh",
     siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
@@ -63,14 +63,14 @@ export default function CaraMengunciHpKreditPage() {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Panduan",
-          item: "https://kitapantau.com/panduan",
+          name: "Blog",
+          item: "https://kitapantau.com/blog",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Cara Mengunci HP Kredit Jarak Jauh",
-          item: "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+          item: "https://kitapantau.com/blog/cara-mengunci-hp-kredit-jarak-jauh",
         },
       ],
     },
@@ -97,7 +97,7 @@ export default function CaraMengunciHpKreditPage() {
       datePublished: "2026-12-05",
       dateModified: "2026-12-05",
       mainEntityOfPage:
-        "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+        "https://kitapantau.com/blog/cara-mengunci-hp-kredit-jarak-jauh",
     },
     {
       "@context": "https://schema.org",
@@ -128,10 +128,10 @@ export default function CaraMengunciHpKreditPage() {
           </Link>
           <div className="flex items-center gap-5">
             <Link
-              href="/panduan"
+              href="/blog"
               className="hidden sm:inline-block text-xs font-medium text-slate-300 hover:text-[#22ebcb] transition"
             >
-              ← Semua Panduan
+              ← Semua Artikel
             </Link>
             <a
               href={REGISTER_URL}
@@ -152,8 +152,8 @@ export default function CaraMengunciHpKreditPage() {
               Beranda
             </Link>
             <span aria-hidden="true">›</span>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
             <span aria-hidden="true">›</span>
             <span className="text-slate-200 font-medium">
@@ -347,7 +347,7 @@ export default function CaraMengunciHpKreditPage() {
                 </span>
               </Link>
               <Link
-                href="/panduan/cara-buka-usaha-kredit-hp-aman"
+                href="/blog/cara-buka-usaha-kredit-hp-aman"
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">

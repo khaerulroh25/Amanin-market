@@ -6,17 +6,17 @@ import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
-  title: "Panduan Kredit HP Aman, Anti-Reset & MDM Android | KitaPantau",
+  title: "Blog KitaPantau — Artikel Kredit HP Aman, Anti-Reset & MDM Android",
   description:
     "Kumpulan panduan praktis untuk pemilik toko HP, koperasi, leasing, dan tim IT tentang cara mengunci HP kredit jarak jauh, mencegah factory reset, serta penerapan Kiosk Mode Android.",
   alternates: {
-    canonical: "https://kitapantau.com/panduan",
+    canonical: "https://kitapantau.com/blog",
   },
   openGraph: {
-    title: "Pusat Panduan Kredit HP & MDM Android Indonesia | KitaPantau",
+    title: "Blog Kredit HP & MDM Android Indonesia | KitaPantau",
     description:
       "Pelajari strategi bisnis kredit HP anti macet, cara kerja proteksi anti factory reset, dan manajemen perangkat Android perusahaan.",
-    url: "https://kitapantau.com/panduan",
+    url: "https://kitapantau.com/blog",
     siteName: "KitaPantau MDM Indonesia",
     type: "website",
     locale: "id_ID",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
 const GUIDES = [
   {
-    href: "/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+    href: "/blog/apakah-hp-kredit-bisa-di-reset-pabrik",
     category: "FAKTA ANTI-RESET",
     readTime: "5 menit baca",
     title:
@@ -33,7 +33,7 @@ const GUIDES = [
     desc: "Jawaban tuntas apakah HP cicilan bisa di-reset lewat Pengaturan atau Recovery Mode, beda App Lock biasa vs MDM + Google FRP, serta tips untuk toko HP & pembeli.",
   },
   {
-    href: "/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+    href: "/blog/alternatif-payjoy-samsung-finance-toko-hp",
     category: "PERBANDINGAN SOLUSI",
     readTime: "5 menit baca",
     title:
@@ -41,14 +41,14 @@ const GUIDES = [
     desc: "Perbandingan sistem pengunci kredit HP untuk usaha, perorangan, konter, dan koperasi: dukungan semua merek Android, kendali penuh margin, & biaya mulai Rp10.000/HP.",
   },
   {
-    href: "/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+    href: "/blog/cara-mengunci-hp-kredit-jarak-jauh",
     category: "TEKNIS & PROTEKSI",
     readTime: "5 menit baca",
     title: "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android",
     desc: "Mengapa aplikasi pengunci biasa mudah di-uninstall atau di-reset pabrik? Pelajari cara kerja Android Enterprise Device Owner & Enrollment QR agar unit cicilan benar-benar aman.",
   },
   {
-    href: "/panduan/cara-buka-usaha-kredit-hp-aman",
+    href: "/blog/cara-buka-usaha-kredit-hp-aman",
     category: "BISNIS TOKO HP & KOPERASI",
     readTime: "6 menit baca",
     title: "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko dan Pemula",
@@ -77,7 +77,7 @@ const SOLUTIONS = [
   },
 ];
 
-export default function PanduanHubPage() {
+export default function BlogHubPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -91,8 +91,8 @@ export default function PanduanHubPage() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Pusat Panduan",
-        item: "https://kitapantau.com/panduan",
+        name: "Blog",
+        item: "https://kitapantau.com/blog",
       },
     ],
   };
@@ -151,14 +151,14 @@ export default function PanduanHubPage() {
               Beranda
             </Link>
             <span aria-hidden="true">›</span>
-            <span className="text-slate-200 font-medium">Pusat Panduan</span>
+            <span className="text-slate-200 font-medium">Blog</span>
           </nav>
 
           <span className="inline-block px-3.5 py-1 rounded-full bg-white/[0.06] border border-white/15 text-[#22ebcb] text-[11px] font-bold uppercase tracking-wider">
             EDUKASI &amp; PRAKTIK TERBAIK
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight mt-4 max-w-2xl leading-tight">
-            Panduan Kredit HP Aman &amp; Manajemen Perangkat Android
+            Blog KitaPantau: Kredit HP Aman &amp; MDM Android
           </h1>
           <p className="text-sm sm:text-base text-slate-300/90 mt-3 max-w-2xl leading-relaxed">
             Artikel praktis untuk membantu toko HP, koperasi, leasing, dan tim
@@ -173,7 +173,7 @@ export default function PanduanHubPage() {
         <div className="max-w-[1240px] mx-auto space-y-14">
           <div>
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35] mb-6">
-              Panduan Terbaru
+              Artikel Terbaru
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {GUIDES.map((guide) => (
@@ -199,7 +199,7 @@ export default function PanduanHubPage() {
                     </p>
                   </div>
                   <span className="mt-6 inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#00897b]">
-                    <span>Baca Panduan Lengkap</span>
+                    <span>Baca Artikel Lengkap</span>
                     <span aria-hidden="true">→</span>
                   </span>
                 </Link>

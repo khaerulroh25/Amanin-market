@@ -224,8 +224,8 @@ export default function KioskModePosPage() {
             <a href="#faq" className="hover:text-[#22ebcb] transition">
               FAQ
             </a>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
           </nav>
 
@@ -495,8 +495,8 @@ export default function KioskModePosPage() {
             <span aria-hidden="true" className="text-slate-600">
               •
             </span>
-            <Link href="/panduan" className="hover:text-[#22ebcb] transition">
-              Pusat Panduan
+            <Link href="/blog" className="hover:text-[#22ebcb] transition">
+              Blog
             </Link>
             <span aria-hidden="true" className="text-slate-600">
               •
