@@ -82,6 +82,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "MDM",
     filterTags: ["MDM", "Kredit HP", "Bisnis & Koperasi"],
     tags: ["hp-kredit", "mdm", "kredit-mandiri", "android"],
+    coverImage: "/images/blog/alternatif-payjoy-samsung-finance-toko-hp.jpg",
     illustrationVariant: "comparison",
     readTime: "5 menit baca",
     publishedAt: "9 Desember 2026",

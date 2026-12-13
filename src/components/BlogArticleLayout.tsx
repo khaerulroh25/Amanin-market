@@ -146,6 +146,13 @@ export function BlogArticleLayout({
   children,
 }: BlogArticleLayoutProps) {
   const canonicalUrl = `https://kitapantau.com/blog/${slug}`;
+  const postMeta = BLOG_POSTS.find((p) => p.slug === slug);
+  const resolvedCoverImage = coverImage ?? postMeta?.coverImage;
+  const resolvedSchemaImage = resolvedCoverImage
+    ? resolvedCoverImage.startsWith("http")
+      ? resolvedCoverImage
+      : `https://kitapantau.com${resolvedCoverImage}`
+    : DEFAULT_SCHEMA_IMAGE;
 
   const jsonLd = [
     {
@@ -177,7 +184,7 @@ export function BlogArticleLayout({
       "@type": "Article",
       headline: schemaHeadline,
       description: schemaDescription,
-      image: coverImage || DEFAULT_SCHEMA_IMAGE,
+      image: resolvedSchemaImage,
       author: {
         "@type": "Person",
         name: authorName,
@@ -401,9 +408,9 @@ export function BlogArticleLayout({
 
             {/* 4. Cover Image Banner (16:9) */}
             <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden border border-slate-200/80">
-              {coverImage ? (
+              {resolvedCoverImage ? (
                 <img
-                  src={coverImage}
+                  src={resolvedCoverImage}
                   alt={title}
                   className="w-full h-full object-cover"
                 />
@@ -563,7 +570,7 @@ export function BlogArticleLayout({
                     href={post.href}
                     className="group py-3.5 last:pb-0 flex items-start gap-3"
                   >
-                    <div className="w-20 h-14 rounded-lg overflow-hidden shrink-0 border border-slate-200/80">
+                    <div className="w-24 aspect-video rounded-lg overflow-hidden shrink-0 border border-slate-200/80">
                       {post.coverImage ? (
                         <img
                           src={post.coverImage}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BLOG_POSTS } from "@/data/blogPosts";
 
 export interface ArticleMetadataInput {
   slug: string;
@@ -22,7 +23,13 @@ export function buildArticleMetadata({
   coverImage,
 }: ArticleMetadataInput): Metadata {
   const canonicalUrl = `https://kitapantau.com/blog/${slug}`;
-  const socialImage = coverImage || DEFAULT_OG_IMAGE;
+  const rawCover = coverImage ?? BLOG_POSTS.find((p) => p.slug === slug)?.coverImage;
+  const socialImage = rawCover
+    ? rawCover.startsWith("http")
+      ? rawCover
+      : `https://kitapantau.com${rawCover}`
+    : DEFAULT_OG_IMAGE;
+  const hasCustomCover = Boolean(rawCover);
   const resolvedOgTitle = ogTitle || title;
   const resolvedOgDesc = ogDescription || description;
 
@@ -43,8 +50,8 @@ export function buildArticleMetadata({
       images: [
         {
           url: socialImage,
-          width: 800,
-          height: 945,
+          width: hasCustomCover ? 1280 : 800,
+          height: hasCustomCover ? 720 : 945,
           alt: resolvedOgTitle,
         },
       ],

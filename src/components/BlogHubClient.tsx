@@ -230,9 +230,9 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
               {/* Featured Article Card */}
               <Link
                 href={featuredPost.href}
-                className="lg:col-span-8 group bg-white rounded-2xl border border-slate-200/90 hover:border-[#00bfa5] shadow-[0_6px_24px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_34px_rgba(0,168,150,0.1)] transition overflow-hidden flex flex-col sm:flex-row p-3.5 sm:p-4 gap-5"
+                className="lg:col-span-8 group bg-white rounded-2xl border border-slate-200/90 hover:border-[#00bfa5] shadow-[0_6px_24px_rgba(15,23,42,0.04)] hover:shadow-[0_14px_34px_rgba(0,168,150,0.1)] transition overflow-hidden flex flex-col sm:flex-row sm:items-center p-3.5 sm:p-4 gap-5"
               >
-                <div className="sm:w-[46%] min-h-[195px] sm:min-h-[230px] rounded-xl overflow-hidden shrink-0">
+                <div className="w-full sm:w-[48%] aspect-video rounded-xl overflow-hidden shrink-0">
                   {featuredPost.coverImage ? (
                     <img
                       src={featuredPost.coverImage}
@@ -347,7 +347,7 @@ export function BlogHubClient({ posts }: BlogHubClientProps) {
                     className="group bg-white rounded-2xl border border-slate-200/90 hover:border-[#00bfa5] shadow-[0_6px_24px_rgba(15,23,42,0.03)] hover:shadow-[0_14px_34px_rgba(0,168,150,0.1)] transition overflow-hidden flex flex-col justify-between p-3"
                   >
                     <div>
-                      <div className="aspect-[16/10] rounded-xl overflow-hidden">
+                      <div className="aspect-video rounded-xl overflow-hidden">
                         {post.coverImage ? (
                           <img
                             src={post.coverImage}
