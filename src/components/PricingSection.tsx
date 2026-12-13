@@ -3,15 +3,15 @@
 import React from "react";
 
 const WHATSAPP_NUMBER = "6285814064274";
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export function PricingSection() {
   const nonBundlingWaUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Halo Tim Amanin, saya tertarik dengan Paket Non-Bundling (Rp12.000/device/bulan) dan ingin berkonsultasi lebih lanjut."
+    "Halo Tim KitaPantau, saya tertarik dengan Paket Non-Bundling (Rp12.000/device/bulan) dan ingin berkonsultasi lebih lanjut."
   )}`;
 
   const bundlingWaUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Halo Tim Amanin, saya tertarik dengan Paket Bundling Amanin MDM (Rp10.000/device/bulan, minimal 50 device). Mohon info lanjut untuk aktivasi."
+    "Halo Tim KitaPantau, saya tertarik dengan Paket Bundling KitaPantau MDM (Rp10.000/device/bulan, minimal 50 device). Mohon info lanjut untuk aktivasi."
   )}`;
 
   return (
@@ -29,7 +29,7 @@ export function PricingSection() {
             Pilihan paket fleksibel sesuai skala bisnis Anda
           </h2>
           <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
-            Dengan Amanin, perusahaan dapat melakukan monitoring dan pengelolaan perangkat secara terpusat melalui satu dashboard dengan biaya yang transparan.
+            Dengan KitaPantau, perusahaan dapat melakukan monitoring dan pengelolaan perangkat secara terpusat melalui satu dashboard dengan biaya yang transparan.
           </p>
         </div>
 
@@ -197,7 +197,7 @@ export function PricingSection() {
         <div className="max-w-[960px] mx-auto mt-7 rounded-2xl bg-[#eaf6f6] border border-[#bce3e0] px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
           <div className="text-xs sm:text-sm text-[#0f535c]">
             <strong className="text-[#0c1e35]">Belum yakin memilih paket?</strong>{" "}
-            Coba langsung seluruh fitur Amanin gratis selama{" "}
+            Coba langsung seluruh fitur KitaPantau gratis selama{" "}
             <strong>7 hari (kuota 2 perangkat)</strong> tanpa kartu kredit.
           </div>
           <a

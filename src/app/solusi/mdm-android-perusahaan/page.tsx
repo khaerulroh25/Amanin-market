@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PricingSection } from "@/components/PricingSection";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
   title:
-    "MDM Android Perusahaan & Kiosk Mode Multi-Cabang (Mulai Rp10.000) | Amanin",
+    "MDM Android Perusahaan & Kiosk Mode Multi-Cabang (Mulai Rp10.000) | KitaPantau",
   description:
     "Platform MDM Android Indonesia untuk perusahaan multi-cabang mulai Rp10.000/HP/bulan. Kunci tablet kasir POS (Kiosk Mode), kurir, sales & silent install APK. Coba Gratis 7 Hari!",
   keywords: [
@@ -21,34 +21,34 @@ export const metadata: Metadata = {
     "aplikasi pengunci tablet kasir pos",
     "kontrol hp kurir dan sales lapangan",
     "enterprise mobility management indonesia",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://amanin.cloud/solusi/mdm-android-perusahaan",
+    canonical: "https://kitapantau.com/solusi/mdm-android-perusahaan",
   },
   openGraph: {
-    title: "MDM Android Perusahaan & Kiosk Mode Multi-Cabang | Amanin",
+    title: "MDM Android Perusahaan & Kiosk Mode Multi-Cabang | KitaPantau",
     description:
       "Kelola ratusan hingga ribuan smartphone & tablet operasional kantor di seluruh cabang. Terapkan Kiosk Mode, silent install APK, dan pantau real-time mulai Rp10.000/device/bulan.",
-    url: "https://amanin.cloud/solusi/mdm-android-perusahaan",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/solusi/mdm-android-perusahaan",
+    siteName: "KitaPantau MDM Indonesia",
     type: "website",
     locale: "id_ID",
     images: [
       {
-        url: "https://amanin.cloud/images/amanin-dual-phones.png",
+        url: "https://kitapantau.com/images/kitapantau-dual-phones.png",
         width: 800,
         height: 945,
-        alt: "Amanin MDM Android untuk Perusahaan Multi-Cabang",
+        alt: "KitaPantau MDM Android untuk Perusahaan Multi-Cabang",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MDM Android Perusahaan & Kiosk Mode Multi-Cabang | Amanin",
+    title: "MDM Android Perusahaan & Kiosk Mode Multi-Cabang | KitaPantau",
     description:
       "Kiosk Mode kasir POS, kontrol HP kurir & sales lapangan, serta distribusi APK otomatis di seluruh cabang. Coba Gratis 7 Hari!",
-    images: ["https://amanin.cloud/images/amanin-dual-phones.png"],
+    images: ["https://kitapantau.com/images/kitapantau-dual-phones.png"],
   },
 };
 
@@ -113,19 +113,19 @@ const GOVERNANCE_ITEMS = [
 
 const ENTERPRISE_FAQS = [
   {
-    q: "Apa itu fitur Kiosk Mode pada Amanin MDM?",
+    q: "Apa itu fitur Kiosk Mode pada KitaPantau MDM?",
     a: "Kiosk Mode memungkinkan perusahaan mengunci smartphone atau tablet Android agar hanya dapat membuka satu aplikasi tertentu (Single-App Kiosk, misalnya aplikasi Kasir POS atau Absensi) atau beberapa aplikasi kerja pilihan (Multi-App Kiosk). Karyawan tidak dapat membuka pengaturan sistem, browser bebas, media sosial, atau menginstal game.",
   },
   {
     q: "Bagaimana cara update aplikasi internal (APK) ke ratusan perangkat di berbagai cabang?",
-    a: "Admin IT cukup mengunggah file APK perusahaan atau memilih aplikasi dari Managed Google Play di dashboard Amanin. Aplikasi akan terinstal dan ter-update secara otomatis (silent install) di seluruh perangkat cabang yang dituju tanpa perlu mengambil perangkat dari staf lapangan.",
+    a: "Admin IT cukup mengunggah file APK perusahaan atau memilih aplikasi dari Managed Google Play di dashboard KitaPantau. Aplikasi akan terinstal dan ter-update secara otomatis (silent install) di seluruh perangkat cabang yang dituju tanpa perlu mengambil perangkat dari staf lapangan.",
   },
   {
     q: "Apakah setiap cabang bisa memiliki admin dan kebijakan perangkat yang berbeda?",
-    a: "Ya. Amanin memiliki fitur Master Cabang & Role-Based Access Control (RBAC). Admin pusat dapat memantau seluruh cabang nasional, sementara admin cabang hanya dapat melihat dan mengelola perangkat di cabangnya masing-masing.",
+    a: "Ya. KitaPantau memiliki fitur Master Cabang & Role-Based Access Control (RBAC). Admin pusat dapat memantau seluruh cabang nasional, sementara admin cabang hanya dapat melihat dan mengelola perangkat di cabangnya masing-masing.",
   },
   {
-    q: "Apakah Amanin dapat mencegah perangkat kantor dibawa pulang atau disalahgunakan?",
+    q: "Apakah KitaPantau dapat mencegah perangkat kantor dibawa pulang atau disalahgunakan?",
     a: "Sangat bisa. Seluruh perangkat operasional diproteksi dari factory reset tanpa izin, dilengkapi pelacakan lokasi GPS & status online/offline, riwayat aktivitas (Audit Log), serta fitur penguncian layar jarak jauh apabila perangkat hilang atau disalahgunakan.",
   },
   {
@@ -144,21 +144,21 @@ export default function MdmPerusahaanPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "MDM Android Perusahaan & Kiosk Mode",
-          item: "https://amanin.cloud/solusi/mdm-android-perusahaan",
+          item: "https://kitapantau.com/solusi/mdm-android-perusahaan",
         },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "Amanin Enterprise MDM — Kiosk Mode & Manajemen Perangkat Multi-Cabang",
-      url: "https://amanin.cloud/solusi/mdm-android-perusahaan",
+      name: "KitaPantau Enterprise MDM — Kiosk Mode & Manajemen Perangkat Multi-Cabang",
+      url: "https://kitapantau.com/solusi/mdm-android-perusahaan",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
       description:
@@ -198,8 +198,8 @@ export default function MdmPerusahaanPage() {
       {/* ================= 1. HERO + NAVBAR + TRUST BAR ================= */}
       <div className="bg-hero-gradient text-white relative overflow-hidden">
         <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda" className="shrink-0">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda" className="shrink-0">
+            <KitaPantauLogo size="md" />
           </Link>
 
           <nav
@@ -512,7 +512,7 @@ export default function MdmPerusahaanPage() {
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
               Pelajari cara kerja Kiosk Mode, distribusi APK, dan pengelolaan
-              hak akses multi-cabang di Amanin.
+              hak akses multi-cabang di KitaPantau.
             </p>
             <p className="text-xs text-slate-500 pt-1">
               Ingin konsultasi arsitektur IT? Gunakan tombol chat WhatsApp di

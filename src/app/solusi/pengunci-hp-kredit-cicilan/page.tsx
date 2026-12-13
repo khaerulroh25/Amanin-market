@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PengunciHpClient, type FaqItem } from "./PengunciHpClient";
 
 export const metadata: Metadata = {
-  title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset (Mulai Rp10.000) | Amanin",
+  title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset (Mulai Rp10.000) | KitaPantau",
   description:
     "Aplikasi pengunci HP kredit & cicilan jarak jauh anti factory reset untuk toko HP, koperasi, & leasing. Mulai Rp10.000/HP/bulan, setup 2 menit via QR. Coba Gratis 7 Hari!",
   keywords: [
@@ -15,61 +15,61 @@ export const metadata: Metadata = {
     "aplikasi blokir hp cicilan menunggak",
     "sistem kredit hp koperasi dan leasing",
     "mdm perangkat cicilan indonesia",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://amanin.cloud/solusi/pengunci-hp-kredit-cicilan",
+    canonical: "https://kitapantau.com/solusi/pengunci-hp-kredit-cicilan",
   },
   openGraph: {
-    title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset | Amanin MDM",
+    title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset | KitaPantau MDM",
     description:
       "Amankan unit HP cicilan dari risiko kredit macet. Kunci layar otomatis jarak jauh saat angsuran menunggak dan cegah factory reset paksa.",
-    url: "https://amanin.cloud/solusi/pengunci-hp-kredit-cicilan",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/solusi/pengunci-hp-kredit-cicilan",
+    siteName: "KitaPantau MDM Indonesia",
     type: "website",
     locale: "id_ID",
     images: [
       {
-        url: "https://amanin.cloud/images/amanin-dual-phones.png",
+        url: "https://kitapantau.com/images/kitapantau-dual-phones.png",
         width: 800,
         height: 945,
-        alt: "Aplikasi Pengunci HP Kredit & Cicilan Amanin MDM",
+        alt: "Aplikasi Pengunci HP Kredit & Cicilan KitaPantau MDM",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset | Amanin MDM",
+    title: "Aplikasi Pengunci HP Kredit & Cicilan Anti Reset | KitaPantau MDM",
     description:
       "Kunci layar HP cicilan jarak jauh saat menunggak & blokir factory reset untuk toko HP, koperasi, dan leasing.",
-    images: ["https://amanin.cloud/images/amanin-dual-phones.png"],
+    images: ["https://kitapantau.com/images/kitapantau-dual-phones.png"],
   },
 };
 
 const INSTALLMENT_FAQS: FaqItem[] = [
   {
-    q: "Apakah kunci Amanin akan hilang jika pembeli melakukan Reset Pabrik (Factory Reset)?",
-    a: "Tidak. Proteksi Amanin tertanam langsung di sistem HP Android. Menu Reset Pabrik dari Pengaturan maupun reset paksa lewat tombol fisik HP otomatis diblokir selama cicilan belum lunas.",
+    q: "Apakah kunci KitaPantau akan hilang jika pembeli melakukan Reset Pabrik (Factory Reset)?",
+    a: "Tidak. Proteksi KitaPantau tertanam langsung di sistem HP Android. Menu Reset Pabrik dari Pengaturan maupun reset paksa lewat tombol fisik HP otomatis diblokir selama cicilan belum lunas.",
   },
   {
     q: "Bagaimana tampilan HP pembeli saat dikunci karena telat bayar cicilan?",
     a: "Layar HP pembeli otomatis terkunci penuh dan menampilkan info tagihan yang tertunggak, nomor rekening/Virtual Account pembayaran, serta tombol hubungi admin toko. Pembeli tidak bisa membuka WhatsApp, kamera, game, atau aplikasi lain sampai angsuran dibayar.",
   },
   {
-    q: "Berapa lama proses pemasangan sistem Amanin di HP baru sebelum diserahkan ke pembeli?",
-    a: "Sangat cepat, hanya sekitar 2–3 menit. Admin toko cukup menyalakan HP, scan kode QR dari akun Amanin, dan proteksi anti-reset langsung aktif.",
+    q: "Berapa lama proses pemasangan sistem KitaPantau di HP baru sebelum diserahkan ke pembeli?",
+    a: "Sangat cepat, hanya sekitar 2–3 menit. Admin toko cukup menyalakan HP, scan kode QR dari akun KitaPantau, dan proteksi anti-reset langsung aktif.",
   },
   {
     q: "Bagaimana jika cicilan pembeli sudah lunas sepenuhnya?",
-    a: "Saat angsuran sudah lunas 100%, admin cukup klik tombol 'Lepas Proteksi' dari panel admin Amanin. HP akan langsung kembali normal sepenuhnya dari jarak jauh tanpa pembeli perlu datang lagi ke toko.",
+    a: "Saat angsuran sudah lunas 100%, admin cukup klik tombol 'Lepas Proteksi' dari panel admin KitaPantau. HP akan langsung kembali normal sepenuhnya dari jarak jauh tanpa pembeli perlu datang lagi ke toko.",
   },
   {
-    q: "Merek HP Android apa saja yang bisa dipasang sistem pengunci cicilan Amanin?",
-    a: "Amanin mendukung hampir seluruh merek HP Android yang beredar di Indonesia seperti Samsung, Xiaomi, Redmi, POCO, OPPO, Vivo, Realme, Infinix, Tecno, dan Itel (Android 8.0 ke atas).",
+    q: "Merek HP Android apa saja yang bisa dipasang sistem pengunci cicilan KitaPantau?",
+    a: "KitaPantau mendukung hampir seluruh merek HP Android yang beredar di Indonesia seperti Samsung, Xiaomi, Redmi, POCO, OPPO, Vivo, Realme, Infinix, Tecno, dan Itel (Android 8.0 ke atas).",
   },
   {
-    q: "Apakah sistem Amanin aman secara hukum dan tidak mengganggu privasi pembeli?",
-    a: "Ya. Pemasangan sistem dilakukan secara terbuka dengan persetujuan pembeli di surat perjanjian kredit awal. Amanin hanya mengatur kunci layar dan blokir reset pabrik—tidak mengintip isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
+    q: "Apakah sistem KitaPantau aman secara hukum dan tidak mengganggu privasi pembeli?",
+    a: "Ya. Pemasangan sistem dilakukan secara terbuka dengan persetujuan pembeli di surat perjanjian kredit awal. KitaPantau hanya mengatur kunci layar dan blokir reset pabrik—tidak mengintip isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
   },
 ];
 
@@ -83,22 +83,22 @@ export default function PengunciHpKreditPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Aplikasi Pengunci HP Kredit & Cicilan",
-          item: "https://amanin.cloud/solusi/pengunci-hp-kredit-cicilan",
+          item: "https://kitapantau.com/solusi/pengunci-hp-kredit-cicilan",
         },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "Amanin MDM — Aplikasi Pengunci HP Kredit & Cicilan",
-      url: "https://amanin.cloud/solusi/pengunci-hp-kredit-cicilan",
-      image: "https://amanin.cloud/images/amanin-dual-phones.png",
+      name: "KitaPantau MDM — Aplikasi Pengunci HP Kredit & Cicilan",
+      url: "https://kitapantau.com/solusi/pengunci-hp-kredit-cicilan",
+      image: "https://kitapantau.com/images/kitapantau-dual-phones.png",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
       description:

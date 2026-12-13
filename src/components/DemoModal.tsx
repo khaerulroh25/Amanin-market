@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { AmaninLogo } from "./AmaninLogo";
+import { KitaPantauLogo } from "./KitaPantauLogo";
 
 interface DemoModalProps {
   isOpen: boolean;
@@ -11,7 +11,7 @@ interface DemoModalProps {
 
 const WHATSAPP_NUMBER = "6285814064274";
 
-export function DemoModal({ isOpen, onClose, defaultTopic = "Jadwalkan Demo Amanin" }: DemoModalProps) {
+export function DemoModal({ isOpen, onClose, defaultTopic = "Jadwalkan Demo KitaPantau" }: DemoModalProps) {
   const [name, setName] = useState("");
   const [company, setCompany] = useState("");
   const [phone, setPhone] = useState("");
@@ -24,7 +24,7 @@ export function DemoModal({ isOpen, onClose, defaultTopic = "Jadwalkan Demo Aman
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const message = [
-      `Halo Tim *Amanin*, saya tertarik untuk *${defaultTopic}*.`,
+      `Halo Tim *KitaPantau*, saya tertarik untuk *${defaultTopic}*.`,
       ``,
       `*Detail Calon Customer:*`,
       `• *Nama:* ${name}`,
@@ -60,12 +60,12 @@ export function DemoModal({ isOpen, onClose, defaultTopic = "Jadwalkan Demo Aman
           {/* Header */}
           <div className="flex items-start justify-between gap-4 mb-5">
             <div>
-              <AmaninLogo size="sm" />
+              <KitaPantauLogo size="sm" />
               <h3 className="text-xl font-bold text-white mt-3">
                 Jadwalkan Demo Gratis
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                Isi data singkat di bawah ini untuk terhubung langsung dengan spesialis produk Amanin via WhatsApp.
+                Isi data singkat di bawah ini untuk terhubung langsung dengan spesialis produk KitaPantau via WhatsApp.
               </p>
             </div>
             <button
@@ -177,7 +177,7 @@ export function DemoModal({ isOpen, onClose, defaultTopic = "Jadwalkan Demo Aman
               </button>
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-                  "Halo Tim Sales Amanin, saya ingin berkonsultasi mengenai platform MDM Amanin untuk bisnis saya."
+                  "Halo Tim Sales KitaPantau, saya ingin berkonsultasi mengenai platform MDM KitaPantau untuk bisnis saya."
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"

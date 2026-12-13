@@ -16,7 +16,7 @@
   }
 }
 
-/* Custom utility styles matching Amanin design */
+/* Custom utility styles matching KitaPantau design */
 .bg-hero-gradient {
   background: radial-gradient(circle at 75% 42%, rgba(0, 180, 160, 0.22) 0%, rgba(7, 36, 62, 0.65) 42%, #061527 80%),
               linear-gradient(180deg, #061527 0%, #081d33 72%, #051322 100%);

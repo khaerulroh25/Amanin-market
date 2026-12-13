@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://amanin.cloud"),
-  title: "Amanin MDM Indonesia — Pengunci HP Kredit, Kiosk Mode & Kontrol Android",
+  metadataBase: new URL("https://kitapantau.com"),
+  title: "KitaPantau MDM Indonesia — Pengunci HP Kredit, Kiosk Mode & Kontrol Android",
   description:
     "Platform Mobile Device Management (MDM) Android Indonesia mulai Rp10.000/HP/bulan. Kunci HP cicilan jarak jauh anti-reset, Kiosk Mode kasir POS, & kontrol multi-cabang. Coba Gratis 7 Hari!",
   icons: {
@@ -22,9 +22,8 @@ export const metadata: Metadata = {
     apple: [{ url: "/favicon.png", type: "image/png", sizes: "48x48" }],
   },
   keywords: [
-    "Amanin",
-    "Amanin MDM",
-    "Amanin Cloud",
+    "KitaPantau",
+    "KitaPantau MDM",
     "Mobile Device Management",
     "Mobile Device Management Indonesia",
     "MDM Indonesia",
@@ -50,31 +49,31 @@ export const metadata: Metadata = {
   ],
   robots: "index, follow",
   alternates: {
-    canonical: "https://amanin.cloud",
+    canonical: "https://kitapantau.com",
   },
   openGraph: {
-    title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan",
+    title: "KitaPantau — Mobile Device Management untuk Kontrol Perangkat Cicilan",
     description:
-      "Kelola perangkat Android, terapkan kebijakan keamanan, distribusikan aplikasi, dan pantau perangkat dari satu dashboard dengan Amanin.",
-    url: "https://amanin.cloud",
-    siteName: "Amanin MDM Indonesia",
+      "Kelola perangkat Android, terapkan kebijakan keamanan, distribusikan aplikasi, dan pantau perangkat dari satu dashboard dengan KitaPantau.",
+    url: "https://kitapantau.com",
+    siteName: "KitaPantau MDM Indonesia",
     type: "website",
     locale: "id_ID",
     images: [
       {
-        url: "https://amanin.cloud/images/amanin-dual-phones.png",
+        url: "https://kitapantau.com/images/kitapantau-dual-phones.png",
         width: 800,
         height: 945,
-        alt: "Amanin — Mobile Device Management Platform",
+        alt: "KitaPantau — Mobile Device Management Platform",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Amanin — Mobile Device Management untuk Kontrol Perangkat Cicilan",
+    title: "KitaPantau — Mobile Device Management untuk Kontrol Perangkat Cicilan",
     description:
       "Kelola, pantau, dan amankan perangkat Android cicilan & operasional bisnis dari satu dashboard.",
-    images: ["https://amanin.cloud/images/amanin-dual-phones.png"],
+    images: ["https://kitapantau.com/images/kitapantau-dual-phones.png"],
   },
 };
 
@@ -87,21 +86,21 @@ export default function RootLayout({
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      name: "Amanin",
-      alternateName: "Amanin MDM Indonesia",
-      url: "https://amanin.cloud",
-      logo: "https://amanin.cloud/favicon.png",
+      name: "KitaPantau",
+      alternateName: "KitaPantau MDM Indonesia",
+      url: "https://kitapantau.com",
+      logo: "https://kitapantau.com/favicon.png",
     },
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      name: "Amanin",
-      url: "https://amanin.cloud",
+      name: "KitaPantau",
+      url: "https://kitapantau.com",
     },
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "Amanin — Mobile Management Platform",
+      name: "KitaPantau — Mobile Management Platform",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
       description:
@@ -123,34 +122,34 @@ export default function RootLayout({
       mainEntity: [
         {
           "@type": "Question",
-          name: "Apa itu Amanin MDM (Mobile Device Management)?",
+          name: "Apa itu KitaPantau MDM (Mobile Device Management)?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Amanin adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan multi-cabang dalam satu dashboard.",
+            text: "KitaPantau adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan multi-cabang dalam satu dashboard.",
           },
         },
         {
           "@type": "Question",
-          name: "Bagaimana cara kerja aplikasi pengunci HP kredit / cicilan di Amanin?",
+          name: "Bagaimana cara kerja aplikasi pengunci HP kredit / cicilan di KitaPantau?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Saat perangkat Android didaftarkan melalui scan QR Enrollment Amanin, sistem memproteksi perangkat dari factory reset paksa dan memungkinkan admin melakukan lockdown layar jarak jauh secara instan apabila pembayaran cicilan menunggak.",
+            text: "Saat perangkat Android didaftarkan melalui scan QR Enrollment KitaPantau, sistem memproteksi perangkat dari factory reset paksa dan memungkinkan admin melakukan lockdown layar jarak jauh secara instan apabila pembayaran cicilan menunggak.",
           },
         },
         {
           "@type": "Question",
-          name: "Jenis perangkat Android apa saja yang didukung Amanin?",
+          name: "Jenis perangkat Android apa saja yang didukung KitaPantau?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Amanin mendukung berbagai merek smartphone dan tablet Android seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, Infinix, dan lainnya mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
+            text: "KitaPantau mendukung berbagai merek smartphone dan tablet Android seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, Infinix, dan lainnya mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
           },
         },
         {
           "@type": "Question",
-          name: "Apakah Amanin bisa digunakan untuk manajemen perangkat multi-cabang?",
+          name: "Apakah KitaPantau bisa digunakan untuk manajemen perangkat multi-cabang?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Ya, Amanin dirancang khusus untuk operasional bisnis multi-cabang di seluruh Indonesia. Admin pusat dapat memantau kuota perangkat tiap cabang, menerapkan Kiosk Mode, mendistribusikan aplikasi kerja, dan mengatur hak akses (RBAC) per cabang.",
+            text: "Ya, KitaPantau dirancang khusus untuk operasional bisnis multi-cabang di seluruh Indonesia. Admin pusat dapat memantau kuota perangkat tiap cabang, menerapkan Kiosk Mode, mendistribusikan aplikasi kerja, dan mengatur hak akses (RBAC) per cabang.",
           },
         },
       ],

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { AmaninLogo } from "./AmaninLogo";
+import { KitaPantauLogo } from "./KitaPantauLogo";
 
 interface HeroMockupProps {
   onOpenDemo?: () => void;
@@ -56,7 +56,7 @@ export function HeroMockup({ onOpenDemo }: HeroMockupProps) {
             <div>
               {/* Brand Header (Larger & Clearer!) */}
               <div className="flex items-center justify-between pb-3.5 mb-3 border-b border-white/10">
-                <AmaninLogo size="md" />
+                <KitaPantauLogo size="md" />
                 <span className="text-xs text-slate-400 hover:text-white cursor-pointer">✕</span>
               </div>
 
@@ -467,7 +467,7 @@ export function HeroMockup({ onOpenDemo }: HeroMockupProps) {
         </div>
       </div>
 
-      {/* ================= EXTRACTED SINGLE AMANIN BRAND PHONE FROM ASSET (Desktop Only) ================= */}
+      {/* ================= EXTRACTED SINGLE KITAPANTAU BRAND PHONE FROM ASSET (Desktop Only) ================= */}
       <div className="hidden lg:block lg:absolute lg:-bottom-6 lg:right-8 xl:right-12 lg:w-[205px] xl:w-[225px] z-30">
         {/* Breathing Cyan Aura Behind Hero Phone */}
         <div
@@ -478,8 +478,8 @@ export function HeroMockup({ onOpenDemo }: HeroMockupProps) {
           }}
         />
         <img
-          src="/images/amanin-single-phone.png"
-          alt="Amanin Device Management Platform Mobile App"
+          src="/images/kitapantau-single-phone.png"
+          alt="KitaPantau Device Management Platform Mobile App"
           className="relative z-10 w-full h-auto block select-none pointer-events-none animate-hero-phone"
         />
       </div>

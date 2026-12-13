@@ -1,11 +1,11 @@
 import React from "react";
 
-interface AmaninLogoProps {
+interface KitaPantauLogoProps {
   size?: "sm" | "md" | "lg";
   centered?: boolean;
 }
 
-export function AmaninLogo({ size = "md", centered = false }: AmaninLogoProps) {
+export function KitaPantauLogo({ size = "md", centered = false }: KitaPantauLogoProps) {
   const iconSizes = {
     sm: "w-6 h-6",
     md: "w-9 h-9",
@@ -30,10 +30,10 @@ export function AmaninLogo({ size = "md", centered = false }: AmaninLogoProps) {
         centered ? "flex-col items-center text-center gap-1.5" : "items-center gap-2.5"
       } select-none`}
     >
-      {/* Amanin A-Shield Emblem */}
+      {/* KitaPantau K Emblem */}
       <img
         src="/favicon.png"
-        alt="Logo Amanin"
+        alt="Logo KitaPantau"
         className={`${iconSizes[size]} object-contain shrink-0`}
         draggable={false}
       />
@@ -43,7 +43,7 @@ export function AmaninLogo({ size = "md", centered = false }: AmaninLogoProps) {
         <span
           className={`${titleSizes[size]} font-extrabold tracking-tight bg-gradient-to-r from-[#22ebcb] via-[#00bfa5] to-[#0ea5e9] bg-clip-text text-transparent`}
         >
-          Amanin
+          KitaPantau
         </span>
         <span
           className={`${subSizes[size]} font-medium text-slate-300/90 tracking-wide mt-0.5`}

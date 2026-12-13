@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PricingSection } from "@/components/PricingSection";
 
@@ -14,7 +14,7 @@ interface PengunciHpClientProps {
   faqs: FaqItem[];
 }
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 /* ================= INLINE SVG ICONS ================= */
 
@@ -244,7 +244,7 @@ const WORKFLOW_STEPS = [
   {
     step: "01",
     title: "Scan QR Saat Serah Terima",
-    desc: "Sebelum HP diserahkan di toko atau cabang, admin cukup scan kode QR dari dashboard Amanin selama 2 menit.",
+    desc: "Sebelum HP diserahkan di toko atau cabang, admin cukup scan kode QR dari dashboard KitaPantau selama 2 menit.",
     icon: <QrCodeIcon className="w-5 h-5" />,
   },
   {
@@ -273,7 +273,7 @@ const COMPARISON_ROWS = [
     badge: "Kunci 1 Klik",
     manual:
       "Harus menagih manual ke rumah; nomor WhatsApp admin sering diblokir pembeli.",
-    amanin:
+    kitapantau:
       "Layar HP dikunci jarak jauh dalam 1 klik; pembeli sendiri yang menghubungi admin untuk membayar.",
   },
   {
@@ -281,7 +281,7 @@ const COMPARISON_ROWS = [
     badge: "Anti-Reset Permanen",
     manual:
       "Sangat rawan di-reset pabrik lalu digadaikan atau dijual ke pihak lain.",
-    amanin:
+    kitapantau:
       "Menu Reset Pabrik dan reset paksa terkunci permanen selama cicilan belum lunas.",
   },
   {
@@ -289,7 +289,7 @@ const COMPARISON_ROWS = [
     badge: "Multi-Cabang Real-Time",
     manual:
       "Rekap manual pakai catatan atau Excel yang rawan selisih data antar cabang.",
-    amanin:
+    kitapantau:
       "Semua cabang terpantau di 1 panel admin online dengan hak akses terpisah tiap cabang.",
   },
   {
@@ -297,7 +297,7 @@ const COMPARISON_ROWS = [
     badge: "Lepas Jarak Jauh",
     manual:
       "Tidak ada kontrol perangkat sejak awal serah terima HP kepada pembeli.",
-    amanin:
+    kitapantau:
       "Cukup 1 klik lepas proteksi jarak jauh, HP kembali normal tanpa pembeli perlu datang ke toko.",
   },
 ];
@@ -310,7 +310,7 @@ const TRUST_LEGAL_ITEMS = [
   },
   {
     title: "Privasi Pembeli Tetap Aman",
-    desc: "Amanin hanya mengatur kunci layar, lokasi keamanan, dan blokir reset pabrik—tidak bisa membuka isi chat WhatsApp, galeri foto, maupun akun pribadi.",
+    desc: "KitaPantau hanya mengatur kunci layar, lokasi keamanan, dan blokir reset pabrik—tidak bisa membuka isi chat WhatsApp, galeri foto, maupun akun pribadi.",
     icon: <ShieldCheckIcon className="w-5 h-5" />,
   },
   {
@@ -326,8 +326,8 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
       {/* ================= 1. HERO + NAVBAR + 4-PILLAR TRUST BAR ================= */}
       <div className="bg-hero-gradient text-white relative overflow-hidden">
         <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda" className="shrink-0">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda" className="shrink-0">
+            <KitaPantauLogo size="md" />
           </Link>
 
           <nav
@@ -399,7 +399,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
 
               <p className="text-sm sm:text-base lg:text-[17px] text-slate-300/90 leading-relaxed max-w-xl">
                 Jalankan pembiayaan smartphone mandiri dengan lebih tenang.{" "}
-                <strong className="text-white font-semibold">Amanin</strong>{" "}
+                <strong className="text-white font-semibold">KitaPantau</strong>{" "}
                 mengunci layar HP pembeli secara instan saat angsuran telat dan
                 memblokir reset pabrik dari satu dashboard terpusat.
               </p>
@@ -455,7 +455,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 <div className="relative z-10 animate-[securityShieldFloat_5s_ease-in-out_infinite] transition-transform duration-500 hover:scale-[1.02]">
                   <img
                     src="/images/Locked Device App Screen Mockup.png"
-                    alt="Tampilan layar HP cicilan terkunci otomatis oleh aplikasi pengunci HP kredit Amanin MDM"
+                    alt="Tampilan layar HP cicilan terkunci otomatis oleh aplikasi pengunci HP kredit KitaPantau MDM"
                     width={1024}
                     height={1536}
                     className="w-full h-auto block select-none drop-shadow-[0_24px_48px_rgba(0,0,0,0.6)]"
@@ -507,7 +507,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               CARA KERJA
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-[36px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight leading-tight">
-              Bagaimana Amanin melindungi unit HP cicilan Anda?
+              Bagaimana KitaPantau melindungi unit HP cicilan Anda?
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
               Kendalikan seluruh siklus kredit perangkat mulai dari serah terima
@@ -564,7 +564,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               PERBANDINGAN OPERASIONAL
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight">
-              Kredit HP Cara Manual vs Dengan Amanin
+              Kredit HP Cara Manual vs Dengan KitaPantau
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
               Rasakan bedanya mengelola unit cicilan tanpa sistem dibanding
@@ -639,7 +639,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               </span>
             </div>
 
-            {/* RIGHT CARD: Dengan Sistem Amanin (Elevated Dark Navy) */}
+            {/* RIGHT CARD: Dengan Sistem KitaPantau (Elevated Dark Navy) */}
             <div className="rounded-3xl bg-[#07182d] text-white p-6 sm:p-8 border-2 border-[#00bfa5] shadow-[0_24px_60px_rgba(0,168,150,0.2)] relative overflow-hidden flex flex-col justify-between">
               {/* Ambient Teal Glow */}
               <div
@@ -663,7 +663,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                 </div>
 
                 <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
-                  Dengan Sistem Amanin
+                  Dengan Sistem KitaPantau
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 mt-1">
                   Kendali perangkat terpusat &amp; proteksi otomatis anti-reset.
@@ -688,7 +688,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
                           </span>
                         </div>
                         <p className="text-xs sm:text-[13px] text-slate-300/95 mt-1.5 leading-relaxed">
-                          {row.amanin}
+                          {row.kitapantau}
                         </p>
                       </div>
                     </div>
@@ -786,7 +786,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               FAQ KREDIT &amp; CICILAN
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0c1e35] tracking-tight leading-tight">
-              Pertanyaan seputar pengunci HP Amanin
+              Pertanyaan seputar pengunci HP KitaPantau
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
               Temukan jawaban cepat seputar proteksi anti-reset, dukungan merek
@@ -872,7 +872,7 @@ export function PengunciHpClient({ faqs }: PengunciHpClientProps) {
               •
             </span>
             <Link href="/" className="hover:text-[#22ebcb] transition">
-              Halaman Utama Amanin
+              Halaman Utama KitaPantau
             </Link>
           </div>
         </div>

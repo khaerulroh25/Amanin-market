@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
   title:
-    "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android | Amanin",
+    "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) di Android | KitaPantau",
   description:
     "Panduan lengkap cara mengunci HP kredit & cicilan jarak jauh yang tidak bisa di-reset pabrik. Pelajari cara kerja Android Enterprise Device Owner, setup QR 2 menit, & pelepasan saat lunas.",
   keywords: [
@@ -17,17 +17,17 @@ export const metadata: Metadata = {
     "aplikasi pengunci hp kredit anti reset",
     "cara kerja android enterprise device owner",
     "kunci layar hp cicilan jarak jauh",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://amanin.cloud/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+    canonical: "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
   },
   openGraph: {
-    title: "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) | Amanin",
+    title: "Cara Mengunci HP Kredit Jarak Jauh (Anti Factory Reset) | KitaPantau",
     description:
       "Kenapa aplikasi lock biasa gagal saat di-reset pabrik? Simak langkah praktis mengaktifkan proteksi anti-reset berbasis Android Enterprise untuk toko HP & koperasi.",
-    url: "https://amanin.cloud/panduan/cara-mengunci-hp-kredit-jarak-jauh",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+    siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
   },
@@ -36,15 +36,15 @@ export const metadata: Metadata = {
 const ARTICLE_FAQS = [
   {
     q: "Apakah HP yang sedang offline bisa langsung terkunci?",
-    a: "Perintah kunci dikirim dari server Amanin dan tersimpan dalam antrean. Begitu HP pembeli menyalakan data seluler atau tersambung ke Wi-Fi, layar HP akan langsung terkunci otomatis dalam hitungan detik.",
+    a: "Perintah kunci dikirim dari server KitaPantau dan tersimpan dalam antrean. Begitu HP pembeli menyalakan data seluler atau tersambung ke Wi-Fi, layar HP akan langsung terkunci otomatis dalam hitungan detik.",
   },
   {
     q: "Apakah pembeli bisa mematikan mode pesawat atau mencabut SIM agar tidak terlacak?",
-    a: "Pada kebijakan keamanan Amanin, pengaturan jaringan dan reset pabrik dikunci di level sistem Android sehingga pembeli tidak dapat mengakali sistem lewat menu Pengaturan atau tombol reset paksa.",
+    a: "Pada kebijakan keamanan KitaPantau, pengaturan jaringan dan reset pabrik dikunci di level sistem Android sehingga pembeli tidak dapat mengakali sistem lewat menu Pengaturan atau tombol reset paksa.",
   },
   {
     q: "Apakah cara ini legal dan tidak melanggar privasi pembeli?",
-    a: "Legal selama dicantumkan secara terbuka di surat perjanjian cicilan yang disetujui pembeli saat serah terima unit. Sistem MDM Amanin tidak dapat melihat isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
+    a: "Legal selama dicantumkan secara terbuka di surat perjanjian cicilan yang disetujui pembeli saat serah terima unit. Sistem MDM KitaPantau tidak dapat melihat isi chat WhatsApp, galeri foto, maupun kontak pribadi pembeli.",
   },
 ];
 
@@ -58,19 +58,19 @@ export default function CaraMengunciHpKreditPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Panduan",
-          item: "https://amanin.cloud/panduan",
+          item: "https://kitapantau.com/panduan",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Cara Mengunci HP Kredit Jarak Jauh",
-          item: "https://amanin.cloud/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+          item: "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
         },
       ],
     },
@@ -83,21 +83,21 @@ export default function CaraMengunciHpKreditPage() {
         "Panduan teknis dan praktis cara mengunci HP kredit jarak jauh menggunakan Android Enterprise Device Owner agar tidak bisa di-reset pabrik oleh pembeli.",
       author: {
         "@type": "Organization",
-        name: "Tim Amanin MDM Indonesia",
-        url: "https://amanin.cloud",
+        name: "Tim KitaPantau MDM Indonesia",
+        url: "https://kitapantau.com",
       },
       publisher: {
         "@type": "Organization",
-        name: "Amanin",
+        name: "KitaPantau",
         logo: {
           "@type": "ImageObject",
-          url: "https://amanin.cloud/favicon.png",
+          url: "https://kitapantau.com/favicon.png",
         },
       },
       datePublished: "2026-12-05",
       dateModified: "2026-12-05",
       mainEntityOfPage:
-        "https://amanin.cloud/panduan/cara-mengunci-hp-kredit-jarak-jauh",
+        "https://kitapantau.com/panduan/cara-mengunci-hp-kredit-jarak-jauh",
     },
     {
       "@context": "https://schema.org",
@@ -123,8 +123,8 @@ export default function CaraMengunciHpKreditPage() {
       {/* Header */}
       <div className="bg-hero-gradient text-white">
         <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda">
+            <KitaPantauLogo size="md" />
           </Link>
           <div className="flex items-center gap-5">
             <Link
@@ -224,7 +224,7 @@ export default function CaraMengunciHpKreditPage() {
             </p>
             <div className="rounded-2xl bg-[#f0fdfa] border border-[#bce3e0] p-5 text-xs sm:text-sm text-[#0f535c] space-y-2">
               <p className="font-bold text-[#0c1e35]">
-                Apa yang dikunci di level sistem saat pakai MDM Amanin?
+                Apa yang dikunci di level sistem saat pakai MDM KitaPantau?
               </p>
               <p>
                 Menu Reset Pabrik dinonaktifkan permanen, USB Debugging /
@@ -238,7 +238,7 @@ export default function CaraMengunciHpKreditPage() {
           {/* Section 3: 4 Steps */}
           <section className="space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
-              3. Langkah-Langkah Mengunci HP Kredit Jarak Jauh dengan Amanin
+              3. Langkah-Langkah Mengunci HP Kredit Jarak Jauh dengan KitaPantau
             </h2>
             <div className="space-y-4">
               {[
@@ -250,12 +250,12 @@ export default function CaraMengunciHpKreditPage() {
                 {
                   num: "02",
                   title: "Ketuk Layar 6x & Scan QR Enrollment (Cukup 2 Menit)",
-                  text: "Ketuk area kosong layar selamat datang 6 kali berturut-turut hingga pemindai QR muncul, sambungkan ke Wi-Fi toko, lalu scan QR Code dari dashboard Amanin Anda. Proteksi anti-reset langsung aktif otomatis.",
+                  text: "Ketuk area kosong layar selamat datang 6 kali berturut-turut hingga pemindai QR muncul, sambungkan ke Wi-Fi toko, lalu scan QR Code dari dashboard KitaPantau Anda. Proteksi anti-reset langsung aktif otomatis.",
                 },
                 {
                   num: "03",
                   title: "Kunci Layar 1 Klik Saat Angsuran Melewati Jatuh Tempo",
-                  text: "Jika pembeli menunggak, buka dashboard Amanin dari HP atau laptop admin lalu ubah kebijakan unit ke mode Gagal Bayar / Kunci. Layar HP pembeli otomatis terkunci penuh dan menampilkan info tagihan serta kontak admin toko.",
+                  text: "Jika pembeli menunggak, buka dashboard KitaPantau dari HP atau laptop admin lalu ubah kebijakan unit ke mode Gagal Bayar / Kunci. Layar HP pembeli otomatis terkunci penuh dan menampilkan info tagihan serta kontak admin toko.",
                 },
                 {
                   num: "04",
@@ -339,7 +339,7 @@ export default function CaraMengunciHpKreditPage() {
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">
-                  Aplikasi Pengunci HP Kredit &amp; Cicilan Amanin →
+                  Aplikasi Pengunci HP Kredit &amp; Cicilan KitaPantau →
                 </span>
                 <span className="block text-xs text-slate-500 mt-1">
                   Lihat fitur lengkap, perbandingan, dan paket harga mulai

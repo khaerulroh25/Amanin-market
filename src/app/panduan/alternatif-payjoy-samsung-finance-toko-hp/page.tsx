@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
   title:
-    "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri | Amanin",
+    "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri | KitaPantau",
   description:
-    "Perbandingan sistem pengunci HP kredit untuk toko HP, usaha perorangan, dan koperasi di Indonesia: Samsung Finance+, PayJoy, vs Amanin MDM (support semua merek Android mulai Rp10.000/HP).",
+    "Perbandingan sistem pengunci HP kredit untuk toko HP, usaha perorangan, dan koperasi di Indonesia: Samsung Finance+, PayJoy, vs KitaPantau MDM (support semua merek Android mulai Rp10.000/HP).",
   keywords: [
     "alternatif payjoy indonesia",
     "aplikasi pengunci hp kredit untuk usaha",
@@ -17,19 +17,19 @@ export const metadata: Metadata = {
     "pengganti samsung finance plus toko hp",
     "sistem kredit hp mandiri tanpa leasing",
     "aplikasi lock hp cicilan semua merek android",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
     canonical:
-      "https://amanin.cloud/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+      "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
   },
   openGraph: {
     title:
-      "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri | Amanin",
+      "Alternatif PayJoy & Samsung Finance+ untuk Toko HP Kredit Mandiri | KitaPantau",
     description:
       "Ingin membuka kredit HP mandiri untuk usaha/konter tanpa terikat satu merek atau leasing besar? Simak perbandingan lengkapnya di sini.",
-    url: "https://amanin.cloud/panduan/alternatif-payjoy-samsung-finance-toko-hp",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+    siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
   },
@@ -37,16 +37,16 @@ export const metadata: Metadata = {
 
 const COMPARE_FAQS = [
   {
-    q: "Apakah usaha perorangan atau konter HP kecil bisa memakai Amanin MDM?",
-    a: "Sangat bisa. Anda tidak perlu berbadan hukum leasing besar untuk mulai memakai Amanin. Paket Non-Bundling Rp12.000/device/bulan tidak memiliki minimum pembelian—bisa mulai dari 1 perangkat atau Coba Gratis 7 Hari dulu.",
+    q: "Apakah usaha perorangan atau konter HP kecil bisa memakai KitaPantau MDM?",
+    a: "Sangat bisa. Anda tidak perlu berbadan hukum leasing besar untuk mulai memakai KitaPantau. Paket Non-Bundling Rp12.000/device/bulan tidak memiliki minimum pembelian—bisa mulai dari 1 perangkat atau Coba Gratis 7 Hari dulu.",
   },
   {
-    q: "Apa bedanya Amanin dengan PayJoy atau Samsung Finance+?",
-    a: "Samsung Finance+ (Knox Guard) hanya untuk HP merek Samsung lewat jalur pembiayaan resmi, sedangkan PayJoy merupakan platform pembiayaan/kemitraan tertentu. Amanin adalah platform MDM mandiri milik toko Anda sendiri yang mendukung hampir semua merek Android (Samsung, Xiaomi, OPPO, Vivo, Realme, Infinix, Tecno, Itel) dengan kendali penuh dari dashboard Anda.",
+    q: "Apa bedanya KitaPantau dengan PayJoy atau Samsung Finance+?",
+    a: "Samsung Finance+ (Knox Guard) hanya untuk HP merek Samsung lewat jalur pembiayaan resmi, sedangkan PayJoy merupakan platform pembiayaan/kemitraan tertentu. KitaPantau adalah platform MDM mandiri milik toko Anda sendiri yang mendukung hampir semua merek Android (Samsung, Xiaomi, OPPO, Vivo, Realme, Infinix, Tecno, Itel) dengan kendali penuh dari dashboard Anda.",
   },
   {
     q: "Apakah dana cicilan masuk langsung ke rekening toko saya sendiri?",
-    a: "Ya, 100% langsung ke rekening toko atau koperasi Anda. Amanin hanya menyediakan sistem keamanan perangkat (pengunci layar jarak jauh, GPS, dan blokir reset pabrik) tanpa memotong komisi transaksi cicilan Anda.",
+    a: "Ya, 100% langsung ke rekening toko atau koperasi Anda. KitaPantau hanya menyediakan sistem keamanan perangkat (pengunci layar jarak jauh, GPS, dan blokir reset pabrik) tanpa memotong komisi transaksi cicilan Anda.",
   },
   {
     q: "Berapa biaya jika toko saya sudah punya 50 atau 100 unit HP kredit aktif?",
@@ -64,19 +64,19 @@ export default function AlternatifPayjoyPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Panduan",
-          item: "https://amanin.cloud/panduan",
+          item: "https://kitapantau.com/panduan",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Alternatif PayJoy & Samsung Finance+ untuk Toko HP",
-          item: "https://amanin.cloud/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+          item: "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
         },
       ],
     },
@@ -89,21 +89,21 @@ export default function AlternatifPayjoyPage() {
         "Perbandingan solusi pengunci HP kredit untuk konter HP, usaha perorangan, dan koperasi yang ingin menjalankan cicilan smartphone mandiri tanpa terikat satu merek.",
       author: {
         "@type": "Organization",
-        name: "Tim Amanin MDM Indonesia",
-        url: "https://amanin.cloud",
+        name: "Tim KitaPantau MDM Indonesia",
+        url: "https://kitapantau.com",
       },
       publisher: {
         "@type": "Organization",
-        name: "Amanin",
+        name: "KitaPantau",
         logo: {
           "@type": "ImageObject",
-          url: "https://amanin.cloud/favicon.png",
+          url: "https://kitapantau.com/favicon.png",
         },
       },
       datePublished: "2026-12-09",
       dateModified: "2026-12-09",
       mainEntityOfPage:
-        "https://amanin.cloud/panduan/alternatif-payjoy-samsung-finance-toko-hp",
+        "https://kitapantau.com/panduan/alternatif-payjoy-samsung-finance-toko-hp",
     },
     {
       "@context": "https://schema.org",
@@ -129,8 +129,8 @@ export default function AlternatifPayjoyPage() {
       {/* Header */}
       <div className="bg-hero-gradient text-white">
         <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda">
+            <KitaPantauLogo size="md" />
           </Link>
           <div className="flex items-center gap-5">
             <Link
@@ -193,7 +193,7 @@ export default function AlternatifPayjoyPage() {
           {/* Comparison Table */}
           <section className="space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
-              Perbandingan: Samsung Finance+, PayJoy vs Amanin MDM
+              Perbandingan: Samsung Finance+, PayJoy vs KitaPantau MDM
             </h2>
 
             <div className="overflow-x-auto rounded-2xl border border-slate-200">
@@ -204,7 +204,7 @@ export default function AlternatifPayjoyPage() {
                     <th className="p-4 font-bold">Samsung Finance+</th>
                     <th className="p-4 font-bold">PayJoy</th>
                     <th className="p-4 font-bold text-[#22ebcb]">
-                      Amanin MDM
+                      KitaPantau MDM
                     </th>
                   </tr>
                 </thead>
@@ -274,7 +274,7 @@ export default function AlternatifPayjoyPage() {
             </div>
           </section>
 
-          {/* Who Should Use Amanin */}
+          {/* Who Should Use KitaPantau */}
           <section className="space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35]">
               Kapan Toko HP Sebaiknya Memakai Sistem MDM Mandiri?
@@ -290,7 +290,7 @@ export default function AlternatifPayjoyPage() {
                 <strong>Ingin mengatur aturan DP &amp; tenor sendiri:</strong>{" "}
                 Banyak pembeli gagal lolos BI Checking/SLIK leasing besar
                 padahal punya penghasilan harian/mingguan yang baik. Dengan
-                kredit mandiri + pengunci Amanin, toko bisa melayani segmen ini
+                kredit mandiri + pengunci KitaPantau, toko bisa melayani segmen ini
                 dengan risiko terkendali.
               </li>
               <li>
@@ -370,7 +370,7 @@ export default function AlternatifPayjoyPage() {
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">
-                  Aplikasi Pengunci HP Kredit &amp; Cicilan Amanin →
+                  Aplikasi Pengunci HP Kredit &amp; Cicilan KitaPantau →
                 </span>
                 <span className="block text-xs text-slate-500 mt-1">
                   Lihat fitur lengkap, perbandingan, &amp; daftar harga paket.

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
   title:
-    "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset | Amanin",
+    "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerja Anti-Reset | KitaPantau",
   description:
     "Apakah HP kredit / cicilan bisa di-reset pabrik lewat Pengaturan atau Recovery Mode? Simak jawaban lengkap beda App Lock biasa vs MDM Android Enterprise + Google FRP untuk toko HP & pembeli.",
   keywords: [
@@ -18,19 +18,19 @@ export const metadata: Metadata = {
     "cara reset hp kredit terkunci",
     "blokir factory reset hp cicilan",
     "aplikasi pengunci hp kredit anti reset",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
     canonical:
-      "https://amanin.cloud/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+      "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
   },
   openGraph: {
     title:
-      "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerjanya | Amanin",
+      "Apakah HP Kredit Bisa di Reset Pabrik? Ini Fakta & Cara Kerjanya | KitaPantau",
     description:
       "Penjelasan lengkap apakah HP cicilan bisa di-factory reset melalui Pengaturan maupun Recovery Mode, serta cara kerja proteksi anti-reset MDM Android Enterprise.",
-    url: "https://amanin.cloud/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+    siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
   },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const RESET_FAQS = [
   {
     q: "Apakah HP kreditan bisa di-reset pabrik lewat menu Pengaturan?",
-    a: "Tidak bisa jika HP tersebut sudah dipasangi sistem MDM Android Enterprise (seperti Amanin MDM, Samsung Finance+, atau PayJoy). Tombol Reset Pabrik (Factory Reset) di menu Pengaturan otomatis dinonaktifkan oleh sistem operasi Android selama cicilan belum lunas.",
+    a: "Tidak bisa jika HP tersebut sudah dipasangi sistem MDM Android Enterprise (seperti KitaPantau MDM, Samsung Finance+, atau PayJoy). Tombol Reset Pabrik (Factory Reset) di menu Pengaturan otomatis dinonaktifkan oleh sistem operasi Android selama cicilan belum lunas.",
   },
   {
     q: "Bagaimana jika HP kredit dipaksa reset lewat Recovery Mode (tombol Power + Volume)?",
@@ -65,19 +65,19 @@ export default function ApakahHpKreditBisaDiResetPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Panduan",
-          item: "https://amanin.cloud/panduan",
+          item: "https://kitapantau.com/panduan",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Apakah HP Kredit Bisa di Reset Pabrik?",
-          item: "https://amanin.cloud/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+          item: "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
         },
       ],
     },
@@ -90,21 +90,21 @@ export default function ApakahHpKreditBisaDiResetPage() {
         "Jawaban lengkap apakah HP kredit dan cicilan bisa di-reset pabrik lewat Pengaturan maupun Recovery Mode, serta cara toko HP mengaktifkan proteksi anti-reset MDM.",
       author: {
         "@type": "Organization",
-        name: "Tim Amanin MDM Indonesia",
-        url: "https://amanin.cloud",
+        name: "Tim KitaPantau MDM Indonesia",
+        url: "https://kitapantau.com",
       },
       publisher: {
         "@type": "Organization",
-        name: "Amanin",
+        name: "KitaPantau",
         logo: {
           "@type": "ImageObject",
-          url: "https://amanin.cloud/favicon.png",
+          url: "https://kitapantau.com/favicon.png",
         },
       },
       datePublished: "2026-12-09",
       dateModified: "2026-12-09",
       mainEntityOfPage:
-        "https://amanin.cloud/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
+        "https://kitapantau.com/panduan/apakah-hp-kredit-bisa-di-reset-pabrik",
     },
     {
       "@context": "https://schema.org",
@@ -130,8 +130,8 @@ export default function ApakahHpKreditBisaDiResetPage() {
       {/* Header */}
       <div className="bg-hero-gradient text-white">
         <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda">
+            <KitaPantauLogo size="md" />
           </Link>
           <div className="flex items-center gap-5">
             <Link
@@ -198,7 +198,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
             </span>
             <p className="text-sm sm:text-base font-bold text-[#0c1e35] leading-relaxed">
               HP kredit yang dipasangi sistem pengaman MDM Android Enterprise
-              (seperti Amanin MDM) TIDAK BISA di-reset pabrik selama masa
+              (seperti KitaPantau MDM) TIDAK BISA di-reset pabrik selama masa
               cicilan berlangsung. Menu Reset Pabrik di Pengaturan otomatis
               diblokir sistem, dan jika dipaksa reset lewat tombol Recovery Mode,
               HP akan terkunci oleh Google FRP Admin.
@@ -253,7 +253,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
                   Aman Maksimal
                 </span>
                 <h3 className="text-base font-bold text-white">
-                  Amanin MDM (Device Owner)
+                  KitaPantau MDM (Device Owner)
                 </h3>
                 <p className="text-xs text-slate-300 leading-relaxed">
                   Menu Reset Pabrik dinonaktifkan di level OS Android, USB
@@ -275,7 +275,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
               menekan kombinasi tombol <strong>Power + Volume</strong> untuk
               melakukan <em>Wipe Data / Factory Reset</em> melalui Recovery Mode.
               Pada sistem MDM resmi berbasis Android Enterprise seperti{" "}
-              <strong>Amanin</strong>, ada tiga lapis perlindungan:
+              <strong>KitaPantau</strong>, ada tiga lapis perlindungan:
             </p>
             <ul className="space-y-2.5 text-sm sm:text-[15px] pl-5 list-disc">
               <li>
@@ -293,7 +293,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
               </li>
               <li>
                 <strong>Lapis 3 — Deteksi Anomali di Dashboard Cabang:</strong>{" "}
-                Amanin mencatat peringatan otomatis apabila terdeteksi{" "}
+                KitaPantau mencatat peringatan otomatis apabila terdeteksi{" "}
                 <em>restart paksa / berulang</em> atau perangkat mendadak
                 offline saat baterai masih tinggi.
               </li>
@@ -343,7 +343,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
                 Ingin unit kredit HP toko Anda 100% anti-reset?
               </h3>
               <p className="text-xs sm:text-sm text-slate-300">
-                Uji langsung Amanin MDM gratis 7 hari (2 perangkat, tanpa kartu
+                Uji langsung KitaPantau MDM gratis 7 hari (2 perangkat, tanpa kartu
                 kredit). Biaya mulai Rp10.000/HP/bulan.
               </p>
             </div>
@@ -389,7 +389,7 @@ export default function ApakahHpKreditBisaDiResetPage() {
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">
-                  Aplikasi Pengunci HP Kredit &amp; Cicilan Amanin →
+                  Aplikasi Pengunci HP Kredit &amp; Cicilan KitaPantau →
                 </span>
                 <span className="block text-xs text-slate-500 mt-1">
                   Kunci layar jarak jauh 1 klik, anti-reset pabrik, &amp; harga

@@ -41,7 +41,7 @@ export function GoogleAnalytics() {
       const linkText = (anchor.textContent || "").trim().slice(0, 80);
       const currentPath = window.location.pathname;
 
-      if (href.includes("systems.amanin.cloud/register")) {
+      if (href.includes("system.kitapantau.com/register")) {
         window.gtag("event", "cta_register_click", {
           page_path: currentPath,
           link_text: linkText,

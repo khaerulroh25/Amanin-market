@@ -8,17 +8,17 @@ const QUICK_TOPICS = [
   {
     label: "Simulasi Pengunci HP Cicilan / Kredit",
     badge: "Populer",
-    text: "Halo Tim Sales Amanin, saya tertarik melihat simulasi sistem Pengunci HP Kredit / Cicilan (Anti Factory Reset & Lock Jarak Jauh). Boleh minta info lengkapnya?",
+    text: "Halo Tim Sales KitaPantau, saya tertarik melihat simulasi sistem Pengunci HP Kredit / Cicilan (Anti Factory Reset & Lock Jarak Jauh). Boleh minta info lengkapnya?",
   },
   {
     label: "MDM Operasional Kantor & Multi-Cabang",
     badge: "Enterprise",
-    text: "Halo Tim Sales Amanin, saya ingin berkonsultasi mengenai manajemen perangkat Android perusahaan (Kiosk Mode / Multi-Cabang) dengan Amanin MDM.",
+    text: "Halo Tim Sales KitaPantau, saya ingin berkonsultasi mengenai manajemen perangkat Android perusahaan (Kiosk Mode / Multi-Cabang) dengan KitaPantau MDM.",
   },
   {
     label: "Tanya Harga & Kuota Perangkat",
     badge: "Harga",
-    text: "Halo Tim Sales Amanin, boleh minta informasi paket harga berlangganan Amanin MDM beserta rincian fitur untuk bisnis saya?",
+    text: "Halo Tim Sales KitaPantau, boleh minta informasi paket harga berlangganan KitaPantau MDM beserta rincian fitur untuk bisnis saya?",
   },
 ];
 
@@ -42,14 +42,14 @@ export function FloatingWhatsApp() {
               <div className="relative">
                 <img
                   src="/favicon.png"
-                  alt="Amanin Support"
+                  alt="KitaPantau Support"
                   className="w-8 h-8 rounded-lg bg-[#061527]/40 p-1 object-contain"
                 />
                 <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-[#071a2f]" />
               </div>
               <div>
                 <p className="text-xs sm:text-sm font-bold leading-tight">
-                  Konsultasi Spesialis Amanin
+                  Konsultasi Spesialis KitaPantau
                 </p>
                 <p className="text-[11px] text-emerald-100/90">
                   Online • Balasan cepat via WhatsApp

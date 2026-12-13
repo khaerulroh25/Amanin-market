@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PricingSection } from "@/components/PricingSection";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
   title:
-    "Kiosk Mode Android untuk Tablet Kasir POS, Cafe & Restoran | Amanin",
+    "Kiosk Mode Android untuk Tablet Kasir POS, Cafe & Restoran | KitaPantau",
   description:
-    "Kunci tablet Android khusus untuk aplikasi kasir POS (Moka, Majoo, Qasir, Olsera, Pawoon) dengan Kiosk Mode Amanin. Blokir YouTube, game, & reset pabrik mulai Rp10.000/tablet/bulan. Coba Gratis 7 Hari!",
+    "Kunci tablet Android khusus untuk aplikasi kasir POS (Moka, Majoo, Qasir, Olsera, Pawoon) dengan Kiosk Mode KitaPantau. Blokir YouTube, game, & reset pabrik mulai Rp10.000/tablet/bulan. Coba Gratis 7 Hari!",
   keywords: [
     "kiosk mode android tablet kasir",
     "aplikasi pengunci tablet kasir pos",
@@ -20,34 +20,34 @@ export const metadata: Metadata = {
     "kunci 1 aplikasi android tablet kasir",
     "single app kiosk mode android",
     "kunci layar menu digital restoran",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://amanin.cloud/solusi/kiosk-mode-tablet-kasir-pos",
+    canonical: "https://kitapantau.com/solusi/kiosk-mode-tablet-kasir-pos",
   },
   openGraph: {
-    title: "Kiosk Mode Android untuk Tablet Kasir POS & Outlet F&B | Amanin",
+    title: "Kiosk Mode Android untuk Tablet Kasir POS & Outlet F&B | KitaPantau",
     description:
       "Ubah tablet Android outlet menjadi mesin kasir POS khusus yang aman dari penyalahgunaan. Blokir game, media sosial, dan pengaturan sistem jarak jauh.",
-    url: "https://amanin.cloud/solusi/kiosk-mode-tablet-kasir-pos",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/solusi/kiosk-mode-tablet-kasir-pos",
+    siteName: "KitaPantau MDM Indonesia",
     type: "website",
     locale: "id_ID",
     images: [
       {
-        url: "https://amanin.cloud/images/amanin-dual-phones.png",
+        url: "https://kitapantau.com/images/kitapantau-dual-phones.png",
         width: 800,
         height: 945,
-        alt: "Kiosk Mode Android untuk Tablet Kasir POS Amanin MDM",
+        alt: "Kiosk Mode Android untuk Tablet Kasir POS KitaPantau MDM",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kiosk Mode Android untuk Tablet Kasir POS | Amanin",
+    title: "Kiosk Mode Android untuk Tablet Kasir POS | KitaPantau",
     description:
       "Kunci tablet kasir outlet agar hanya bisa membuka aplikasi POS & kerja. Mulai Rp10.000/tablet/bulan, Coba Gratis 7 Hari!",
-    images: ["https://amanin.cloud/images/amanin-dual-phones.png"],
+    images: ["https://kitapantau.com/images/kitapantau-dual-phones.png"],
   },
 };
 
@@ -76,7 +76,7 @@ const POS_COMPARISON = [
     badge: "100% Fokus Kasir",
     manual:
       "Kasir sering membuka YouTube, TikTok, atau menginstal game di tablet toko saat outlet sepi.",
-    amanin:
+    kitapantau:
       "Layar terkunci hanya ke aplikasi Kasir POS & absensi—tombol Home, Play Store, dan browser otomatis diblokir.",
   },
   {
@@ -84,7 +84,7 @@ const POS_COMPARISON = [
     badge: "Hemat Kuota & Stabil",
     manual:
       "Tablet cepat lemot, memori penuh oleh foto/video pribadi, dan kuota Wi-Fi habis dipakai nonton.",
-    amanin:
+    kitapantau:
       "Tidak ada aplikasi latar belakang yang tidak perlu—tablet kasir tetap ringan, responsif, dan hemat kuota.",
   },
   {
@@ -92,7 +92,7 @@ const POS_COMPARISON = [
     badge: "Silent Update Jarak Jauh",
     manual:
       "Harus mengajari staf tiap cabang satu per satu untuk update aplikasi kasir atau instal ulang APK.",
-    amanin:
+    kitapantau:
       "Push dan update aplikasi POS dari kantor pusat ke puluhan outlet sekaligus secara otomatis.",
   },
   {
@@ -100,15 +100,15 @@ const POS_COMPARISON = [
     badge: "Anti-Reset & GPS Aktif",
     manual:
       "Tablet rawan di-reset pabrik, dibawa pulang tanpa izin, atau diubah password Wi-Fi outlet.",
-    amanin:
+    kitapantau:
       "Reset pabrik & pengaturan sistem terkunci permanen; pemilik bisa mengunci tablet dari jarak jauh kapan saja.",
   },
 ];
 
 const POS_FAQS = [
   {
-    q: "Aplikasi kasir POS apa saja yang kompatibel dengan Kiosk Mode Amanin?",
-    a: "Amanin kompatibel dengan hampir semua aplikasi kasir POS Android dari Google Play Store maupun file APK internal, termasuk Moka POS, Majoo, Qasir, Olsera, Pawoon, Kasir Pintar, ESB POS, iSeller, hingga aplikasi POS buatan internal perusahaan.",
+    q: "Aplikasi kasir POS apa saja yang kompatibel dengan Kiosk Mode KitaPantau?",
+    a: "KitaPantau kompatibel dengan hampir semua aplikasi kasir POS Android dari Google Play Store maupun file APK internal, termasuk Moka POS, Majoo, Qasir, Olsera, Pawoon, Kasir Pintar, ESB POS, iSeller, hingga aplikasi POS buatan internal perusahaan.",
   },
   {
     q: "Apakah tablet masih bisa mencetak struk lewat printer Bluetooth atau Wi-Fi saat Kiosk Mode aktif?",
@@ -120,7 +120,7 @@ const POS_FAQS = [
   },
   {
     q: "Bagaimana jika tablet ingin dipindahkan atau dilepas dari Kiosk Mode suatu saat nanti?",
-    a: "Pemilik atau Admin IT cukup mengganti policy atau melepas perangkat dari dashboard web Amanin secara jarak jauh. Tablet akan langsung kembali ke mode Android normal dalam hitungan detik.",
+    a: "Pemilik atau Admin IT cukup mengganti policy atau melepas perangkat dari dashboard web KitaPantau secara jarak jauh. Tablet akan langsung kembali ke mode Android normal dalam hitungan detik.",
   },
 ];
 
@@ -134,27 +134,27 @@ export default function KioskModePosPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Solusi MDM Perusahaan",
-          item: "https://amanin.cloud/solusi/mdm-android-perusahaan",
+          item: "https://kitapantau.com/solusi/mdm-android-perusahaan",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Kiosk Mode Tablet Kasir POS",
-          item: "https://amanin.cloud/solusi/kiosk-mode-tablet-kasir-pos",
+          item: "https://kitapantau.com/solusi/kiosk-mode-tablet-kasir-pos",
         },
       ],
     },
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: "Amanin Kiosk Mode — Pengunci Tablet Kasir POS Android",
-      url: "https://amanin.cloud/solusi/kiosk-mode-tablet-kasir-pos",
+      name: "KitaPantau Kiosk Mode — Pengunci Tablet Kasir POS Android",
+      url: "https://kitapantau.com/solusi/kiosk-mode-tablet-kasir-pos",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Android, Web",
       description:
@@ -192,8 +192,8 @@ export default function KioskModePosPage() {
       {/* ================= HERO & NAVBAR ================= */}
       <div className="bg-hero-gradient text-white relative overflow-hidden">
         <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda" className="shrink-0">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda" className="shrink-0">
+            <KitaPantauLogo size="md" />
           </Link>
 
           <nav
@@ -388,7 +388,7 @@ export default function KioskModePosPage() {
               PERBANDINGAN OUTLET
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight">
-              Tablet Kasir Biasa vs Kiosk Mode Amanin
+              Tablet Kasir Biasa vs Kiosk Mode KitaPantau
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
               Hentikan kebocoran produktivitas dan gangguan operasional di meja
@@ -433,14 +433,14 @@ export default function KioskModePosPage() {
               </div>
             </div>
 
-            {/* Right Card: Kiosk Mode Amanin */}
+            {/* Right Card: Kiosk Mode KitaPantau */}
             <div className="rounded-3xl bg-[#07182d] text-white p-6 sm:p-8 border-2 border-[#00bfa5] shadow-[0_24px_60px_rgba(0,168,150,0.2)] relative overflow-hidden flex flex-col justify-between">
               <div className="relative z-10">
                 <span className="inline-block px-3 py-1 rounded-full bg-[#00bfa5] text-[#041527] text-[10.5px] font-extrabold uppercase tracking-wider mb-4">
                   ✓ Direkomendasikan
                 </span>
                 <h3 className="text-xl sm:text-2xl font-extrabold text-white">
-                  Kiosk Mode Amanin
+                  Kiosk Mode KitaPantau
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 mt-1">
                   Tablet khusus operasional outlet yang stabil dan mudah
@@ -459,7 +459,7 @@ export default function KioskModePosPage() {
                         </span>
                       </div>
                       <p className="text-xs sm:text-[13px] text-slate-300/95 mt-1.5 leading-relaxed">
-                        {row.amanin}
+                        {row.kitapantau}
                       </p>
                     </div>
                   ))}

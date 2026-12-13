@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
   title:
-    "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko Pemula | Amanin",
+    "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko Pemula | KitaPantau",
   description:
     "Panduan praktis membuka usaha kredit HP mandiri bagi konter, toko HP, dan koperasi: tips besaran DP, verifikasi pembeli, surat perjanjian cicilan, dan pengamanan HP anti-reset jarak jauh.",
   keywords: [
@@ -17,17 +17,17 @@ export const metadata: Metadata = {
     "cara kredit hp mandiri di konter",
     "surat perjanjian kredit hp",
     "aplikasi pengaman usaha kredit hp",
-    "Amanin MDM",
+    "KitaPantau MDM",
   ],
   alternates: {
-    canonical: "https://amanin.cloud/panduan/cara-buka-usaha-kredit-hp-aman",
+    canonical: "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
   },
   openGraph: {
-    title: "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko | Amanin",
+    title: "Cara Buka Usaha Kredit HP Aman & Anti Macet untuk Toko | KitaPantau",
     description:
       "Pelajari 5 fondasi penting menjalankan bisnis kredit smartphone mandiri agar omzet naik tanpa rugi akibat pembeli kabur atau HP digadaikan.",
-    url: "https://amanin.cloud/panduan/cara-buka-usaha-kredit-hp-aman",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
+    siteName: "KitaPantau MDM Indonesia",
     type: "article",
     locale: "id_ID",
   },
@@ -44,7 +44,7 @@ const BUSINESS_FAQS = [
   },
   {
     q: "Apakah bisa memulai usaha kredit HP dari 1 atau 5 unit saja dulu?",
-    a: "Sangat bisa. Di Amanin tersedia paket Non-Bundling Rp12.000/device/bulan tanpa minimum pembelian, bahkan Anda bisa mencoba gratis 7 hari untuk 2 perangkat terlebih dahulu.",
+    a: "Sangat bisa. Di KitaPantau tersedia paket Non-Bundling Rp12.000/device/bulan tanpa minimum pembelian, bahkan Anda bisa mencoba gratis 7 hari untuk 2 perangkat terlebih dahulu.",
   },
 ];
 
@@ -58,19 +58,19 @@ export default function CaraBukaUsahaKreditHpPage() {
           "@type": "ListItem",
           position: 1,
           name: "Beranda",
-          item: "https://amanin.cloud",
+          item: "https://kitapantau.com",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Panduan",
-          item: "https://amanin.cloud/panduan",
+          item: "https://kitapantau.com/panduan",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Cara Buka Usaha Kredit HP Aman",
-          item: "https://amanin.cloud/panduan/cara-buka-usaha-kredit-hp-aman",
+          item: "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
         },
       ],
     },
@@ -83,21 +83,21 @@ export default function CaraBukaUsahaKreditHpPage() {
         "Panduan langkah demi langkah membuka layanan kredit smartphone mandiri di toko HP dan koperasi dengan proteksi risiko gagal bayar.",
       author: {
         "@type": "Organization",
-        name: "Tim Amanin MDM Indonesia",
-        url: "https://amanin.cloud",
+        name: "Tim KitaPantau MDM Indonesia",
+        url: "https://kitapantau.com",
       },
       publisher: {
         "@type": "Organization",
-        name: "Amanin",
+        name: "KitaPantau",
         logo: {
           "@type": "ImageObject",
-          url: "https://amanin.cloud/favicon.png",
+          url: "https://kitapantau.com/favicon.png",
         },
       },
       datePublished: "2026-12-05",
       dateModified: "2026-12-05",
       mainEntityOfPage:
-        "https://amanin.cloud/panduan/cara-buka-usaha-kredit-hp-aman",
+        "https://kitapantau.com/panduan/cara-buka-usaha-kredit-hp-aman",
     },
     {
       "@context": "https://schema.org",
@@ -123,8 +123,8 @@ export default function CaraBukaUsahaKreditHpPage() {
       {/* Header */}
       <div className="bg-hero-gradient text-white">
         <header className="max-w-[1040px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda">
+            <KitaPantauLogo size="md" />
           </Link>
           <div className="flex items-center gap-5">
             <Link
@@ -209,7 +209,7 @@ export default function CaraBukaUsahaKreditHpPage() {
                 {
                   num: "4",
                   title: "Pasang Sistem Pengunci HP Anti-Reset Sebelum Serah Terima",
-                  body: "Sebelum dus dibuka dan dibawa pulang, daftarkan HP ke sistem MDM seperti Amanin via Scan QR (2 menit). Jika suatu saat pembeli telat membayar, Anda cukup mengunci layar HP dari jarak jauh—tanpa perlu repot menagih ke rumah atau khawatir HP di-reset lalu digadaikan.",
+                  body: "Sebelum dus dibuka dan dibawa pulang, daftarkan HP ke sistem MDM seperti KitaPantau via Scan QR (2 menit). Jika suatu saat pembeli telat membayar, Anda cukup mengunci layar HP dari jarak jauh—tanpa perlu repot menagih ke rumah atau khawatir HP di-reset lalu digadaikan.",
                 },
                 {
                   num: "5",
@@ -261,7 +261,7 @@ export default function CaraBukaUsahaKreditHpPage() {
               </div>
               <div className="bg-[#07182d] text-white rounded-xl p-4 border border-[#00bfa5]">
                 <span className="text-xs font-bold uppercase text-[#22ebcb]">
-                  Biaya Proteksi Amanin
+                  Biaya Proteksi KitaPantau
                 </span>
                 <p className="text-xl font-extrabold text-white mt-1">
                   Rp10.000 – Rp12.000 / bln
@@ -281,7 +281,7 @@ export default function CaraBukaUsahaKreditHpPage() {
                 SIAP MULAI LEBIH AMAN?
               </span>
               <h3 className="text-lg sm:text-xl font-extrabold">
-                Amankan unit kredit HP toko Anda dengan Amanin
+                Amankan unit kredit HP toko Anda dengan KitaPantau
               </h3>
               <p className="text-xs sm:text-sm text-slate-300">
                 Mulai dari 1 perangkat tanpa minimum, atau coba gratis 7 hari
@@ -342,7 +342,7 @@ export default function CaraBukaUsahaKreditHpPage() {
                 className="rounded-xl border border-slate-200 hover:border-[#00bfa5] p-4 transition"
               >
                 <span className="block text-sm font-bold text-[#0c1e35]">
-                  Aplikasi Pengunci HP Kredit &amp; Cicilan Amanin →
+                  Aplikasi Pengunci HP Kredit &amp; Cicilan KitaPantau →
                 </span>
                 <span className="block text-xs text-slate-500 mt-1">
                   Lihat fitur lengkap, perbandingan, dan paket harga mulai

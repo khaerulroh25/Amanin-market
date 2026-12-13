@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 export const metadata: Metadata = {
-  title: "Panduan Kredit HP Aman, Anti-Reset & MDM Android | Amanin",
+  title: "Panduan Kredit HP Aman, Anti-Reset & MDM Android | KitaPantau",
   description:
     "Kumpulan panduan praktis untuk pemilik toko HP, koperasi, leasing, dan tim IT tentang cara mengunci HP kredit jarak jauh, mencegah factory reset, serta penerapan Kiosk Mode Android.",
   alternates: {
-    canonical: "https://amanin.cloud/panduan",
+    canonical: "https://kitapantau.com/panduan",
   },
   openGraph: {
-    title: "Pusat Panduan Kredit HP & MDM Android Indonesia | Amanin",
+    title: "Pusat Panduan Kredit HP & MDM Android Indonesia | KitaPantau",
     description:
       "Pelajari strategi bisnis kredit HP anti macet, cara kerja proteksi anti factory reset, dan manajemen perangkat Android perusahaan.",
-    url: "https://amanin.cloud/panduan",
-    siteName: "Amanin MDM Indonesia",
+    url: "https://kitapantau.com/panduan",
+    siteName: "KitaPantau MDM Indonesia",
     type: "website",
     locale: "id_ID",
   },
@@ -86,13 +86,13 @@ export default function PanduanHubPage() {
         "@type": "ListItem",
         position: 1,
         name: "Beranda",
-        item: "https://amanin.cloud",
+        item: "https://kitapantau.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Pusat Panduan",
-        item: "https://amanin.cloud/panduan",
+        item: "https://kitapantau.com/panduan",
       },
     ],
   };
@@ -107,8 +107,8 @@ export default function PanduanHubPage() {
       {/* Header & Hero */}
       <div className="bg-hero-gradient text-white">
         <header className="max-w-[1140px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between gap-4 border-b border-white/[0.07]">
-          <Link href="/" aria-label="Amanin Beranda">
-            <AmaninLogo size="md" />
+          <Link href="/" aria-label="KitaPantau Beranda">
+            <KitaPantauLogo size="md" />
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
             <Link href="/" className="hover:text-[#22ebcb] transition">
@@ -210,7 +210,7 @@ export default function PanduanHubPage() {
           {/* Solution Directory */}
           <div className="pt-4 border-t border-slate-200/80">
             <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c1e35] mb-6">
-              Jelajahi Solusi Amanin
+              Jelajahi Solusi KitaPantau
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {SOLUTIONS.map((sol) => (
@@ -246,7 +246,7 @@ export default function PanduanHubPage() {
             Ingin langsung praktik di perangkat Android Anda?
           </h2>
           <p className="text-xs sm:text-sm text-slate-300">
-            Coba gratis Amanin selama 7 hari (kuota 2 perangkat, tanpa kartu
+            Coba gratis KitaPantau selama 7 hari (kuota 2 perangkat, tanpa kartu
             kredit).
           </p>
           <div className="pt-1">

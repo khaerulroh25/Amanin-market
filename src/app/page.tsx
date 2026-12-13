@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { AmaninLogo } from "@/components/AmaninLogo";
+import { KitaPantauLogo } from "@/components/KitaPantauLogo";
 import { HeroMockup } from "@/components/HeroMockup";
 import { DemoModal } from "@/components/DemoModal";
 import { IndonesiaMap } from "@/components/IndonesiaMap";
@@ -10,7 +10,7 @@ import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { PricingSection } from "@/components/PricingSection";
 
 const WHATSAPP_NUMBER = "6285814064274";
-const REGISTER_URL = "https://systems.amanin.cloud/register";
+const REGISTER_URL = "https://system.kitapantau.com/register";
 
 const INITIAL_POLICIES = [
   { id: "install", label: "Batasi instalasi aplikasi", enabled: true },
@@ -30,34 +30,34 @@ const BRANCH_DATA = [
 
 const FAQ_ITEMS = [
   {
-    q: "Apa itu Amanin MDM?",
-    a: "Amanin adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan dalam satu dashboard.",
+    q: "Apa itu KitaPantau MDM?",
+    a: "KitaPantau adalah platform Mobile Device Management (MDM) di Indonesia untuk mengelola, memantau, dan mengunci perangkat Android jarak jauh—khususnya untuk pengamanan perangkat cicilan/kredit HP serta inventaris operasional perusahaan dalam satu dashboard.",
   },
   {
-    q: "Bagaimana cara kerja pengunci HP kredit / cicilan di Amanin?",
-    a: "Saat perangkat didaftarkan melalui scan Enrollment QR Amanin, sistem memproteksi HP dari factory reset paksa dan memungkinkan admin melakukan kunci layar (lockdown) jarak jauh secara instan apabila pembayaran cicilan menunggak.",
+    q: "Bagaimana cara kerja pengunci HP kredit / cicilan di KitaPantau?",
+    a: "Saat perangkat didaftarkan melalui scan Enrollment QR KitaPantau, sistem memproteksi HP dari factory reset paksa dan memungkinkan admin melakukan kunci layar (lockdown) jarak jauh secara instan apabila pembayaran cicilan menunggak.",
   },
   {
     q: "Jenis perangkat Android apa saja yang didukung?",
-    a: "Amanin mendukung berbagai merek smartphone dan tablet Android (seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, Infinix, dan lainnya) mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
+    a: "KitaPantau mendukung berbagai merek smartphone dan tablet Android (seperti Samsung, Xiaomi/Redmi, OPPO, Vivo, Realme, Infinix, dan lainnya) mulai dari Android 8.0 ke atas dengan dukungan penuh Android Enterprise.",
   },
   {
     q: "Apakah bisa digunakan untuk operasional banyak cabang?",
-    a: "Sangat bisa. Amanin dirancang khusus untuk manajemen perangkat multi-cabang di mana Anda dapat mengatur struktur cabang, memantau kuota perangkat tiap lokasi, menerapkan Kiosk Mode, dan membagi hak akses admin per cabang.",
+    a: "Sangat bisa. KitaPantau dirancang khusus untuk manajemen perangkat multi-cabang di mana Anda dapat mengatur struktur cabang, memantau kuota perangkat tiap lokasi, menerapkan Kiosk Mode, dan membagi hak akses admin per cabang.",
   },
   {
     q: "Bagaimana proses enrollment dan distribusi aplikasi?",
-    a: "Proses enrollment sangat cepat hanya dengan memindai (scan) kode Enrollment QR dari dashboard Amanin pada perangkat Android. Seluruh kebijakan keamanan dan aplikasi kerja dari Google Play maupun APK akan terpasang secara otomatis.",
+    a: "Proses enrollment sangat cepat hanya dengan memindai (scan) kode Enrollment QR dari dashboard KitaPantau pada perangkat Android. Seluruh kebijakan keamanan dan aplikasi kerja dari Google Play maupun APK akan terpasang secara otomatis.",
   },
   {
     q: "Apakah data perangkat aman dan ada biaya implementasi?",
-    a: "Keamanan adalah prioritas utama Amanin dengan enkripsi penuh, Role-Based Access Control (RBAC), dan Audit Log real-time. Kami menawarkan skema harga berlangganan yang fleksibel sesuai jumlah perangkat—hubungi Tim Sales kami untuk demo gratis.",
+    a: "Keamanan adalah prioritas utama KitaPantau dengan enkripsi penuh, Role-Based Access Control (RBAC), dan Audit Log real-time. Kami menawarkan skema harga berlangganan yang fleksibel sesuai jumlah perangkat—hubungi Tim Sales kami untuk demo gratis.",
   },
 ];
 
-export default function AmaninLandingPage() {
+export default function KitaPantauLandingPage() {
   const [isDemoOpen, setIsDemoOpen] = useState(false);
-  const [demoTopic, setDemoTopic] = useState("Jadwalkan Demo Amanin");
+  const [demoTopic, setDemoTopic] = useState("Jadwalkan Demo KitaPantau");
   const [policies, setPolicies] = useState(INITIAL_POLICIES);
   const [isPolicyHovered, setIsPolicyHovered] = useState(false);
   const [animatingPolicyId, setAnimatingPolicyId] = useState<string | null>("branding");
@@ -81,7 +81,7 @@ export default function AmaninLandingPage() {
     return () => clearInterval(interval);
   }, [isPolicyHovered]);
 
-  const openDemoModal = (topic = "Jadwalkan Demo Amanin") => {
+  const openDemoModal = (topic = "Jadwalkan Demo KitaPantau") => {
     setDemoTopic(topic);
     setIsDemoOpen(true);
   };
@@ -98,7 +98,7 @@ export default function AmaninLandingPage() {
   );
 
   const salesWhatsAppUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Halo Tim Sales Amanin, saya tertarik dengan platform Mobile Device Management (MDM) Amanin dan ingin berkonsultasi lebih lanjut untuk bisnis saya."
+    "Halo Tim Sales KitaPantau, saya tertarik dengan platform Mobile Device Management (MDM) KitaPantau dan ingin berkonsultasi lebih lanjut untuk bisnis saya."
   )}`;
 
   return (
@@ -115,8 +115,8 @@ export default function AmaninLandingPage() {
 
         {/* NAVBAR */}
         <header className="relative z-30 max-w-[1240px] mx-auto px-5 sm:px-8 pt-5 pb-4 flex items-center justify-between">
-          <a href="#" aria-label="Amanin Beranda">
-            <AmaninLogo size="md" />
+          <a href="#" aria-label="KitaPantau Beranda">
+            <KitaPantauLogo size="md" />
           </a>
 
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
@@ -192,7 +192,7 @@ export default function AmaninLandingPage() {
 
             {/* Right Column: Tablet & Phone Mockup */}
             <div className="lg:col-span-7">
-              <HeroMockup onOpenDemo={() => openDemoModal("Unduh & Coba Enrollment QR Amanin")} />
+              <HeroMockup onOpenDemo={() => openDemoModal("Unduh & Coba Enrollment QR KitaPantau")} />
             </div>
           </div>
         </section>
@@ -288,7 +288,7 @@ export default function AmaninLandingPage() {
               Semua perangkat dalam satu kendali
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
-              Amanin membantu bisnis mengelola perangkat Android secara aman, efisien, dan terukur untuk kebutuhan operasional, termasuk perangkat cicilan.
+              KitaPantau membantu bisnis mengelola perangkat Android secara aman, efisien, dan terukur untuk kebutuhan operasional, termasuk perangkat cicilan.
             </p>
           </div>
 
@@ -479,7 +479,7 @@ export default function AmaninLandingPage() {
               Dirancang untuk keamanan kredit HP &amp; efisiensi perusahaan
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600 mt-3 leading-relaxed">
-              Dari toko ritel smartphone hingga korporasi multi-cabang, Amanin MDM menyesuaikan proteksi perangkat Android sesuai model bisnis Anda.
+              Dari toko ritel smartphone hingga korporasi multi-cabang, KitaPantau MDM menyesuaikan proteksi perangkat Android sesuai model bisnis Anda.
             </p>
           </div>
 
@@ -599,7 +599,7 @@ export default function AmaninLandingPage() {
               CARA KERJA
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#0c1e35] mt-3.5 tracking-tight">
-              Mulai menggunakan Amanin dalam 3 langkah
+              Mulai menggunakan KitaPantau dalam 3 langkah
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600 mt-2.5">
               Proses yang sederhana, cepat, dan siap digunakan untuk operasional bisnis Anda.
@@ -705,7 +705,7 @@ export default function AmaninLandingPage() {
             </h2>
 
             <p className="text-sm sm:text-[15px] text-slate-300/90 leading-relaxed">
-              Amanin dirancang dengan standar keamanan tinggi untuk melindungi data bisnis Anda. Setiap aktivitas perangkat tercatat dengan lengkap dan transparan.
+              KitaPantau dirancang dengan standar keamanan tinggi untuk melindungi data bisnis Anda. Setiap aktivitas perangkat tercatat dengan lengkap dan transparan.
             </p>
 
             <ul className="space-y-3 pt-1">
@@ -871,7 +871,7 @@ export default function AmaninLandingPage() {
               Pertanyaan yang sering diajukan
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-600">
-              Temukan jawaban untuk pertanyaan umum seputar Amanin.
+              Temukan jawaban untuk pertanyaan umum seputar KitaPantau.
             </p>
           </div>
 
@@ -972,7 +972,7 @@ export default function AmaninLandingPage() {
                 Siap mengelola perangkat Anda dengan lebih aman dan efisien?
               </h2>
               <p className="text-sm sm:text-[15px] text-slate-300 max-w-lg leading-relaxed">
-                Daftar dan coba gratis sekarang untuk melihat bagaimana Amanin mendukung operasional bisnis Anda.
+                Daftar dan coba gratis sekarang untuk melihat bagaimana KitaPantau mendukung operasional bisnis Anda.
               </p>
 
               <div className="pt-3 flex flex-wrap items-center gap-3.5">
@@ -1007,8 +1007,8 @@ export default function AmaninLandingPage() {
                   }}
                 />
                 <img
-                  src="/images/amanin-dual-phones.png"
-                  alt="Perangkat Smartphone Amanin MDM"
+                  src="/images/kitapantau-dual-phones.png"
+                  alt="Perangkat Smartphone KitaPantau MDM"
                   className="relative z-10 w-[260px] sm:w-[320px] lg:w-[390px] xl:w-[420px] max-w-none h-auto object-contain animate-footer-phone"
                   draggable={false}
                 />
@@ -1042,7 +1042,7 @@ export default function AmaninLandingPage() {
               </Link>
             </div>
             <span className="text-slate-500">
-              © {new Date().getFullYear()} Amanin MDM Indonesia
+              © {new Date().getFullYear()} KitaPantau MDM Indonesia
             </span>
           </div>
         </div>
